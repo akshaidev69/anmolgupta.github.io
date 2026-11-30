@@ -1,0 +1,5 @@
+pdf-lib 1.17.1 MIT
+pdfjs-dist 3.11.174 Apache-2.0
+mammoth 1.13.0 BSD-2-Clause
+fflate 0.8.3 MIT
+xlsx (SheetJS CE) 0.20.3 Apache-2.0
