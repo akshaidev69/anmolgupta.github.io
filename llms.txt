@@ -36,17 +36,17 @@
 - [Website cost calculator](https://iamanmolgupta.com/website-cost-calculator/): free estimate for a landing page, website, store or web app
 - [Moodle branded app](https://iamanmolgupta.com/moodle-branded-app/): own-brand Moodle app options and how to choose
 - [Website developer in Dehradun](https://iamanmolgupta.com/website-developer-dehradun/): websites, online stores and local SEO for Dehradun and Uttarakhand businesses, typical INR pricing
-- [Free file tools](https://iamanmolgupta.com/tools/): free in-browser PDF, Word, Excel and image converters; files are never uploaded
-- [Image to PDF](https://iamanmolgupta.com/tools/image-to-pdf/): Convert JPG, PNG and WebP images to one PDF free. Reorder pages, pick A4 or fit-to-image. Runs in your browser: no upload, no sign-up, no watermark.
-- [Merge PDF](https://iamanmolgupta.com/tools/merge-pdf/): Merge PDF files online free. Combine two or more PDFs into one, in any order. Private: it runs in your browser and nothing is uploaded. No sign-up.
-- [Split PDF](https://iamanmolgupta.com/tools/split-pdf/): Split a PDF online free. Extract selected pages, split by page ranges or save every page as its own PDF. Runs in your browser, nothing uploaded.
-- [Compress PDF](https://iamanmolgupta.com/tools/compress-pdf/): Reduce PDF file size free in your browser. Basic lossless clean-up, or strong compression for scanned PDFs. No upload, no sign-up, no watermark.
-- [PDF to JPG / PNG](https://iamanmolgupta.com/tools/pdf-to-image/): Convert PDF pages to JPG or PNG images free. Choose quality, download single pages or all as ZIP. Runs privately in your browser with no upload.
-- [Excel to CSV](https://iamanmolgupta.com/tools/excel-to-csv/): Convert Excel XLSX, XLS or ODS sheets to CSV free. Pick a sheet, preview rows and download UTF-8 CSV. Private: runs in your browser, no upload.
-- [CSV to Excel](https://iamanmolgupta.com/tools/csv-to-excel/): Convert CSV to Excel XLSX free. Auto-detects comma, semicolon or tab, keeps leading zeros if you want. Runs in your browser with no upload.
-- [Word to PDF](https://iamanmolgupta.com/tools/word-to-pdf/): Convert Word DOCX to PDF free in your browser. Keeps headings, paragraphs, lists, tables and images in a clean layout. No upload, no sign-up.
-- [Word to Text](https://iamanmolgupta.com/tools/word-to-text/): Extract plain text from Word DOCX files free. Copy it or download a .txt file. Runs privately in your browser, nothing uploaded, no sign-up.
-- [Image Compressor & Converter](https://iamanmolgupta.com/tools/image-compressor/): Compress and convert images free: JPG, PNG and WebP. Resize, set quality and see the savings. Runs in your browser, so photos are never uploaded.
+- [AG Toolkit, free file tools](https://iamanmolgupta.com/tools/): free in-browser PDF, Word, Excel and image tools by Anmol Gupta; files are never uploaded
+- [Merge PDF](https://iamanmolgupta.com/tools/merge-pdf/): Merge PDF files free in seconds. Drag to reorder, sort A to Z, then combine into one PDF. Runs in your browser: no upload, no sign-up, no watermark.
+- [Split PDF](https://iamanmolgupta.com/tools/split-pdf/): Split a PDF by custom ranges, into fixed chunks of N pages, or extract every page. Free, private and instant: your PDF never leaves your browser.
+- [Compress PDF](https://iamanmolgupta.com/tools/compress-pdf/): Compress PDF files free with three levels: extreme, recommended or less compression. Make scanned PDFs small enough for email and govt portals. No upload.
+- [JPG to PDF](https://iamanmolgupta.com/tools/image-to-pdf/): Convert JPG, PNG and WebP images to PDF free. Choose portrait or landscape, A4, Letter or fit, set margins, and make one PDF or one per image. No upload.
+- [Word to PDF](https://iamanmolgupta.com/tools/word-to-pdf/): Convert Word DOCX to PDF free in your browser. Keeps headings, lists, tables and images. Print-to-PDF option for Hindi and other scripts. No upload.
+- [PDF to JPG](https://iamanmolgupta.com/tools/pdf-to-image/): Convert PDF to JPG or PNG free: turn every page into an image, or extract all embedded images. Choose quality, download singly or as a ZIP. No upload.
+- [Compress Image](https://iamanmolgupta.com/tools/image-compressor/): Compress and convert images free: JPG, PNG and WebP. Set quality and maximum width, see the savings, download all as a ZIP. Photos are never uploaded.
+- [Excel to CSV](https://iamanmolgupta.com/tools/excel-to-csv/): Convert Excel XLSX, XLS or ODS to CSV free. Pick a sheet or all sheets, choose comma, semicolon or tab, keep ₹ and Hindi text with UTF-8. No upload.
+- [CSV to Excel](https://iamanmolgupta.com/tools/csv-to-excel/): Convert CSV to Excel XLSX free. Auto-detects comma, semicolon or tab, keeps leading zeros in phone numbers and Hindi text. Runs in your browser, no upload.
+- [Word to Text](https://iamanmolgupta.com/tools/word-to-text/): Extract plain text from Word DOCX files free. Copy it in one click or download a .txt file. Keeps paragraphs and any language. Runs in your browser.
 
 ## Profiles
 
@@ -81,6 +81,7 @@
 - https://wakatime.com/@f0d748c8-04f2-472f-9184-822b629cabdb
 - https://www.codewars.com/users/anmol-gupta-dev
 - https://observablehq.com/@anmolgupta
+- https://www.hackerearth.com/@anmolg2270/
 
 ## How he works
 
