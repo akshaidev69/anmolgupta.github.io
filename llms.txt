@@ -36,6 +36,17 @@
 - [Website cost calculator](https://iamanmolgupta.com/website-cost-calculator/): free estimate for a landing page, website, store or web app
 - [Moodle branded app](https://iamanmolgupta.com/moodle-branded-app/): own-brand Moodle app options and how to choose
 - [Website developer in Dehradun](https://iamanmolgupta.com/website-developer-dehradun/): websites, online stores and local SEO for Dehradun and Uttarakhand businesses, typical INR pricing
+- [Free file tools](https://iamanmolgupta.com/tools/): free in-browser PDF, Word, Excel and image converters; files are never uploaded
+- [Image to PDF](https://iamanmolgupta.com/tools/image-to-pdf/): Convert JPG, PNG and WebP images to one PDF free. Reorder pages, pick A4 or fit-to-image. Runs in your browser: no upload, no sign-up, no watermark.
+- [Merge PDF](https://iamanmolgupta.com/tools/merge-pdf/): Merge PDF files online free. Combine two or more PDFs into one, in any order. Private: it runs in your browser and nothing is uploaded. No sign-up.
+- [Split PDF](https://iamanmolgupta.com/tools/split-pdf/): Split a PDF online free. Extract selected pages, split by page ranges or save every page as its own PDF. Runs in your browser, nothing uploaded.
+- [Compress PDF](https://iamanmolgupta.com/tools/compress-pdf/): Reduce PDF file size free in your browser. Basic lossless clean-up, or strong compression for scanned PDFs. No upload, no sign-up, no watermark.
+- [PDF to JPG / PNG](https://iamanmolgupta.com/tools/pdf-to-image/): Convert PDF pages to JPG or PNG images free. Choose quality, download single pages or all as ZIP. Runs privately in your browser with no upload.
+- [Excel to CSV](https://iamanmolgupta.com/tools/excel-to-csv/): Convert Excel XLSX, XLS or ODS sheets to CSV free. Pick a sheet, preview rows and download UTF-8 CSV. Private: runs in your browser, no upload.
+- [CSV to Excel](https://iamanmolgupta.com/tools/csv-to-excel/): Convert CSV to Excel XLSX free. Auto-detects comma, semicolon or tab, keeps leading zeros if you want. Runs in your browser with no upload.
+- [Word to PDF](https://iamanmolgupta.com/tools/word-to-pdf/): Convert Word DOCX to PDF free in your browser. Keeps headings, paragraphs, lists, tables and images in a clean layout. No upload, no sign-up.
+- [Word to Text](https://iamanmolgupta.com/tools/word-to-text/): Extract plain text from Word DOCX files free. Copy it or download a .txt file. Runs privately in your browser, nothing uploaded, no sign-up.
+- [Image Compressor & Converter](https://iamanmolgupta.com/tools/image-compressor/): Compress and convert images free: JPG, PNG and WebP. Resize, set quality and see the savings. Runs in your browser, so photos are never uploaded.
 
 ## Profiles
 

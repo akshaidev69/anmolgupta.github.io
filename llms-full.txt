@@ -152,6 +152,21 @@ India, the United States and the United Arab Emirates. Meetings run over WhatsAp
 - [SMM vs Social Media Management | Anmol Gupta](https://iamanmolgupta.com/blog/social-media-marketing-vs-management/): Social media marketing vs social media management: what each includes, which one your business needs, and how to measure both. Get a 24h plan.
 - [Replace SaaS with Custom Software? Guide | Anmol Gupta](https://iamanmolgupta.com/blog/custom-software-vs-saas/): When to replace SaaS with custom software: cost signs, a phased plan and a break-even check. Get a free demo and quote for a custom build.
 
+## Free file tools (run in the browser, no upload)
+
+Anmol Gupta offers free online tools at https://iamanmolgupta.com/tools/. All processing happens on the visitor's device; no file is uploaded to a server.
+
+- [Image to PDF](https://iamanmolgupta.com/tools/image-to-pdf/): Add your JPG, PNG or WebP images, put them in order, choose a page size and click Convert. You get one PDF with one image per page in a few seconds, and the images never leave your device.
+- [Merge PDF](https://iamanmolgupta.com/tools/merge-pdf/): Choose two or more PDF files, arrange them in the order you want and click Merge. You get a single combined PDF straight away, processed on your own device.
+- [Split PDF](https://iamanmolgupta.com/tools/split-pdf/): Add a PDF, type the pages you want such as 1-3, 5, then choose to save them as one PDF or as separate files. The split happens on your device, so the PDF is never uploaded.
+- [Compress PDF](https://iamanmolgupta.com/tools/compress-pdf/): Add a PDF and pick a level. Basic keeps text sharp and removes waste; Strong turns each page into a compressed image, which shrinks scanned PDFs the most. You see the new size before you download.
+- [PDF to JPG / PNG](https://iamanmolgupta.com/tools/pdf-to-image/): Add a PDF, choose JPG or PNG and a quality, and every page becomes an image. Download one page or all pages as a ZIP. The conversion runs in your browser, not on a server.
+- [Excel to CSV](https://iamanmolgupta.com/tools/excel-to-csv/): Add an Excel file, choose the sheet and click Convert. You get a UTF-8 CSV that opens in Excel, Google Sheets or any CRM import, and the spreadsheet never leaves your device.
+- [CSV to Excel](https://iamanmolgupta.com/tools/csv-to-excel/): Add a CSV file and click Convert. The tool detects the separator, previews your rows and creates a real XLSX workbook you can open in Excel or Google Sheets, all on your own device.
+- [Word to PDF](https://iamanmolgupta.com/tools/word-to-pdf/): Add a .docx file and click Convert. The tool turns headings, paragraphs, lists, simple tables and images into a clean PDF on your device. For exact page layouts or Hindi text, use the Print to PDF button.
+- [Word to Text](https://iamanmolgupta.com/tools/word-to-text/): Add a .docx file and the plain text appears straight away. Copy it to your clipboard or download it as a .txt file. The document is read on your own device and never uploaded.
+- [Image Compressor & Converter](https://iamanmolgupta.com/tools/image-compressor/): Add images, choose an output format, quality and maximum width, and click Compress. You see the size saved for every image and can download them one by one or as a ZIP, without uploading anything.
+
 ## Official profiles
 
 - https://www.linkedin.com/in/anmolguptadev
