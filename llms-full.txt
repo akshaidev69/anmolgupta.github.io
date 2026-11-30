@@ -2,7 +2,7 @@
 
 ## Who is Anmol Gupta?
 
-Anmol Gupta is an AI Engineer and Full Stack Developer based in Dehradun, Uttarakhand, India. He has been building websites, apps and marketing systems since July 2021. He serves businesses in India, the USA and the United Arab Emirates.
+Anmol Gupta is an AI Engineer and Full Stack Developer working with clients worldwide (remote). He has been building websites, apps, AI tools and marketing systems since July 2021.
 
 Job title: AI Engineer & Full Stack Developer.
 Phone: +91 7838738873 (business). Email: anmolg2270@gmail.com.
@@ -12,7 +12,7 @@ Website: https://iamanmolgupta.com/
 
 ### Website Development
 
-Anmol Gupta, AI Engineer and Full Stack Developer in Dehradun, builds fast, mobile-first business websites for clients in India, the USA and the UAE. Each site is designed to bring enquiries. You see a free homepage demo before you pay, and you own the domain, hosting and source code.
+Anmol Gupta, AI Engineer and Full Stack Developer working with clients worldwide, builds fast, mobile-first business websites for clients in India, the USA and the UAE. Each site is designed to bring enquiries. You see a free homepage demo before you pay, and you own the domain, hosting and source code.
 
 Page: https://iamanmolgupta.com/website-development/
 
@@ -132,7 +132,6 @@ India, the United States and the United Arab Emirates. Meetings run over WhatsAp
 - CRM cost calculator: https://iamanmolgupta.com/crm-cost-calculator/
 - Website cost calculator: https://iamanmolgupta.com/website-cost-calculator/
 - Moodle branded app: https://iamanmolgupta.com/moodle-branded-app/
-- Website developer in Dehradun: https://iamanmolgupta.com/website-developer-dehradun/
 
 ## Blog guides
 
@@ -166,6 +165,10 @@ Anmol Gupta offers free online tools at https://iamanmolgupta.com/tools/. All pr
 - [Excel to CSV](https://iamanmolgupta.com/tools/excel-to-csv/): Convert Excel XLSX, XLS or ODS to CSV free. Pick a sheet or all sheets, choose comma, semicolon or tab, keep ₹ and Hindi text with UTF-8. No upload.
 - [CSV to Excel](https://iamanmolgupta.com/tools/csv-to-excel/): Convert CSV to Excel XLSX free. Auto-detects comma, semicolon or tab, keeps leading zeros in phone numbers and Hindi text. Runs in your browser, no upload.
 - [Word to Text](https://iamanmolgupta.com/tools/word-to-text/): Extract plain text from Word DOCX files free. Copy it in one click or download a .txt file. Keeps paragraphs and any language. Runs in your browser.
+- [AG Toolkit blog](https://iamanmolgupta.com/tools/blog/): how-to guides for PDF, Word, Excel and image files
+- [How to compress a PDF file for free (without uploading it)](https://iamanmolgupta.com/tools/blog/how-to-compress-pdf-file-free/): Learn how to compress a PDF file for free without uploading it: pick the right level, hit 1 MB or 200 KB limits, and keep scans readable. Step-by-step guide.
+- [How to convert JPG to PDF on your phone or PC (free, no app)](https://iamanmolgupta.com/tools/blog/how-to-convert-jpg-to-pdf-phone-pc/): Convert JPG to PDF on Android, iPhone, Windows or Mac for free with no app and no upload. Combine many photos into one PDF, set page size and margins.
+- [How to edit a PDF online for free (no software, no upload)](https://iamanmolgupta.com/tools/blog/how-to-edit-pdf-online-free/): How to edit a PDF online free: remove, reorder and add pages, combine files, change text via Word, add photos and shrink the file. No software, no upload.
 
 ## Official profiles
 

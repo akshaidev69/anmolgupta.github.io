@@ -1,6 +1,6 @@
 # Anmol Gupta
 
-> Anmol Gupta is an AI Engineer and Full Stack Developer in Dehradun, Uttarakhand, India, serving clients in India, the USA and the UAE. He designs, builds and markets websites, apps, custom software, CRM, LMS and digital marketing campaigns.
+> Anmol Gupta is an AI Engineer and Full Stack Developer working with clients worldwide (remote). He designs, builds and markets websites, apps, custom software, CRM, LMS and digital marketing campaigns.
 >
 > Phone: +91 7838738873. Email: anmolg2270@gmail.com.
 >
@@ -35,7 +35,6 @@
 - [CRM cost calculator](https://iamanmolgupta.com/crm-cost-calculator/): free estimate of custom CRM vs SaaS cost in INR or USD
 - [Website cost calculator](https://iamanmolgupta.com/website-cost-calculator/): free estimate for a landing page, website, store or web app
 - [Moodle branded app](https://iamanmolgupta.com/moodle-branded-app/): own-brand Moodle app options and how to choose
-- [Website developer in Dehradun](https://iamanmolgupta.com/website-developer-dehradun/): websites, online stores and local SEO for Dehradun and Uttarakhand businesses, typical INR pricing
 - [AG Toolkit, free file tools](https://iamanmolgupta.com/tools/): free in-browser PDF, Word, Excel and image tools by Anmol Gupta; files are never uploaded
 - [Merge PDF](https://iamanmolgupta.com/tools/merge-pdf/): Merge PDF files free in seconds. Drag to reorder, sort A to Z, then combine into one PDF. Runs in your browser: no upload, no sign-up, no watermark.
 - [Split PDF](https://iamanmolgupta.com/tools/split-pdf/): Split a PDF by custom ranges, into fixed chunks of N pages, or extract every page. Free, private and instant: your PDF never leaves your browser.
@@ -47,6 +46,10 @@
 - [Excel to CSV](https://iamanmolgupta.com/tools/excel-to-csv/): Convert Excel XLSX, XLS or ODS to CSV free. Pick a sheet or all sheets, choose comma, semicolon or tab, keep ₹ and Hindi text with UTF-8. No upload.
 - [CSV to Excel](https://iamanmolgupta.com/tools/csv-to-excel/): Convert CSV to Excel XLSX free. Auto-detects comma, semicolon or tab, keeps leading zeros in phone numbers and Hindi text. Runs in your browser, no upload.
 - [Word to Text](https://iamanmolgupta.com/tools/word-to-text/): Extract plain text from Word DOCX files free. Copy it in one click or download a .txt file. Keeps paragraphs and any language. Runs in your browser.
+- [AG Toolkit blog](https://iamanmolgupta.com/tools/blog/): how-to guides for PDF, Word, Excel and image files
+- [How to compress a PDF file for free (without uploading it)](https://iamanmolgupta.com/tools/blog/how-to-compress-pdf-file-free/): Learn how to compress a PDF file for free without uploading it: pick the right level, hit 1 MB or 200 KB limits, and keep scans readable. Step-by-step guide.
+- [How to convert JPG to PDF on your phone or PC (free, no app)](https://iamanmolgupta.com/tools/blog/how-to-convert-jpg-to-pdf-phone-pc/): Convert JPG to PDF on Android, iPhone, Windows or Mac for free with no app and no upload. Combine many photos into one PDF, set page size and margins.
+- [How to edit a PDF online for free (no software, no upload)](https://iamanmolgupta.com/tools/blog/how-to-edit-pdf-online-free/): How to edit a PDF online free: remove, reorder and add pages, combine files, change text via Word, add photos and shrink the file. No software, no upload.
 
 ## Profiles
 
