@@ -36,12 +36,35 @@
 - [Website cost calculator](https://iamanmolgupta.com/website-cost-calculator/): free estimate for a landing page, website, store or web app
 - [Moodle branded app](https://iamanmolgupta.com/moodle-branded-app/): own-brand Moodle app options and how to choose
 - [AG Toolkit, free file tools](https://iamanmolgupta.com/tools/): free in-browser PDF, Word, Excel and image tools by Anmol Gupta; files are never uploaded
+- [Edit PDF](https://iamanmolgupta.com/tools/edit-pdf/): Free online PDF editor: change existing text, add text, images, signatures, shapes, drawings, highlights and whiteout. Reorder, rotate or delete pages. No upload, no sign-up.
 - [Merge PDF](https://iamanmolgupta.com/tools/merge-pdf/): Merge PDF files free in seconds. Drag to reorder, sort A to Z, then combine into one PDF. Runs in your browser: no upload, no sign-up, no watermark.
 - [Split PDF](https://iamanmolgupta.com/tools/split-pdf/): Split a PDF by custom ranges, into fixed chunks of N pages, or extract every page. Free, private and instant: your PDF never leaves your browser.
 - [Compress PDF](https://iamanmolgupta.com/tools/compress-pdf/): Compress PDF files free with three levels: extreme, recommended or less compression. Make scanned PDFs small enough for email and govt portals. No upload.
+- [Organize PDF](https://iamanmolgupta.com/tools/organize-pdf/): Organize PDF pages free: drag to reorder, rotate, delete, duplicate, insert blank pages and add pages from other PDFs. Visual page grid. No upload, no sign-up.
+- [Rotate PDF](https://iamanmolgupta.com/tools/rotate-pdf/): Rotate PDF pages 90, 180 or 270 degrees and save them that way. Rotate all pages or only some. Free, instant and private: no upload, no watermark.
+- [Remove Pages](https://iamanmolgupta.com/tools/remove-pages/): Delete pages from a PDF free. Type the pages to remove, such as 2, 5-7, and download a clean copy. No upload, no watermark, no sign-up.
+- [Extract Pages](https://iamanmolgupta.com/tools/extract-pages/): Extract pages from a PDF free: pick pages like 1-3, 7 and save them as one new PDF or as separate files. Lossless, private, no upload.
+- [Scan to PDF](https://iamanmolgupta.com/tools/scan-to-pdf/): Scan documents to PDF with your phone camera, free. Take photos, enhance them to clean high-contrast or greyscale pages and save one PDF. No app, no upload.
+- [Repair PDF](https://iamanmolgupta.com/tools/repair-pdf/): Repair a damaged or corrupted PDF free. The structure is rebuilt and readable pages are recovered, keeping text where possible. Runs in your browser: no upload.
+- [OCR PDF](https://iamanmolgupta.com/tools/ocr-pdf/): OCR PDF free: recognise text in scanned PDFs and photos and add an invisible text layer so you can search, select and copy. English. Runs in your browser: no upload.
+- [Add Page Numbers](https://iamanmolgupta.com/tools/page-numbers/): Add page numbers to a PDF free. Choose position, format (1, Page 1, 1 / 10, Page 1 of 10), start number, size and colour. Skip the cover page. No upload.
+- [Add Watermark](https://iamanmolgupta.com/tools/watermark-pdf/): Watermark a PDF free with text or an image. Set size, colour, opacity, angle and position, or tile it across the page. Private: nothing is uploaded.
+- [Crop PDF](https://iamanmolgupta.com/tools/crop-pdf/): Crop PDF pages free. Trim margins in millimetres with a live preview, or remove white margins automatically. All pages or a range. No upload, no watermark.
+- [Sign PDF](https://iamanmolgupta.com/tools/sign-pdf/): Sign a PDF free: type, draw or upload your signature, add initials, a date or text, and place them anywhere. Private: your document never leaves your browser.
+- [Redact PDF](https://iamanmolgupta.com/tools/redact-pdf/): Redact a PDF free: draw boxes or search a word to black out names, numbers and images. Redacted pages are flattened so hidden text is really removed. No upload.
+- [Unlock PDF](https://iamanmolgupta.com/tools/unlock-pdf/): Remove the password from a PDF you are allowed to open. Enter the password once and download an unlocked copy without restrictions. Private: no upload.
+- [Protect PDF](https://iamanmolgupta.com/tools/protect-pdf/): Password protect a PDF free with AES-256 encryption. Optionally block printing, copying or editing. Encrypted in your browser: the file is never uploaded.
+- [Compare PDF](https://iamanmolgupta.com/tools/compare-pdf/): Compare two PDF files free and see every added and removed word highlighted side by side. Download a report. Ideal for contracts and drafts. No upload.
 - [JPG to PDF](https://iamanmolgupta.com/tools/image-to-pdf/): Convert JPG, PNG and WebP images to PDF free. Choose portrait or landscape, A4, Letter or fit, set margins, and make one PDF or one per image. No upload.
 - [Word to PDF](https://iamanmolgupta.com/tools/word-to-pdf/): Convert Word DOCX to PDF free in your browser. Keeps headings, lists, tables and images. Print-to-PDF option for Hindi and other scripts. No upload.
+- [Excel to PDF](https://iamanmolgupta.com/tools/excel-to-pdf/): Convert Excel to PDF free: XLSX, XLS, ODS or CSV to clean PDF tables with gridlines, repeated headers and auto landscape. Every sheet or the first. No upload.
+- [HTML to PDF](https://iamanmolgupta.com/tools/html-to-pdf/): Convert HTML to PDF free: upload an .html file or paste HTML code and get a clean A4 or Letter PDF with headings, lists, tables and links. Private: no upload.
+- [PowerPoint to PDF](https://iamanmolgupta.com/tools/powerpoint-to-pdf/): Convert PowerPoint to PDF free: PPTX slides become a PDF with one page per slide, keeping layout, colours, pictures, tables and text. Private: no upload, no sign-up.
 - [PDF to JPG](https://iamanmolgupta.com/tools/pdf-to-image/): Convert PDF to JPG or PNG free: turn every page into an image, or extract all embedded images. Choose quality, download singly or as a ZIP. No upload.
+- [PDF to Word](https://iamanmolgupta.com/tools/pdf-to-word/): Convert PDF to Word free: get an editable DOCX with headings and paragraphs, or an exact-look version with each page as an image. Runs in your browser: no upload.
+- [PDF to Excel](https://iamanmolgupta.com/tools/pdf-to-excel/): Convert PDF to Excel free: tables and rows are detected and saved to XLSX with numbers as real numbers. One sheet per page or all in one. No upload, no sign-up.
+- [PDF to PowerPoint](https://iamanmolgupta.com/tools/pdf-to-powerpoint/): Convert PDF to PowerPoint free: each page becomes a full-quality slide in a PPTX, sized to match, with optional speaker notes from the page text. No upload.
+- [PDF to PDF/A](https://iamanmolgupta.com/tools/pdf-to-pdfa/): Convert PDF to PDF/A-2b free for long-term archiving: sRGB output intent, XMP metadata and document ID added, with an image mode for best compliance. No upload.
 - [Compress Image](https://iamanmolgupta.com/tools/image-compressor/): Compress and convert images free: JPG, PNG and WebP. Set quality and maximum width, see the savings, download all as a ZIP. Photos are never uploaded.
 - [Excel to CSV](https://iamanmolgupta.com/tools/excel-to-csv/): Convert Excel XLSX, XLS or ODS to CSV free. Pick a sheet or all sheets, choose comma, semicolon or tab, keep ₹ and Hindi text with UTF-8. No upload.
 - [CSV to Excel](https://iamanmolgupta.com/tools/csv-to-excel/): Convert CSV to Excel XLSX free. Auto-detects comma, semicolon or tab, keeps leading zeros in phone numbers and Hindi text. Runs in your browser, no upload.
@@ -49,7 +72,7 @@
 - [AG Toolkit blog](https://iamanmolgupta.com/tools/blog/): how-to guides for PDF, Word, Excel and image files
 - [How to compress a PDF file for free (without uploading it)](https://iamanmolgupta.com/tools/blog/how-to-compress-pdf-file-free/): Learn how to compress a PDF file for free without uploading it: pick the right level, hit 1 MB or 200 KB limits, and keep scans readable. Step-by-step guide.
 - [How to convert JPG to PDF on your phone or PC (free, no app)](https://iamanmolgupta.com/tools/blog/how-to-convert-jpg-to-pdf-phone-pc/): Convert JPG to PDF on Android, iPhone, Windows or Mac for free with no app and no upload. Combine many photos into one PDF, set page size and margins.
-- [How to edit a PDF online for free (no software, no upload)](https://iamanmolgupta.com/tools/blog/how-to-edit-pdf-online-free/): How to edit a PDF online free: remove, reorder and add pages, combine files, change text via Word, add photos and shrink the file. No software, no upload.
+- [How to edit a PDF online for free (text, images, pages)](https://iamanmolgupta.com/tools/blog/how-to-edit-pdf-online-free/): How to edit a PDF online free: change existing text, add text, images and signatures, highlight, white out, and reorder or delete pages. No software, no upload.
 
 ## Profiles
 
