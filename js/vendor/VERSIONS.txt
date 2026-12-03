@@ -3,3 +3,8 @@ pdfjs-dist 3.11.174 Apache-2.0
 mammoth 1.13.0 BSD-2-Clause
 fflate 0.8.3 MIT
 xlsx (SheetJS CE) 0.20.3 Apache-2.0
+@cantoo/pdf-lib 2.11.1 MIT (pdf-lib-crypto.min.js: encrypt/decrypt for Protect/Unlock PDF)
+tesseract.js 7.0.0 Apache-2.0 (tesseract.min.js, tesseract-worker.min.js)
+tesseract.js-core 7.0.0 Apache-2.0 (tesseract-core-simd-lstm.wasm.js, tesseract-core-lstm.wasm.js)
+tessdata eng 4.0.0_best_int Apache-2.0 (eng.traineddata.gz, via @tesseract.js-data/eng)
+pptxgenjs 4.0.1 MIT (pptxgen.bundle.js, includes JSZip MIT/GPLv3 dual)
