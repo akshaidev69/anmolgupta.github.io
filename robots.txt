@@ -3,6 +3,8 @@ Allow: /
 Disallow: /admin.html
 Disallow: /admin/
 Disallow: /admin-setup/
+Disallow: /gaming/cafe/
+Disallow: /gaming/not-found/
 
 User-agent: GPTBot
 Allow: /
@@ -30,3 +32,4 @@ Allow: /
 
 Sitemap: https://iamanmolgupta.com/sitemap.xml
 Sitemap: https://iamanmolgupta.com/sitemap-images.xml
+Sitemap: https://iamanmolgupta.com/gaming/sitemap.xml
