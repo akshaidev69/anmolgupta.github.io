@@ -10,14 +10,14 @@
 
 - [Website Development](https://iamanmolgupta.com/website-development/): Website development for businesses: a fast, mobile-first site that explains what you do and makes it easy to enquire. Free demo first; you own the domain, hosting and code.
 - [App Development](https://iamanmolgupta.com/app-development/): App development for Android and iOS, including the backend and admin panel, from a clickable demo to store release. Milestone payments; you own the code.
-- [iOS App Development](https://iamanmolgupta.com/ios-app-development/): iPhone and iPad apps with backend, admin and App Store release. Clickable demo first; you own the code. Serving India, USA and UAE. Free demo.
+- [iOS App Development](https://iamanmolgupta.com/ios-app-development/): iPhone and iPad apps with backend, admin and App Store release. Clickable demo first; you own the code. Serving clients worldwide. Free demo.
 - [Software Development](https://iamanmolgupta.com/software-development/): Custom software development and custom SaaS development: web apps, billing, roles and integrations built around your workflow. Free demo first; you own the code.
 - [Full Stack Developer](https://iamanmolgupta.com/full-stack-developer/): Hire a full stack developer for websites, web apps and APIs: front end, back end and database, with a free demo first and source code you own.
 - [AI Engineer](https://iamanmolgupta.com/ai-engineer/): Hire an AI engineer (or AI developer) to add practical AI to your product or workflow: copilots, document tools, automation and custom models, with a free demo first.
 - [CRM Development](https://iamanmolgupta.com/crm-development/): CRM pricing explained: what you pay per user on a ready CRM versus a one-time custom CRM build, plus a free calculator and a clear quote after a short call.
 - [Desktop Software Development](https://iamanmolgupta.com/desktop-software-development/): Windows desktop software for billing, inventory and offline work. Working demo first and source code you own. Get a quote in 24h.
-- [LMS Development](https://iamanmolgupta.com/lms-development/): Moodle development services in India: setup, branded theme, plugins, Razorpay, Zoom and mobile app. Free demo first. Get a quote in 24h.
-- [E-commerce Development](https://iamanmolgupta.com/ecommerce-development/): WooCommerce and custom stores with payments, COD and a fast mobile checkout. Free demo first. Serving India, USA and UAE. Quote in 24h.
+- [LMS Development](https://iamanmolgupta.com/lms-development/): Moodle development services: setup, branded theme, plugins, Razorpay, Zoom and mobile app. Free demo first. Get a quote in 24h.
+- [E-commerce Development](https://iamanmolgupta.com/ecommerce-development/): WooCommerce and custom stores with payments, COD and a fast mobile checkout. Free demo first. Serving clients worldwide. Quote in 24h.
 - [UI/UX Design](https://iamanmolgupta.com/ui-ux-design/): Conversion-focused website and app design: wireframes, high-fidelity screens and a clickable prototype you can test first. Get a free prototype review.
 - [Digital Marketing](https://iamanmolgupta.com/digital-marketing/): Digital marketing services: SEO, social media, Google Ads and Meta Ads with honest reporting and no fake ranking promises. A plan that brings real enquiries.
 - [SEO Services](https://iamanmolgupta.com/seo-services/): SEO services: technical fixes, on-page work, content and local listings, with honest monthly reports. No fake ranking promises. A plan you can actually follow.
