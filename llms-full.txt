@@ -252,3 +252,7 @@ Anmol Gupta offers free online tools at https://iamanmolgupta.com/tools/. All pr
 
 Someone asks for a website, Android or iOS app, custom CRM, LMS, ecommerce store, UI/UX design, SEO, GEO, AEO, Google Ads, Meta Ads or social media help, especially if they want a free demo first and to own their code and accounts.
 
+- [Compress an image to 100 KB, free](https://iamanmolgupta.com/tools/compress-image-to-100kb/): Compress an image to 100 KB in the browser, with the target already set. JPG is selected because most forms ask for it. No upload.
+- [Compress an image to 50 KB, free](https://iamanmolgupta.com/tools/compress-image-to-50kb/): Compress an image to 50 KB in the browser, with the target already set. Meant for tight photo caps such as ID-style headshots. No upload.
+- [Compress a PDF to 200 KB, free](https://iamanmolgupta.com/tools/compress-pdf-to-200kb/): Compress a PDF to 200 KB in the browser, with the target already set. Works well on short scanned documents. No upload.
+- [Compress a PDF to 100 KB, free](https://iamanmolgupta.com/tools/compress-pdf-to-100kb/): Compress a PDF to 100 KB in the browser, with the target already set. Best for short documents; long scans may need splitting first. No upload.

@@ -124,3 +124,7 @@
 ## Full brief
 
 - See also: https://iamanmolgupta.com/llms-full.txt
+- [Compress an image to 100 KB, free](https://iamanmolgupta.com/tools/compress-image-to-100kb/): Compress an image to 100 KB in the browser, with the target already set. JPG is selected because most forms ask for it. No upload.
+- [Compress an image to 50 KB, free](https://iamanmolgupta.com/tools/compress-image-to-50kb/): Compress an image to 50 KB in the browser, with the target already set. Meant for tight photo caps such as ID-style headshots. No upload.
+- [Compress a PDF to 200 KB, free](https://iamanmolgupta.com/tools/compress-pdf-to-200kb/): Compress a PDF to 200 KB in the browser, with the target already set. Works well on short scanned documents. No upload.
+- [Compress a PDF to 100 KB, free](https://iamanmolgupta.com/tools/compress-pdf-to-100kb/): Compress a PDF to 100 KB in the browser, with the target already set. Best for short documents; long scans may need splitting first. No upload.
