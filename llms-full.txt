@@ -147,6 +147,7 @@ Clients worldwide (remote). Meetings run over WhatsApp, calls and video.
 
 ## Blog guides
 
+- [Custom Software Development Cost in 2026 | Anmol Gupta](https://iamanmolgupta.com/blog/custom-software-development-cost/): How much does custom software development cost? The real cost drivers, pricing models, running costs, build vs buy maths and how to get an accurate quote.
 - [How Much Does SEO Cost Per Month in 2026? | Anmol Gupta](https://iamanmolgupta.com/blog/how-much-does-seo-cost/): How much does SEO cost per month in 2026? Typical monthly, audit and hourly SEO pricing, what each budget buys and how to judge a quote. By Anmol Gupta.
 - [How Much Does It Cost to Build a SaaS? | Anmol Gupta](https://iamanmolgupta.com/blog/saas-development-cost/): How much does it cost to build a SaaS in 2026? Typical MVP to enterprise ranges, monthly costs and a step-by-step plan. Get a free SaaS scope plan.
 - [AI Chatbot Cost for Small Business (2026) | Anmol Gupta](https://iamanmolgupta.com/blog/ai-chatbot-cost-small-business/): What does an AI chatbot or AI agent cost a small business in 2026? Typical price ranges, monthly running costs and how to start. Get a free chatbot plan.
