@@ -147,6 +147,7 @@ Clients worldwide (remote). Meetings run over WhatsApp, calls and video.
 
 ## Blog guides
 
+- [App Development Process, Step by Step | Anmol Gupta](https://iamanmolgupta.com/blog/app-development-process/): What is the app development process? The 8 steps from idea to App Store and Google Play launch, what happens in each and what to prepare first.
 - [Website Maintenance Cost in 2026 | Anmol Gupta](https://iamanmolgupta.com/blog/website-maintenance-cost/): How much does website maintenance cost? What it includes, which costs repeat every year, how developers charge and how to compare maintenance plans.
 - [Custom Software Development Cost in 2026 | Anmol Gupta](https://iamanmolgupta.com/blog/custom-software-development-cost/): How much does custom software development cost? The real cost drivers, pricing models, running costs, build vs buy maths and how to get an accurate quote.
 - [How Much Does SEO Cost Per Month in 2026? | Anmol Gupta](https://iamanmolgupta.com/blog/how-much-does-seo-cost/): How much does SEO cost per month in 2026? Typical monthly, audit and hourly SEO pricing, what each budget buys and how to judge a quote. By Anmol Gupta.
