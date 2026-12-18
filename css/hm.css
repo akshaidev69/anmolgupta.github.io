@@ -259,3 +259,6 @@ html.pl #pl{display:none!important}
 
 @media(max-width:960px){.fx-cols{grid-template-columns:1fr 1fr}.fx-cols>div:first-child{grid-column:1/-1}}
 .ph3 img{height:auto}
+
+/* Mobile/tablet fix (18 Dec 2026): About card must not stick over the experience timeline once the About grid is single-column */
+@media (max-width:900px){.h3 .about-card,.about-card{position:static!important;top:auto!important}}
