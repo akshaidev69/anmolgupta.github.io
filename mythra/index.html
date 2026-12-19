@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://iamanmolgupta.com/mythra/assets/hero_banner.webp" />
 <meta name="theme-color" content="#070b14" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230f172a%27/%3E%3Cpath d=%27M7 24V8l9 7 9-7v16%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="css/app.min.css?v=8" />
+<link rel="stylesheet" href="css/app.min.css?v=9" />
 </head>
 <body>
 <div class="bg-grid" aria-hidden="true"></div>
@@ -155,6 +155,22 @@
         <button type="button" class="sec-link" data-view="explore">See All &rarr;</button>
       </div>
       <div class="comic-grid home-poster-grid" id="homeGrid"></div>
+
+      <div id="homePopularSection" hidden>
+        <div class="sec-head">
+          <h2 class="sec-title"><span aria-hidden="true">&#9889;</span> POPULAR TODAY</h2>
+          <button type="button" class="sec-link" data-view="explore">See All &rarr;</button>
+        </div>
+        <div class="comic-grid home-poster-grid" id="homePopularGrid"></div>
+      </div>
+
+      <div id="homeNewSection" hidden>
+        <div class="sec-head">
+          <h2 class="sec-title"><span aria-hidden="true">&#127381;</span> NEW RELEASES</h2>
+          <button type="button" class="sec-link" data-view="explore">See All &rarr;</button>
+        </div>
+        <div class="comic-grid home-poster-grid" id="homeNewGrid"></div>
+      </div>
     </section>
 
     <!-- BROWSE / EXPLORE VIEW -->
@@ -169,6 +185,12 @@
         <button type="button" class="pill" data-genre="Cyberpunk">Cyberpunk</button>
         <button type="button" class="pill" data-genre="Action">Action</button>
         <button type="button" class="pill" data-genre="Suspense">Suspense</button>
+        <button type="button" class="pill" data-genre="Fantasy">Fantasy</button>
+        <button type="button" class="pill" data-genre="Magic">Magic</button>
+        <button type="button" class="pill" data-genre="Mystery">Mystery</button>
+        <button type="button" class="pill" data-genre="Horror">Horror</button>
+        <button type="button" class="pill" data-genre="Adventure">Adventure</button>
+        <button type="button" class="pill" data-genre="Romance">Romance</button>
         <button type="button" class="pill" data-genre="Originals">Originals</button>
       </div>
       <div class="filter-bar">
@@ -229,6 +251,7 @@
         <p>The #1 most-read 3D hardcover graphic novel on Mythra this week.</p>
       </div>
       <div id="trendingSpotlight"></div>
+      <div class="comic-grid home-poster-grid section-more-grid" id="trendingGrid"></div>
     </section>
 
     <!-- ORIGINALS VIEW -->
@@ -238,6 +261,7 @@
         <p>Exclusive full-story graphic novels crafted for Mythra's 3D hardcover book reader.</p>
       </div>
       <div id="originalsShowcase"></div>
+      <div class="comic-grid home-poster-grid section-more-grid" id="originalsGrid"></div>
     </section>
 
     <!-- MY LIBRARY VIEW -->
@@ -442,6 +466,6 @@
 </section>
 
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="js/app.min.js?v=8"></script>
+<script src="js/app.min.js?v=9"></script>
 </body>
 </html>
