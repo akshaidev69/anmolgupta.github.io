@@ -9,11 +9,11 @@
         "style": "cyan"
       },
       {
-        "text": "ACTION",
+        "text": "CYBERPUNK",
         "style": "slate"
       },
       {
-        "text": "EXCLUSIVE",
+        "text": "32 PAGES",
         "style": "violet"
       },
       {
@@ -21,7 +21,7 @@
         "style": "cyan"
       }
     ],
-    "synopsis": "Year 2194. When Lord Malakor tears open a black-hole temporal rift above Aethelgard Orbital Citadel—freezing two million lives in solid time-static—only Kaelen Vance in the Chrono Exosuit and Commander Lyra Chen can shatter the eclipse. Read the complete 14-page graphic novel in our 3D hardcover page-flip reader.",
+    "synopsis": "Year 2194. When Commander Vexen and the Eclipse Syndicate freeze time over Neo-Aethel, steal the Astral Dial, and kidnap Mentor Orin, Kael Vance (Chrono Knight) and cyber-archivist Zara Voss descend into the neon Under-Spire and storm the floating Eclipse Citadel—triggering a mind-bending Part 2 cliffhanger. Read the complete 32-page hardcover graphic novel in our 3D page-flip reader.",
     "banner": "assets/hero_banner.webp",
     "rating": 4.9,
     "reviews": "12.4k"
@@ -31,7 +31,7 @@
       "id": "chrono-knight-eclipse-1",
       "title": "Chrono Knight: Eclipse",
       "issue": "ISSUE #01",
-      "subtitle": "Chapter One: The Shattered Clock",
+      "subtitle": "Chapter One: The Broken Clocktower",
       "format": "Graphic Novel",
       "origin": "Mythra Originals · 3D Hardcover",
       "status": "Complete",
@@ -42,107 +42,144 @@
       "artist": "Presented by Anmol Gupta",
       "genres": [
         "Sci-Fi",
+        "Cyberpunk",
         "Action",
+        "Suspense",
         "Originals"
+      ],
+      "tags": [
+        "Sci-Fi",
+        "Cyberpunk",
+        "Action",
+        "Suspense",
+        "Time Travel",
+        "Chrono Knight",
+        "Eclipse",
+        "Neo-Aethel",
+        "Mythra Originals",
+        "3D Hardcover"
+      ],
+      "characters": [
+        "Kael Vance",
+        "Kaelen Vance",
+        "Chrono Knight",
+        "Zara Voss",
+        "Mentor Orin",
+        "Commander Vexen",
+        "Future Kael"
       ],
       "cover": "assets/ck_cover_front.webp",
       "thumbCover": "assets/thumb_ck_cover_front.webp",
       "backCover": "assets/ck_cover_back.webp",
       "thumbBackCover": "assets/thumb_ck_cover_back.webp",
       "featured": true,
-      "synopsis": "In 2194, two million people live peacefully aboard Aethelgard Orbital Citadel—until a dark solar eclipse tears open in Sector Zero. From the violet rift emerges Lord Malakor's obsidian dreadnought, freezing every orbital defense in time-static. Only Kaelen Vance (Chrono Knight) and Commander Lyra Chen stand between humanity and eternal silence.",
+      "synopsis": "In 2194, Neo-Aethel's Grand Chrono Clocktower freezes mid-tick as Commander Vexen and the Eclipse Syndicate breach the Chrono Vault, steal the Astral Dial, and capture Mentor Orin. Across 30 full illustrated story pages and six pulse-pounding acts—from the neon Under-Spire to a battle above a frozen world—Kael Vance and cyber-archivist Zara Voss unlock the Eclipse Blade Armor, only to unleash a jaw-dropping timeline twist.",
       "cast": [
         {
-          "name": "Kaelen Vance",
+          "name": "Kael Vance",
           "alias": "Chrono Knight",
-          "role": "Hero · Citadel Defender",
+          "role": "Hero · Guardian of Neo-Aethel",
           "accent": "cyan",
-          "bio": "Pilots the experimental Chrono Exosuit—capable of outrunning frozen time with twin cyan-violet energy blades."
+          "bio": "Pilots the obsidian-cyan Chrono Exosuit and awakens the legendary Eclipse Blade Armor—capable of outrunning frozen time."
         },
         {
-          "name": "Commander Lyra Chen",
-          "alias": "Tactical Chief",
-          "role": "Aethelgard Fleet Bridge",
+          "name": "Zara Voss",
+          "alias": "Cyber-Archivist",
+          "role": "Tactical Hacker · Vault Zero",
           "accent": "sky",
-          "bio": "Commands the orbital citadel's solar-grid defenses and serves as Kaelen's real-time tactical lifeline."
+          "bio": "Tracks temporal anomalies through the neon Under-Spire and unlocks the First Knight's prophecy—hiding an obsidian-gold secret."
         },
         {
-          "name": "Lord Malakor",
-          "alias": "The Rift Warlord",
-          "role": "Antagonist · Dead Timeline",
+          "name": "Commander Vexen",
+          "alias": "Eclipse Syndicate Warlord",
+          "role": "Antagonist · Zero Hour",
           "accent": "violet",
-          "bio": "Exiled tyrant commanding an obsidian dreadnought powered by a forbidden Temporal Rift Core."
+          "bio": "Steals the Astral Dial and wires Mentor Orin into the floating Eclipse Citadel's Rift Engine to claim Neo-Aethel's timeline."
         }
       ],
       "storyArc": [
         {
           "step": "01",
-          "title": "Prologue & Cast",
-          "pages": "Page 1",
+          "title": "The Broken Clocktower",
+          "pages": "Pages 1–5",
           "pageIdx": 1,
-          "desc": "Meet Kaelen Vance, Commander Lyra Chen, and Lord Malakor before the eclipse strikes."
+          "desc": "Meet Kael Vance, Zara Voss, Mentor Orin, and Vexen as the first time-freeze anomaly locks Neo-Aethel."
         },
         {
           "step": "02",
-          "title": "The Rift Attack",
-          "pages": "Pages 2–4",
-          "pageIdx": 2,
-          "desc": "A black-hole anomaly opens above Aethelgard as Malakor's dreadnought freezes the orbital ring."
+          "title": "Shadows of the Eclipse",
+          "pages": "Pages 6–10",
+          "pageIdx": 6,
+          "desc": "Vexen breaches the Chrono Vault, steals the Astral Dial, and forces Kael into a narrow escape."
         },
         {
           "step": "03",
-          "title": "Clash & Overdrive",
-          "pages": "Pages 5–9",
-          "pageIdx": 5,
-          "desc": "Chrono Knight boards the warship, survives a shattered visor, and unleashes Solar Overdrive."
+          "title": "Into the Under-Spire",
+          "pages": "Pages 11–15",
+          "pageIdx": 11,
+          "desc": "Kael & Zara uncover the First Knight's prophecy in Vault Zero and survive a Chrono-Wraith ambush."
         },
         {
           "step": "04",
-          "title": "Dawn & Epilogue",
-          "pages": "Pages 10–12",
-          "pageIdx": 10,
-          "desc": "Sunlight returns to Aethelgard—while the mysterious Clockwork Council awakens for Issue #2."
+          "title": "The Shattered Hourglass",
+          "pages": "Pages 26–30",
+          "pageIdx": 26,
+          "desc": "After the sky-shattering battle, Future Kael steps through a crimson void—unleashing a crazy Issue #02 cliffhanger."
         }
       ],
       "chapters": [
         {
           "num": 1,
-          "title": "Prologue: Cast & World Guide",
+          "title": "Act I: The Broken Clocktower",
           "date": "Issue #01",
-          "pages": "Page 1",
+          "pages": "Pages 1–5",
           "startPage": 1,
+          "summary": "Neo-Aethel world-building, cast dossier (Kael Vance, Zara Voss, Mentor Orin), and the first time-freeze anomaly.",
           "free": true
         },
         {
           "num": 2,
-          "title": "Act I: The Eclipse Awakens",
+          "title": "Act II: Shadows of the Eclipse",
           "date": "Issue #01",
-          "pages": "Pages 2–4",
-          "startPage": 2,
+          "pages": "Pages 6–10",
+          "startPage": 6,
+          "summary": "The Eclipse Syndicate storms the Chrono Vault; Vexen steals the Astral Dial and captures Orin; Kael's narrow escape.",
           "free": true
         },
         {
           "num": 3,
-          "title": "Act II: Clash on the Dreadnought",
+          "title": "Act III: Into the Under-Spire",
           "date": "Issue #01",
-          "pages": "Pages 5–7",
-          "startPage": 5,
+          "pages": "Pages 11–15",
+          "startPage": 11,
+          "summary": "Kael & Zara track the golden echo into the neon Under-Spire, uncover the First Knight prophecy, and battle Chrono-Wraiths.",
           "free": true
         },
         {
           "num": 4,
-          "title": "Act III: Solar Overdrive & Dawn",
+          "title": "Act IV: The Betrayal at Zero Hour",
           "date": "Issue #01",
-          "pages": "Pages 8–10",
-          "startPage": 8,
+          "pages": "Pages 16–20",
+          "startPage": 16,
+          "summary": "Storming the floating Eclipse Citadel; Mentor Orin trapped inside the Rift Machine; Kael unlocks his Eclipse Blade Armor.",
           "free": true
         },
         {
           "num": 5,
-          "title": "Epilogue: The Clockwork Council & Recap",
+          "title": "Act V: Battle Above a Frozen World",
           "date": "Issue #01",
-          "pages": "Pages 11–12",
-          "startPage": 11,
+          "pages": "Pages 21–25",
+          "startPage": 21,
+          "summary": "All-out clash across floating time-shards; Zara's solar-grid gambit; Kael defeats Vexen and reaches the Eclipse Core.",
+          "free": true
+        },
+        {
+          "num": 6,
+          "title": "Act VI: The Shattered Hourglass (Part 2 Cliffhanger)",
+          "date": "Issue #01",
+          "pages": "Pages 26–30",
+          "startPage": 26,
+          "summary": "The sky cracks like obsidian glass, Future Kael steps out of the void, Zara's eyes ignite obsidian-gold, and Issue #02 begins.",
           "free": true
         }
       ],
@@ -158,7 +195,25 @@
         "assets/ck_p09.webp",
         "assets/ck_p10.webp",
         "assets/ck_p11.webp",
-        "assets/ck_p12.webp"
+        "assets/ck_p12.webp",
+        "assets/ck_p13.webp",
+        "assets/ck_p14.webp",
+        "assets/ck_p15.webp",
+        "assets/ck_p16.webp",
+        "assets/ck_p17.webp",
+        "assets/ck_p18.webp",
+        "assets/ck_p19.webp",
+        "assets/ck_p20.webp",
+        "assets/ck_p21.webp",
+        "assets/ck_p22.webp",
+        "assets/ck_p23.webp",
+        "assets/ck_p24.webp",
+        "assets/ck_p25.webp",
+        "assets/ck_p26.webp",
+        "assets/ck_p27.webp",
+        "assets/ck_p28.webp",
+        "assets/ck_p29.webp",
+        "assets/ck_p30.webp"
       ],
       "thumbs": [
         "assets/thumb_ck_p01.webp",
@@ -172,7 +227,25 @@
         "assets/thumb_ck_p09.webp",
         "assets/thumb_ck_p10.webp",
         "assets/thumb_ck_p11.webp",
-        "assets/thumb_ck_p12.webp"
+        "assets/thumb_ck_p12.webp",
+        "assets/thumb_ck_p13.webp",
+        "assets/thumb_ck_p14.webp",
+        "assets/thumb_ck_p15.webp",
+        "assets/thumb_ck_p16.webp",
+        "assets/thumb_ck_p17.webp",
+        "assets/thumb_ck_p18.webp",
+        "assets/thumb_ck_p19.webp",
+        "assets/thumb_ck_p20.webp",
+        "assets/thumb_ck_p21.webp",
+        "assets/thumb_ck_p22.webp",
+        "assets/thumb_ck_p23.webp",
+        "assets/thumb_ck_p24.webp",
+        "assets/thumb_ck_p25.webp",
+        "assets/thumb_ck_p26.webp",
+        "assets/thumb_ck_p27.webp",
+        "assets/thumb_ck_p28.webp",
+        "assets/thumb_ck_p29.webp",
+        "assets/thumb_ck_p30.webp"
       ]
     }
   ]
