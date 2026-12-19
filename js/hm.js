@@ -57,4 +57,31 @@ if(sc&&!reduce){
 }
 /* year */
 var y=qs('#yr');if(y)y.textContent=new Date().getFullYear();
+
+/* open lead popup form (#lp) on all LetsConnect / Book-a-free-call / Get-a-free-demo CTAs */
+(function(){
+ var lp=qs('#lp'); if(!lp) return;
+ function openLp(){
+  if(dr&&dr.classList.contains('open')){dr.classList.remove('open');if(bg)bg.setAttribute('aria-expanded','false')}
+  lp.hidden=false;
+  requestAnimationFrame(function(){lp.classList.add('on')});
+  d.body.style.overflow='hidden';
+  var inp=qs('input[name="name"]',lp); if(inp) setTimeout(function(){try{inp.focus()}catch(e){}},80);
+ }
+ function closeLp(){
+  lp.classList.remove('on');
+  setTimeout(function(){lp.hidden=true;d.body.style.overflow=''},260);
+ }
+ qsa('[data-close]',lp).forEach(function(el){el.addEventListener('click',closeLp)});
+ d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!lp.hidden)closeLp()});
+ d.addEventListener('click',function(e){
+  var a=e.target&&e.target.closest?e.target.closest('a,button'):null;
+  if(!a||a.closest('#lp')||a.classList.contains('wa-float')) return;
+  var href=(a.getAttribute('href')||'').toLowerCase();
+  var txt=(a.textContent||'').replace(/\s+/g,' ').trim().toLowerCase();
+  var isLets=href.indexOf('letsconnect.iamanmolgupta.com')!==-1;
+  var isCta=a.classList.contains('btn')&&(/book a free|free demo|free call|book a call|free 15-min/.test(txt));
+  if(isLets||isCta){e.preventDefault();openLp()}
+ },true);
+})();
 })();
