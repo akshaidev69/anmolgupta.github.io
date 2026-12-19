@@ -1,0 +1,89 @@
+/* Internal pages: v3 light theme alignment (19 Dec 2026). Loaded after style.css, motion.css and hm.css on main-site internal pages only. */
+body.h3i{background:#fff;color:var(--text)}
+.h3i ::selection{background:#e4dbff;color:#1b1930}
+
+/* hero */
+.h3i .phero{padding:clamp(36px,5vw,64px) 0 clamp(40px,5vw,64px);background:radial-gradient(760px 420px at 92% 0%,rgba(139,92,246,.14),transparent 70%),radial-gradient(620px 380px at 0% 100%,rgba(255,138,76,.12),transparent 70%),linear-gradient(#fbfaff,#fff);border-bottom:1px solid var(--line)}
+.h3i .phero::before,.h3i .phero::after{display:none}
+.h3i .phero h1{letter-spacing:-.035em}
+.h3i .crumb{color:var(--muted)}
+.h3i .crumb a{color:var(--muted)}
+.h3i .crumb a:hover{color:var(--pur)}
+.h3i section{padding:clamp(56px,7vw,88px) 0}
+.h3i .phero{padding:clamp(36px,5vw,64px) 0 clamp(40px,5vw,64px)}
+.h3i .eyebrow,.h3i .qa-label,.h3i .tl .when,.h3i .pt-n,.h3i .about-facts dt{color:#6b3cf5}
+
+/* links */
+.h3i a.inl{color:#5b2ee0;text-decoration-color:rgba(91,46,224,.35)}
+.h3i a.inl:hover{color:#3f1fb0;text-decoration-color:#3f1fb0}
+
+/* cards & boxes */
+.h3i .card,.h3i .step,.h3i .deliv li,.h3i .cinfo a,.h3i .cinfo div.ci,.h3i form.cform,.h3i .side-box,.h3i .about-facts,.h3i .calc-form,.h3i .shot-fig,.h3i .mini-stats div,.h3i .brand-fig{background:#fff;border-color:var(--line);box-shadow:var(--sh)}
+.h3i .card:hover,.h3i .proj:hover{background:#fff;border-color:#cfc8ee}
+.h3i .card .more,.h3i .card:hover .more{color:#6b3cf5}
+.h3i .card .ic,.h3i .cinfo .ic{background:#f1ecff;border-color:transparent}
+.h3i .step,.h3i .pt-body,.h3i .side-box,.h3i .post-card{color:var(--text)}
+.h3i .post-card{border:1px solid var(--line);box-shadow:var(--sh)}
+.h3i .post-card .pc-thumb{background:var(--bg2)}
+.h3i .quick-answer{background:linear-gradient(135deg,#f4f0ff,#fff);border-color:#ddd5f7;border-left:4px solid #6b3cf5;box-shadow:var(--sh)}
+.h3i .post-cta,.h3i .quote-box,.h3i .grad-box,.h3i .about-card,.h3i .calc-result{background:linear-gradient(135deg,#f4f0ff,#fff6ef);border-color:#e2dbf5;box-shadow:var(--sh)}
+.h3i .quote-box p,.h3i .calc-sub,.h3i .calc-cmp{color:var(--muted)}
+.h3i .calc-cmp{background:#fff}
+.h3i .prose{color:#34314d}
+.h3i .prose h2,.h3i .prose h3,.h3i .prose strong{color:var(--text)}
+.h3i .prose li::marker{color:#6b3cf5}
+.h3i .prose blockquote{border-left:3px solid #6b3cf5;color:var(--muted)}
+.h3i .prose table{border-collapse:collapse;width:100%}
+.h3i .prose th,.h3i .prose td{border:1px solid var(--line);padding:10px 12px;color:var(--text)}
+.h3i .prose th{background:var(--bg2)}
+.h3i .prose code,.h3i .prose pre{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:8px}
+.h3i .side-box li a{color:var(--muted)}
+.h3i .side-box li a:hover{color:#6b3cf5}
+.h3i .tag{background:var(--bg2);border-color:var(--line);color:var(--muted)}
+.h3i .faq summary::after{color:#6b3cf5}
+.h3i .faq details summary:hover{color:#6b3cf5}
+.h3i .filters button{background:#fff;color:var(--muted)}
+.h3i .filters button.on,.h3i .filters button:hover{background:#6b3cf5;color:#fff;border-color:#6b3cf5}
+.h3i .proj .links a.live{background:#6b3cf5}
+.h3i .proj .links a:hover{border-color:#b9b2e0}
+.h3i .proj .thumb{background:var(--bg2)}
+.h3i .free,.h3i .pt-body .free{background:rgba(18,163,107,.12);color:#0d7a50}
+.h3i .pt-step.lit .pt-dot{box-shadow:0 0 0 6px rgba(107,60,245,.1),0 10px 30px -10px rgba(107,60,245,.6)}
+
+/* forms & calculators */
+.h3i .cform input,.h3i .cform select,.h3i .cform textarea,.h3i .calc-form input[type=number],.h3i .calc-form select{background:#fff;border-color:var(--line2);color:var(--text)}
+.h3i .cform input::placeholder,.h3i .cform textarea::placeholder{color:#9a97b3}
+.h3i .calc-checks label,.h3i .calc-opts label,.h3i .seg{background:#fff}
+.h3i .calc-checks label:hover,.h3i .calc-opts label:hover{border-color:#cfc8ee;background:var(--bg2)}
+.h3i .calc-checks input,.h3i .calc-opts input{accent-color:#6b3cf5}
+.h3i .seg button[aria-pressed=true]{background:#6b3cf5;color:#fff}
+.h3i .lp-box{background:#fff;box-shadow:0 40px 80px -20px rgba(27,25,48,.35)}
+.h3i .lp-x{background:var(--bg2)}
+.h3i .lp-x:hover{background:#ece8f8}
+
+/* buttons */
+.h3i .btn-white{border-radius:12px}
+.h3i .cta-box .btn-white{border-radius:12px}
+
+/* light scrollbar on internal pages (custom cursor kept) */
+html:has(body.h3i){scrollbar-color:#c9c3e3 #f4f2fa}
+html:has(body.h3i)::-webkit-scrollbar-track{background:#f4f2fa;border-left-color:var(--line,#e6e3f0)}
+html:has(body.h3i)::-webkit-scrollbar-thumb{border-color:#f4f2fa}
+
+/* 404 */
+.h3i .nf{padding:clamp(60px,9vw,120px) 0;text-align:center}
+
+/* CRM live-demo section is a dark band (hm.css paints #crm-demo navy) but the internal page lacks .dk, so apply the v3 dark-band tokens there */
+.h3i #crm-demo{--bg:#15132b;--bg2:#1b1838;--card:#201d42;--card2:#262250;--text:#f1effc;--muted:#bdb8de;--dim:#8f8ab5;--line:rgba(255,255,255,.1);--line2:rgba(255,255,255,.18);color:#f1effc}
+.h3i #crm-demo .eyebrow{color:#b69cff}
+.h3i #crm-demo h2,.h3i #crm-demo h3{color:#f1effc}
+.h3i #crm-demo .lead{color:#bdb8de}
+
+/* inline peach accent links -> readable purple on light */
+.h3i a.more[style*="--peach"]{color:#6b3cf5!important}
+
+/* Custom cursor on the light theme: same dot + trailing glow animation, dot tinted peach so it stays crisp on white */
+html.cursor-on .cursor-dot{background:#FF8A4C;box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 0 10px rgba(255,138,76,.85),0 0 18px rgba(240,97,154,.55)}
+html.cursor-on.is-hovering .cursor-dot{background:#8B5CF6;box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 0 12px rgba(139,92,246,.7),0 0 20px rgba(240,97,154,.45)}
+html.cursor-on .cursor-glow{border-color:rgba(240,97,154,.55);background:radial-gradient(circle,rgba(240,97,154,.22) 0,rgba(139,92,246,.12) 55%,transparent 70%)}
+html.cursor-on.is-hovering .cursor-glow{border-color:rgba(139,92,246,.6);background:radial-gradient(circle,rgba(139,92,246,.22) 0,rgba(240,97,154,.14) 58%,transparent 72%)}
