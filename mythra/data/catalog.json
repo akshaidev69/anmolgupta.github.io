@@ -1,0 +1,391 @@
+{
+  "featuredId": "last-horizon",
+  "hero": {
+    "kicker": "ENTER THE MULTIVERSE · FEATURED PREMIERE",
+    "title": "THE LAST HORIZON #1",
+    "badges": [
+      {
+        "text": "SCI-FI",
+        "style": "cyan"
+      },
+      {
+        "text": "ACTION",
+        "style": "slate"
+      },
+      {
+        "text": "3D HARDCOVER",
+        "style": "violet"
+      },
+      {
+        "text": "EPISODE 1 OUT NOW",
+        "style": "cyan"
+      }
+    ],
+    "synopsis": "Standing at the edge of the last sunlit megacity in the Outer Ring, explorer Kael Mercer discovers an ancient gateway pulsing beneath the orbital station. Experience it in our realistic 3D hardcover book reader.",
+    "banner": "assets/hero_banner.webp",
+    "rating": 4.9,
+    "reviews": "18.2k"
+  },
+  "comics": [
+    {
+      "id": "last-horizon",
+      "title": "The Last Horizon",
+      "issue": "ISSUE #01",
+      "format": "Comic",
+      "origin": "Hardcover · Global",
+      "status": "Ongoing",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "18.2k",
+      "creator": "Alan Vance",
+      "artist": "Elena Rostova",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "cover": "assets/cover_last_horizon.webp",
+      "thumbCover": "assets/thumb_cover_last_horizon.webp",
+      "backCover": null,
+      "featured": true,
+      "synopsis": "Standing at the edge of the last sunlit megacity in the Outer Ring, explorer Kael Mercer discovers an ancient gateway pulsing beneath the orbital station. Flip through the full 3D hardcover edition with realistic page-curl physics and ambient paper audio.",
+      "pages": [
+        "assets/page_01.webp",
+        "assets/page_02.webp",
+        "assets/page_03.webp",
+        "assets/page_04.webp",
+        "assets/page_05.webp",
+        "assets/page_06.webp"
+      ],
+      "thumbs": [
+        "assets/thumb_page_01.webp",
+        "assets/thumb_page_02.webp",
+        "assets/thumb_page_03.webp",
+        "assets/thumb_page_04.webp",
+        "assets/thumb_page_05.webp",
+        "assets/thumb_page_06.webp"
+      ],
+      "chapters": [
+        {
+          "num": 1,
+          "title": "Chapter 1 — First Dawn (3D Hardcover)",
+          "date": "Dec 19, 2026",
+          "pages": "6 Painted Pages",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Chapter 2 — The Ringed Breach",
+          "date": "Dec 12, 2026",
+          "pages": "28 Pages",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Chapter 3 — Citadels of Glass",
+          "date": "Dec 05, 2026",
+          "pages": "30 Pages",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Chapter 4 — Eclipse Protocol",
+          "date": "Nov 28, 2026",
+          "pages": "32 Pages",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "nightfall-protocol",
+      "title": "Nightfall Protocol",
+      "issue": "ISSUE #01",
+      "format": "Comic",
+      "origin": "Series · Global",
+      "status": "Ongoing",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "12.4k",
+      "creator": "Alan Vance",
+      "artist": "Jin-Woo Park",
+      "genres": [
+        "Cyberpunk",
+        "Sci-Fi",
+        "Action"
+      ],
+      "cover": "assets/cover_nightfall_protocol.webp",
+      "thumbCover": "assets/cover_nightfall_protocol.webp",
+      "backCover": null,
+      "featured": false,
+      "synopsis": "In a neon-drenched megacity swallowed by permanent eclipse, a cybernetic operative uncovers a countdown sequence designed to overwrite human consciousness. Can the remaining resistance crack the Protocol before the grid goes dark?",
+      "pages": [
+        "assets/page_01.webp",
+        "assets/page_02.webp",
+        "assets/page_03.webp",
+        "assets/page_04.webp",
+        "assets/page_05.webp",
+        "assets/page_06.webp"
+      ],
+      "thumbs": [
+        "assets/thumb_page_01.webp",
+        "assets/thumb_page_02.webp",
+        "assets/thumb_page_03.webp",
+        "assets/thumb_page_04.webp",
+        "assets/thumb_page_05.webp",
+        "assets/thumb_page_06.webp"
+      ],
+      "chapters": [
+        {
+          "num": 1,
+          "title": "Chapter 1 — The Midnight Override (3D Edition)",
+          "date": "Dec 14, 2026",
+          "pages": "6 Painted Pages",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Chapter 2 — Synthetic Requiem",
+          "date": "Dec 07, 2026",
+          "pages": "28 Pages",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Chapter 3 — Ground Zero: Sector 9",
+          "date": "Nov 30, 2026",
+          "pages": "30 Pages",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Chapter 4 — Echoes in the Copper Wire",
+          "date": "Nov 23, 2026",
+          "pages": "26 Pages",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "shadow-bound",
+      "title": "Shadow Bound",
+      "issue": "VOL. 12",
+      "format": "Manga",
+      "origin": "Vol. 12 · Global",
+      "status": "Ongoing",
+      "year": 2026,
+      "rating": 4.8,
+      "reviews": "24k",
+      "creator": "Kenji Takahashi",
+      "artist": "Haru Sato",
+      "genres": [
+        "Fantasy",
+        "Action"
+      ],
+      "cover": "assets/cover_shadow_bound.webp",
+      "thumbCover": "assets/cover_shadow_bound.webp",
+      "backCover": null,
+      "featured": false,
+      "synopsis": "Cursed with a spirit katana that devours memories instead of steel, the hooded wanderer Ren hunts the Seven Eclipse Spirits across a fractured realm of mist and forbidden runes.",
+      "pages": [
+        "assets/page_01.webp",
+        "assets/page_02.webp",
+        "assets/page_03.webp",
+        "assets/page_04.webp",
+        "assets/page_05.webp",
+        "assets/page_06.webp"
+      ],
+      "thumbs": [
+        "assets/thumb_page_01.webp",
+        "assets/thumb_page_02.webp",
+        "assets/thumb_page_03.webp",
+        "assets/thumb_page_04.webp",
+        "assets/thumb_page_05.webp",
+        "assets/thumb_page_06.webp"
+      ],
+      "chapters": [
+        {
+          "num": 89,
+          "title": "Chapter 89 — Blade of the Void",
+          "date": "Dec 18, 2026",
+          "pages": "24 Pages",
+          "free": true
+        },
+        {
+          "num": 88,
+          "title": "Chapter 88 — Ash Shrine Awakening",
+          "date": "Dec 11, 2026",
+          "pages": "22 Pages",
+          "free": true
+        },
+        {
+          "num": 87,
+          "title": "Chapter 87 — Pact of Purple Flame",
+          "date": "Dec 04, 2026",
+          "pages": "26 Pages",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "iron-vanguard",
+      "title": "Iron Vanguard",
+      "issue": "ISSUE #07",
+      "format": "Comic",
+      "origin": "Issue #7 · Global",
+      "status": "Ongoing",
+      "year": 2026,
+      "rating": 4.7,
+      "reviews": "9.8k",
+      "creator": "Marcus Cole",
+      "artist": "Devon Cruz",
+      "genres": [
+        "Sci-Fi",
+        "Action"
+      ],
+      "cover": "assets/cover_iron_vanguard.webp",
+      "thumbCover": "assets/cover_iron_vanguard.webp",
+      "backCover": null,
+      "featured": false,
+      "synopsis": "When orbital titans breach the sky-wall, only the gilded Titan-frame Vanguard MK-IX can hold the perimeter while the last defense fleet powers up.",
+      "pages": [
+        "assets/page_01.webp",
+        "assets/page_02.webp",
+        "assets/page_03.webp",
+        "assets/page_04.webp",
+        "assets/page_05.webp",
+        "assets/page_06.webp"
+      ],
+      "thumbs": [
+        "assets/thumb_page_01.webp",
+        "assets/thumb_page_02.webp",
+        "assets/thumb_page_03.webp",
+        "assets/thumb_page_04.webp",
+        "assets/thumb_page_05.webp",
+        "assets/thumb_page_06.webp"
+      ],
+      "chapters": [
+        {
+          "num": 7,
+          "title": "Issue #7 — Bastion of Gold",
+          "date": "Dec 16, 2026",
+          "pages": "30 Pages",
+          "free": true
+        },
+        {
+          "num": 6,
+          "title": "Issue #6 — Sky-Wall Breach",
+          "date": "Dec 09, 2026",
+          "pages": "28 Pages",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "witch-tower",
+      "title": "The Witch's Tower",
+      "issue": "VOL. 09",
+      "format": "Manhwa",
+      "origin": "Vol. 9 · Global",
+      "status": "Completed",
+      "year": 2025,
+      "rating": 4.9,
+      "reviews": "31k",
+      "creator": "Soo-Jin Han",
+      "artist": "Min-Seo Lee",
+      "genres": [
+        "Fantasy",
+        "Mystery"
+      ],
+      "cover": "assets/cover_witch_tower.webp",
+      "thumbCover": "assets/cover_witch_tower.webp",
+      "backCover": null,
+      "featured": false,
+      "synopsis": "High above the starlit spires, archmage Lyra guards an hourglass that rewinds forgotten centuries—until a silver-eyed thief climbs the forbidden thirteenth stair.",
+      "pages": [
+        "assets/page_01.webp",
+        "assets/page_02.webp",
+        "assets/page_03.webp",
+        "assets/page_04.webp",
+        "assets/page_05.webp",
+        "assets/page_06.webp"
+      ],
+      "thumbs": [
+        "assets/thumb_page_01.webp",
+        "assets/thumb_page_02.webp",
+        "assets/thumb_page_03.webp",
+        "assets/thumb_page_04.webp",
+        "assets/thumb_page_05.webp",
+        "assets/thumb_page_06.webp"
+      ],
+      "chapters": [
+        {
+          "num": 64,
+          "title": "Chapter 64 — The Thirteenth Stair",
+          "date": "Dec 10, 2026",
+          "pages": "34 Pages",
+          "free": true
+        },
+        {
+          "num": 63,
+          "title": "Chapter 63 — Starlight Grimoire",
+          "date": "Dec 03, 2026",
+          "pages": "30 Pages",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "chronicles-yuki",
+      "title": "Chronicles of Yuki",
+      "issue": "VOL. 04",
+      "format": "Manga",
+      "origin": "Vol. 4 · Global",
+      "status": "Ongoing",
+      "year": 2026,
+      "rating": 4.8,
+      "reviews": "15.1k",
+      "creator": "Aoi Nakamura",
+      "artist": "Renji Mori",
+      "genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "cover": "assets/cover_chronicles_yuki.webp",
+      "thumbCover": "assets/cover_chronicles_yuki.webp",
+      "backCover": null,
+      "featured": false,
+      "synopsis": "At sunset beneath the crimson pagoda, a wandering swordsman and a shrine keeper forge an oath to recover three celestial scrolls before winter consumes the valley.",
+      "pages": [
+        "assets/page_01.webp",
+        "assets/page_02.webp",
+        "assets/page_03.webp",
+        "assets/page_04.webp",
+        "assets/page_05.webp",
+        "assets/page_06.webp"
+      ],
+      "thumbs": [
+        "assets/thumb_page_01.webp",
+        "assets/thumb_page_02.webp",
+        "assets/thumb_page_03.webp",
+        "assets/thumb_page_04.webp",
+        "assets/thumb_page_05.webp",
+        "assets/thumb_page_06.webp"
+      ],
+      "chapters": [
+        {
+          "num": 19,
+          "title": "Chapter 19 — Crimson Pagoda Oath",
+          "date": "Dec 17, 2026",
+          "pages": "28 Pages",
+          "free": true
+        },
+        {
+          "num": 18,
+          "title": "Chapter 18 — Lanterns of Autumn",
+          "date": "Dec 10, 2026",
+          "pages": "26 Pages",
+          "free": true
+        }
+      ]
+    }
+  ]
+}
