@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#070b14" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230f172a%27/%3E%3Cpath d=%27M7 24V8l9 7 9-7v16%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="../css/app.min.css?v=6" />
+<link rel="stylesheet" href="../css/app.min.css?v=8" />
 </head>
 <body>
 <div class="bg-grid" aria-hidden="true"></div>
@@ -91,32 +91,50 @@
           <p class="sub">Customize metadata before publishing to the catalog.</p>
           <div class="form-row-2">
             <div class="field"><label for="fTitle">Comic Title</label><input id="fTitle" type="text" placeholder="e.g. Cyber Samurai #1" /></div>
-            <div class="field"><label for="fIssue">Issue / Volume</label><input id="fIssue" type="text" value="ISSUE #01" /></div>
+            <div class="field"><label for="fSubtitle">Subtitle / Tagline</label><input id="fSubtitle" type="text" placeholder="e.g. The Shattered Hourglass" /></div>
+          </div>
+          <div class="form-row-2">
+            <div class="field"><label for="fIssue">Issue Label</label><input id="fIssue" type="text" value="ISSUE #01" placeholder="e.g. Issue #01" /></div>
+            <div class="field"><label for="fYear">Year</label><input id="fYear" type="number" min="1900" max="2100" step="1" value="2026" /></div>
           </div>
           <div class="form-row-2">
             <div class="field"><label for="fCreator">Author / Creator</label><input id="fCreator" type="text" value="Anmol Gupta" /></div>
+            <div class="field"><label for="fPublisher">Publisher</label><input id="fPublisher" type="text" value="Mythra Originals" /></div>
+          </div>
+          <div class="form-row-2">
             <div class="field">
               <label for="fFormat">Format</label>
-              <select id="fFormat"><option>Comic</option><option>Manga</option><option>Manhwa</option><option>Graphic Novel</option></select>
+              <select id="fFormat"><option>Graphic Novel</option><option>Comic</option><option>Manga</option><option>Webtoon</option><option>Manhwa</option></select>
+            </div>
+            <div class="field">
+              <label for="fStatus">Status</label>
+              <select id="fStatus"><option>Ongoing</option><option>Completed</option><option>One-Shot</option></select>
             </div>
           </div>
           <div class="form-row-2">
             <div class="field"><label for="fGenres">Genres (comma-separated)</label><input id="fGenres" type="text" value="Sci-Fi, Action" /></div>
-            <div class="field">
-              <label for="fStatus">Status</label>
-              <select id="fStatus"><option>Ongoing</option><option>Completed</option></select>
-            </div>
+            <div class="field"><label for="fRating">Rating (1&ndash;5)</label><input id="fRating" type="number" min="1" max="5" step="0.1" value="4.9" /></div>
           </div>
           <div class="form-row-2">
-            <div class="field"><label for="fRating">Rating (1–5)</label><input id="fRating" type="number" min="1" max="5" step="0.1" value="4.9" /></div>
+            <div class="field"><label for="fTags">Tags (comma-separated)</label><input id="fTags" type="text" placeholder="e.g. Sci-Fi, Cyberpunk, Action, Suspense" /></div>
             <div class="field" style="display:flex;align-items:center;gap:10px;padding-top:22px;">
               <input id="fFeatured" type="checkbox" style="width:18px;height:18px;accent-color:var(--cyan);" />
               <label for="fFeatured" style="margin:0;cursor:pointer;">Set as Featured Hero Premiere</label>
             </div>
           </div>
           <div class="field">
-            <label for="fSynopsis">Synopsis</label>
-            <textarea id="fSynopsis" rows="3" placeholder="Short description shown on the detail page and hardcover back cover..."></textarea>
+            <label for="fSynopsis">Synopsis / Story Brief</label>
+            <textarea id="fSynopsis" rows="4" placeholder="Full story brief shown on the Comic Detail page (not on Home)..."></textarea>
+          </div>
+          <div class="field">
+            <label for="fCast">Cast &amp; Characters (optional)</label>
+            <textarea id="fCast" rows="3" placeholder="Kael Vance | Chrono Knight | Protector of Neo-Aethel"></textarea>
+            <div class="field-hint">One character per line as <b>Name | Role | Short bio</b>. Shown in &ldquo;Meet the Cast &amp; Characters&rdquo; and searchable.</div>
+          </div>
+          <div class="field">
+            <label for="fChapters">Story Chapters / Acts (optional)</label>
+            <textarea id="fChapters" rows="3" placeholder="Act I: Opening Pages | 1 | Meet the heroes&#10;Act II: Rising Action | 6 | The enemy strikes"></textarea>
+            <div class="field-hint">One chapter per line as <b>Title | Start Page | Short summary</b>. Leave blank to auto-generate balanced chapters from your PDF pages!</div>
           </div>
         </div>
       </div>
@@ -173,6 +191,6 @@
 </section>
 
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../js/admin.min.js?v=6"></script>
+<script src="../js/admin.min.js?v=8"></script>
 </body>
 </html>
