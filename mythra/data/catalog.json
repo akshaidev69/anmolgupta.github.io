@@ -1,8 +1,8 @@
 {
-  "featuredId": "last-horizon",
+  "featuredId": "chrono-knight-eclipse-1",
   "hero": {
-    "kicker": "ENTER THE MULTIVERSE · FEATURED PREMIERE",
-    "title": "THE LAST HORIZON #1",
+    "kicker": "ENTER THE MULTIVERSE · MYTHRA ORIGINALS PREMIERE",
+    "title": "CHRONO KNIGHT: ECLIPSE #1",
     "badges": [
       {
         "text": "SCI-FI",
@@ -13,378 +13,166 @@
         "style": "slate"
       },
       {
-        "text": "3D HARDCOVER",
+        "text": "EXCLUSIVE",
         "style": "violet"
       },
       {
-        "text": "EPISODE 1 OUT NOW",
+        "text": "ISSUE #1 COMPLETE",
         "style": "cyan"
       }
     ],
-    "synopsis": "Standing at the edge of the last sunlit megacity in the Outer Ring, explorer Kael Mercer discovers an ancient gateway pulsing beneath the orbital station. Experience it in our realistic 3D hardcover book reader.",
+    "synopsis": "Year 2194. When Lord Malakor tears open a black-hole temporal rift above Aethelgard Orbital Citadel—freezing two million lives in solid time-static—only Kaelen Vance in the Chrono Exosuit and Commander Lyra Chen can shatter the eclipse. Read the complete 14-page graphic novel in our 3D hardcover page-flip reader.",
     "banner": "assets/hero_banner.webp",
     "rating": 4.9,
-    "reviews": "18.2k"
+    "reviews": "12.4k"
   },
   "comics": [
     {
-      "id": "last-horizon",
-      "title": "The Last Horizon",
+      "id": "chrono-knight-eclipse-1",
+      "title": "Chrono Knight: Eclipse",
       "issue": "ISSUE #01",
-      "format": "Comic",
-      "origin": "Hardcover · Global",
-      "status": "Ongoing",
-      "year": 2026,
-      "rating": 4.9,
-      "reviews": "18.2k",
-      "creator": "Alan Vance",
-      "artist": "Elena Rostova",
-      "genres": [
-        "Sci-Fi",
-        "Action"
-      ],
-      "cover": "assets/cover_last_horizon.webp",
-      "thumbCover": "assets/thumb_cover_last_horizon.webp",
-      "backCover": null,
-      "featured": true,
-      "synopsis": "Standing at the edge of the last sunlit megacity in the Outer Ring, explorer Kael Mercer discovers an ancient gateway pulsing beneath the orbital station. Flip through the full 3D hardcover edition with realistic page-curl physics and ambient paper audio.",
-      "pages": [
-        "assets/page_01.webp",
-        "assets/page_02.webp",
-        "assets/page_03.webp",
-        "assets/page_04.webp",
-        "assets/page_05.webp",
-        "assets/page_06.webp"
-      ],
-      "thumbs": [
-        "assets/thumb_page_01.webp",
-        "assets/thumb_page_02.webp",
-        "assets/thumb_page_03.webp",
-        "assets/thumb_page_04.webp",
-        "assets/thumb_page_05.webp",
-        "assets/thumb_page_06.webp"
-      ],
-      "chapters": [
-        {
-          "num": 1,
-          "title": "Chapter 1 — First Dawn (3D Hardcover)",
-          "date": "Dec 19, 2026",
-          "pages": "6 Painted Pages",
-          "free": true
-        },
-        {
-          "num": 2,
-          "title": "Chapter 2 — The Ringed Breach",
-          "date": "Dec 12, 2026",
-          "pages": "28 Pages",
-          "free": true
-        },
-        {
-          "num": 3,
-          "title": "Chapter 3 — Citadels of Glass",
-          "date": "Dec 05, 2026",
-          "pages": "30 Pages",
-          "free": true
-        },
-        {
-          "num": 4,
-          "title": "Chapter 4 — Eclipse Protocol",
-          "date": "Nov 28, 2026",
-          "pages": "32 Pages",
-          "free": true
-        }
-      ]
-    },
-    {
-      "id": "nightfall-protocol",
-      "title": "Nightfall Protocol",
-      "issue": "ISSUE #01",
-      "format": "Comic",
-      "origin": "Series · Global",
-      "status": "Ongoing",
+      "subtitle": "Chapter One: The Shattered Clock",
+      "format": "Graphic Novel",
+      "origin": "Mythra Originals · 3D Hardcover",
+      "status": "Complete",
       "year": 2026,
       "rating": 4.9,
       "reviews": "12.4k",
-      "creator": "Alan Vance",
-      "artist": "Jin-Woo Park",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
       "genres": [
-        "Cyberpunk",
         "Sci-Fi",
-        "Action"
+        "Action",
+        "Originals"
       ],
-      "cover": "assets/cover_nightfall_protocol.webp",
-      "thumbCover": "assets/cover_nightfall_protocol.webp",
-      "backCover": null,
-      "featured": false,
-      "synopsis": "In a neon-drenched megacity swallowed by permanent eclipse, a cybernetic operative uncovers a countdown sequence designed to overwrite human consciousness. Can the remaining resistance crack the Protocol before the grid goes dark?",
-      "pages": [
-        "assets/page_01.webp",
-        "assets/page_02.webp",
-        "assets/page_03.webp",
-        "assets/page_04.webp",
-        "assets/page_05.webp",
-        "assets/page_06.webp"
+      "cover": "assets/ck_cover_front.webp",
+      "thumbCover": "assets/thumb_ck_cover_front.webp",
+      "backCover": "assets/ck_cover_back.webp",
+      "thumbBackCover": "assets/thumb_ck_cover_back.webp",
+      "featured": true,
+      "synopsis": "In 2194, two million people live peacefully aboard Aethelgard Orbital Citadel—until a dark solar eclipse tears open in Sector Zero. From the violet rift emerges Lord Malakor's obsidian dreadnought, freezing every orbital defense in time-static. Only Kaelen Vance (Chrono Knight) and Commander Lyra Chen stand between humanity and eternal silence.",
+      "cast": [
+        {
+          "name": "Kaelen Vance",
+          "alias": "Chrono Knight",
+          "role": "Hero · Citadel Defender",
+          "accent": "cyan",
+          "bio": "Pilots the experimental Chrono Exosuit—capable of outrunning frozen time with twin cyan-violet energy blades."
+        },
+        {
+          "name": "Commander Lyra Chen",
+          "alias": "Tactical Chief",
+          "role": "Aethelgard Fleet Bridge",
+          "accent": "sky",
+          "bio": "Commands the orbital citadel's solar-grid defenses and serves as Kaelen's real-time tactical lifeline."
+        },
+        {
+          "name": "Lord Malakor",
+          "alias": "The Rift Warlord",
+          "role": "Antagonist · Dead Timeline",
+          "accent": "violet",
+          "bio": "Exiled tyrant commanding an obsidian dreadnought powered by a forbidden Temporal Rift Core."
+        }
       ],
-      "thumbs": [
-        "assets/thumb_page_01.webp",
-        "assets/thumb_page_02.webp",
-        "assets/thumb_page_03.webp",
-        "assets/thumb_page_04.webp",
-        "assets/thumb_page_05.webp",
-        "assets/thumb_page_06.webp"
+      "storyArc": [
+        {
+          "step": "01",
+          "title": "Prologue & Cast",
+          "pages": "Page 1",
+          "pageIdx": 1,
+          "desc": "Meet Kaelen Vance, Commander Lyra Chen, and Lord Malakor before the eclipse strikes."
+        },
+        {
+          "step": "02",
+          "title": "The Rift Attack",
+          "pages": "Pages 2–4",
+          "pageIdx": 2,
+          "desc": "A black-hole anomaly opens above Aethelgard as Malakor's dreadnought freezes the orbital ring."
+        },
+        {
+          "step": "03",
+          "title": "Clash & Overdrive",
+          "pages": "Pages 5–9",
+          "pageIdx": 5,
+          "desc": "Chrono Knight boards the warship, survives a shattered visor, and unleashes Solar Overdrive."
+        },
+        {
+          "step": "04",
+          "title": "Dawn & Epilogue",
+          "pages": "Pages 10–12",
+          "pageIdx": 10,
+          "desc": "Sunlight returns to Aethelgard—while the mysterious Clockwork Council awakens for Issue #2."
+        }
       ],
       "chapters": [
         {
           "num": 1,
-          "title": "Chapter 1 — The Midnight Override (3D Edition)",
-          "date": "Dec 14, 2026",
-          "pages": "6 Painted Pages",
+          "title": "Prologue: Cast & World Guide",
+          "date": "Issue #01",
+          "pages": "Page 1",
+          "startPage": 1,
           "free": true
         },
         {
           "num": 2,
-          "title": "Chapter 2 — Synthetic Requiem",
-          "date": "Dec 07, 2026",
-          "pages": "28 Pages",
+          "title": "Act I: The Eclipse Awakens",
+          "date": "Issue #01",
+          "pages": "Pages 2–4",
+          "startPage": 2,
           "free": true
         },
         {
           "num": 3,
-          "title": "Chapter 3 — Ground Zero: Sector 9",
-          "date": "Nov 30, 2026",
-          "pages": "30 Pages",
+          "title": "Act II: Clash on the Dreadnought",
+          "date": "Issue #01",
+          "pages": "Pages 5–7",
+          "startPage": 5,
           "free": true
         },
         {
           "num": 4,
-          "title": "Chapter 4 — Echoes in the Copper Wire",
-          "date": "Nov 23, 2026",
-          "pages": "26 Pages",
+          "title": "Act III: Solar Overdrive & Dawn",
+          "date": "Issue #01",
+          "pages": "Pages 8–10",
+          "startPage": 8,
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "Epilogue: The Clockwork Council & Recap",
+          "date": "Issue #01",
+          "pages": "Pages 11–12",
+          "startPage": 11,
           "free": true
         }
-      ]
-    },
-    {
-      "id": "shadow-bound",
-      "title": "Shadow Bound",
-      "issue": "VOL. 12",
-      "format": "Manga",
-      "origin": "Vol. 12 · Global",
-      "status": "Ongoing",
-      "year": 2026,
-      "rating": 4.8,
-      "reviews": "24k",
-      "creator": "Kenji Takahashi",
-      "artist": "Haru Sato",
-      "genres": [
-        "Fantasy",
-        "Action"
       ],
-      "cover": "assets/cover_shadow_bound.webp",
-      "thumbCover": "assets/cover_shadow_bound.webp",
-      "backCover": null,
-      "featured": false,
-      "synopsis": "Cursed with a spirit katana that devours memories instead of steel, the hooded wanderer Ren hunts the Seven Eclipse Spirits across a fractured realm of mist and forbidden runes.",
       "pages": [
-        "assets/page_01.webp",
-        "assets/page_02.webp",
-        "assets/page_03.webp",
-        "assets/page_04.webp",
-        "assets/page_05.webp",
-        "assets/page_06.webp"
+        "assets/ck_p01.webp",
+        "assets/ck_p02.webp",
+        "assets/ck_p03.webp",
+        "assets/ck_p04.webp",
+        "assets/ck_p05.webp",
+        "assets/ck_p06.webp",
+        "assets/ck_p07.webp",
+        "assets/ck_p08.webp",
+        "assets/ck_p09.webp",
+        "assets/ck_p10.webp",
+        "assets/ck_p11.webp",
+        "assets/ck_p12.webp"
       ],
       "thumbs": [
-        "assets/thumb_page_01.webp",
-        "assets/thumb_page_02.webp",
-        "assets/thumb_page_03.webp",
-        "assets/thumb_page_04.webp",
-        "assets/thumb_page_05.webp",
-        "assets/thumb_page_06.webp"
-      ],
-      "chapters": [
-        {
-          "num": 89,
-          "title": "Chapter 89 — Blade of the Void",
-          "date": "Dec 18, 2026",
-          "pages": "24 Pages",
-          "free": true
-        },
-        {
-          "num": 88,
-          "title": "Chapter 88 — Ash Shrine Awakening",
-          "date": "Dec 11, 2026",
-          "pages": "22 Pages",
-          "free": true
-        },
-        {
-          "num": 87,
-          "title": "Chapter 87 — Pact of Purple Flame",
-          "date": "Dec 04, 2026",
-          "pages": "26 Pages",
-          "free": true
-        }
-      ]
-    },
-    {
-      "id": "iron-vanguard",
-      "title": "Iron Vanguard",
-      "issue": "ISSUE #07",
-      "format": "Comic",
-      "origin": "Issue #7 · Global",
-      "status": "Ongoing",
-      "year": 2026,
-      "rating": 4.7,
-      "reviews": "9.8k",
-      "creator": "Marcus Cole",
-      "artist": "Devon Cruz",
-      "genres": [
-        "Sci-Fi",
-        "Action"
-      ],
-      "cover": "assets/cover_iron_vanguard.webp",
-      "thumbCover": "assets/cover_iron_vanguard.webp",
-      "backCover": null,
-      "featured": false,
-      "synopsis": "When orbital titans breach the sky-wall, only the gilded Titan-frame Vanguard MK-IX can hold the perimeter while the last defense fleet powers up.",
-      "pages": [
-        "assets/page_01.webp",
-        "assets/page_02.webp",
-        "assets/page_03.webp",
-        "assets/page_04.webp",
-        "assets/page_05.webp",
-        "assets/page_06.webp"
-      ],
-      "thumbs": [
-        "assets/thumb_page_01.webp",
-        "assets/thumb_page_02.webp",
-        "assets/thumb_page_03.webp",
-        "assets/thumb_page_04.webp",
-        "assets/thumb_page_05.webp",
-        "assets/thumb_page_06.webp"
-      ],
-      "chapters": [
-        {
-          "num": 7,
-          "title": "Issue #7 — Bastion of Gold",
-          "date": "Dec 16, 2026",
-          "pages": "30 Pages",
-          "free": true
-        },
-        {
-          "num": 6,
-          "title": "Issue #6 — Sky-Wall Breach",
-          "date": "Dec 09, 2026",
-          "pages": "28 Pages",
-          "free": true
-        }
-      ]
-    },
-    {
-      "id": "witch-tower",
-      "title": "The Witch's Tower",
-      "issue": "VOL. 09",
-      "format": "Manhwa",
-      "origin": "Vol. 9 · Global",
-      "status": "Completed",
-      "year": 2025,
-      "rating": 4.9,
-      "reviews": "31k",
-      "creator": "Soo-Jin Han",
-      "artist": "Min-Seo Lee",
-      "genres": [
-        "Fantasy",
-        "Mystery"
-      ],
-      "cover": "assets/cover_witch_tower.webp",
-      "thumbCover": "assets/cover_witch_tower.webp",
-      "backCover": null,
-      "featured": false,
-      "synopsis": "High above the starlit spires, archmage Lyra guards an hourglass that rewinds forgotten centuries—until a silver-eyed thief climbs the forbidden thirteenth stair.",
-      "pages": [
-        "assets/page_01.webp",
-        "assets/page_02.webp",
-        "assets/page_03.webp",
-        "assets/page_04.webp",
-        "assets/page_05.webp",
-        "assets/page_06.webp"
-      ],
-      "thumbs": [
-        "assets/thumb_page_01.webp",
-        "assets/thumb_page_02.webp",
-        "assets/thumb_page_03.webp",
-        "assets/thumb_page_04.webp",
-        "assets/thumb_page_05.webp",
-        "assets/thumb_page_06.webp"
-      ],
-      "chapters": [
-        {
-          "num": 64,
-          "title": "Chapter 64 — The Thirteenth Stair",
-          "date": "Dec 10, 2026",
-          "pages": "34 Pages",
-          "free": true
-        },
-        {
-          "num": 63,
-          "title": "Chapter 63 — Starlight Grimoire",
-          "date": "Dec 03, 2026",
-          "pages": "30 Pages",
-          "free": true
-        }
-      ]
-    },
-    {
-      "id": "chronicles-yuki",
-      "title": "Chronicles of Yuki",
-      "issue": "VOL. 04",
-      "format": "Manga",
-      "origin": "Vol. 4 · Global",
-      "status": "Ongoing",
-      "year": 2026,
-      "rating": 4.8,
-      "reviews": "15.1k",
-      "creator": "Aoi Nakamura",
-      "artist": "Renji Mori",
-      "genres": [
-        "Action",
-        "Fantasy"
-      ],
-      "cover": "assets/cover_chronicles_yuki.webp",
-      "thumbCover": "assets/cover_chronicles_yuki.webp",
-      "backCover": null,
-      "featured": false,
-      "synopsis": "At sunset beneath the crimson pagoda, a wandering swordsman and a shrine keeper forge an oath to recover three celestial scrolls before winter consumes the valley.",
-      "pages": [
-        "assets/page_01.webp",
-        "assets/page_02.webp",
-        "assets/page_03.webp",
-        "assets/page_04.webp",
-        "assets/page_05.webp",
-        "assets/page_06.webp"
-      ],
-      "thumbs": [
-        "assets/thumb_page_01.webp",
-        "assets/thumb_page_02.webp",
-        "assets/thumb_page_03.webp",
-        "assets/thumb_page_04.webp",
-        "assets/thumb_page_05.webp",
-        "assets/thumb_page_06.webp"
-      ],
-      "chapters": [
-        {
-          "num": 19,
-          "title": "Chapter 19 — Crimson Pagoda Oath",
-          "date": "Dec 17, 2026",
-          "pages": "28 Pages",
-          "free": true
-        },
-        {
-          "num": 18,
-          "title": "Chapter 18 — Lanterns of Autumn",
-          "date": "Dec 10, 2026",
-          "pages": "26 Pages",
-          "free": true
-        }
+        "assets/thumb_ck_p01.webp",
+        "assets/thumb_ck_p02.webp",
+        "assets/thumb_ck_p03.webp",
+        "assets/thumb_ck_p04.webp",
+        "assets/thumb_ck_p05.webp",
+        "assets/thumb_ck_p06.webp",
+        "assets/thumb_ck_p07.webp",
+        "assets/thumb_ck_p08.webp",
+        "assets/thumb_ck_p09.webp",
+        "assets/thumb_ck_p10.webp",
+        "assets/thumb_ck_p11.webp",
+        "assets/thumb_ck_p12.webp"
       ]
     }
   ]
