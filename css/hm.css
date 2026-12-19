@@ -262,3 +262,13 @@ html.pl #pl{display:none!important}
 
 /* Mobile/tablet fix (18 Dec 2026): About card must not stick over the experience timeline once the About grid is single-column */
 @media (max-width:900px){.h3 .about-card,.about-card{position:static!important;top:auto!important}}
+
+/* Custom cursor restored on the v3 homepage (19 Dec 2026): keep the light scrollbar instead of the old dark one from motion.css */
+html:has(body.h3){scrollbar-color:#c9c3e3 #f4f2fa}
+html:has(body.h3)::-webkit-scrollbar-track{background:#f4f2fa;border-left-color:#e6e3f0}
+html:has(body.h3)::-webkit-scrollbar-thumb{border-color:#f4f2fa}
+html:has(body.h3)::-webkit-scrollbar-corner{background:#f4f2fa}
+html.cursor-on body.h3 .cursor-dot,html.cursor-on:has(body.h3) .cursor-dot{background:#FF8A4C;box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 0 10px rgba(255,138,76,.85),0 0 18px rgba(240,97,154,.55)}
+html.cursor-on.is-hovering:has(body.h3) .cursor-dot{background:#8B5CF6;box-shadow:0 0 0 1.5px rgba(255,255,255,.9),0 0 12px rgba(139,92,246,.7),0 0 20px rgba(240,97,154,.45)}
+html.cursor-on:has(body.h3) .cursor-glow{border-color:rgba(240,97,154,.55);background:radial-gradient(circle,rgba(240,97,154,.22) 0,rgba(139,92,246,.12) 55%,transparent 70%)}
+html.cursor-on.is-hovering:has(body.h3) .cursor-glow{border-color:rgba(139,92,246,.6);background:radial-gradient(circle,rgba(139,92,246,.22) 0,rgba(240,97,154,.14) 58%,transparent 72%)}
