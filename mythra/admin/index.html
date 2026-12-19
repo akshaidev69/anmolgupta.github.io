@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#070b14" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230f172a%27/%3E%3Cpath d=%27M7 24V8l9 7 9-7v16%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="../css/app.min.css?v=9" />
+<link rel="stylesheet" href="../css/app.min.css?v=11" />
 </head>
 <body>
 <div class="bg-grid" aria-hidden="true"></div>
@@ -127,7 +127,7 @@
           </div>
           <div class="field">
             <label>Category / Genres (pick one or more)</label>
-            <div class="pick-pills" id="genrePick" role="group" aria-label="Category / Genres"><button type="button" class="pick-pill" data-genre="Sci-Fi" aria-pressed="false">Sci-Fi</button><button type="button" class="pick-pill" data-genre="Action" aria-pressed="false">Action</button><button type="button" class="pick-pill" data-genre="Fantasy" aria-pressed="false">Fantasy</button><button type="button" class="pick-pill" data-genre="Magic" aria-pressed="false">Magic</button><button type="button" class="pick-pill" data-genre="Cyberpunk" aria-pressed="false">Cyberpunk</button><button type="button" class="pick-pill" data-genre="Suspense" aria-pressed="false">Suspense</button><button type="button" class="pick-pill" data-genre="Mystery" aria-pressed="false">Mystery</button><button type="button" class="pick-pill" data-genre="Horror" aria-pressed="false">Horror</button><button type="button" class="pick-pill" data-genre="Adventure" aria-pressed="false">Adventure</button><button type="button" class="pick-pill" data-genre="Romance" aria-pressed="false">Romance</button><button type="button" class="pick-pill" data-genre="Superhero" aria-pressed="false">Superhero</button><button type="button" class="pick-pill" data-genre="Historical" aria-pressed="false">Historical</button></div>
+            <div class="pick-pills" id="genrePick" role="group" aria-label="Category / Genres"><button type="button" class="pick-pill" data-genre="Sci-Fi" aria-pressed="false">Sci-Fi</button><button type="button" class="pick-pill" data-genre="Action" aria-pressed="false">Action</button><button type="button" class="pick-pill" data-genre="Fantasy" aria-pressed="false">Fantasy</button><button type="button" class="pick-pill" data-genre="Magic" aria-pressed="false">Magic</button><button type="button" class="pick-pill" data-genre="Cyberpunk" aria-pressed="false">Cyberpunk</button><button type="button" class="pick-pill" data-genre="Suspense" aria-pressed="false">Suspense</button><button type="button" class="pick-pill" data-genre="Mystery" aria-pressed="false">Mystery</button><button type="button" class="pick-pill" data-genre="Horror" aria-pressed="false">Horror</button><button type="button" class="pick-pill" data-genre="Adventure" aria-pressed="false">Adventure</button><button type="button" class="pick-pill" data-genre="Romance" aria-pressed="false">Romance</button><button type="button" class="pick-pill" data-genre="Superhero" aria-pressed="false">Superhero</button><button type="button" class="pick-pill" data-genre="Historical" aria-pressed="false">Historical</button><button type="button" class="pick-pill kids-pick-pill" data-genre="Kids" aria-pressed="false">&#129528; Kids</button></div>
             <input id="fCustomGenres" type="text" placeholder="Custom genre (optional, comma-separated)" aria-label="Custom genre (optional, comma-separated)" style="margin-top:10px;" />
             <input id="fGenres" type="hidden" value="" />
           </div>
@@ -139,6 +139,7 @@
               <button type="button" class="pick-pill sec-pill active" data-section="originals" aria-pressed="true">&#10024; Originals</button>
               <button type="button" class="pick-pill sec-pill" data-section="featured" aria-pressed="false">&#127775; Hero Featured</button>
               <button type="button" class="pick-pill sec-pill" data-section="new" aria-pressed="false">&#127381; New Releases</button>
+              <button type="button" class="pick-pill sec-pill kids-pick-pill" data-section="kids" data-sec="kids" aria-pressed="false">&#129528; Kids Favourite</button>
             </div>
             <div class="field-hint">Tap to add or remove this comic from Home sections, the Trending tab and the Originals tab.</div>
           </div>
@@ -215,6 +216,6 @@
 </section>
 
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../js/admin.min.js?v=9"></script>
+<script src="../js/admin.min.js?v=11"></script>
 </body>
 </html>
