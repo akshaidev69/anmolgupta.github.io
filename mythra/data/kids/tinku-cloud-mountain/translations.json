@@ -1,0 +1,1415 @@
+{
+ "id": "tinku-cloud-mountain",
+ "section": "kids",
+ "moral": "Motivation / Never Giving Up",
+ "languages": [
+  "en",
+  "hinglish",
+  "hi",
+  "ru",
+  "fr",
+  "zh"
+ ],
+ "meta": {
+  "en": {
+   "title": "Tinku & The Cloud Mountain",
+   "subtitle": "A Mythra Kids Favourite Story of Self-Belief & Never Giving Up",
+   "synopsis": "Every year, the fastest jungle animals race to ring the golden Wishing Bell atop Cloud Mountain. Everyone giggles when tiny baby turtle Tinku signs up with his yellow cap and walking twig—until his silly marching song, steady grit, and big heart prove that one brave step at a time beats every mountain!"
+  },
+  "hinglish": {
+   "title": "Tinku aur Cloud Mountain",
+   "subtitle": "Mythra Kids Favourite — Himmat, Self-Belief aur Kabhi Haar Na Maanne Ki Kahani",
+   "synopsis": "Har saal jungle ke sabse tez jaanwar Cloud Mountain ke upar lagi golden Wishing Bell bajane ki race lagate hain. Jab chhota sa baby turtle Tinku apni peeli cap aur chhoti lakdi lekar race mein aata hai, toh sab hansne lagte hain—par Tinku ka mazedaar marching song aur pakka irada dikha deta hai ki ek-ek chhota kadam har pahad jeet sakta hai!"
+  },
+  "hi": {
+   "title": "टिंकू और क्लाउड माउंटेन",
+   "subtitle": "मिथ्रा किड्स फेवरेट — आत्मविश्वास और कभी हार न मानने की कहानी",
+   "synopsis": "हर साल जंगल के सबसे तेज़ जानवर क्लाउड माउंटेन की चोटी पर लगी सुनहरी विशिंग बेल बजाने की दौड़ लगाते हैं। जब नन्हा कछुआ टिंकू अपनी पीली टोपी और छोटी लकड़ी लेकर दौड़ में शामिल होता है, तो सब हँसते हैं—पर टिंकू का मज़ेदार गाना और पक्का हौसला साबित कर देता है कि एक-एक बहादुर कदम हर पहाड़ जीत लेता है!"
+  },
+  "ru": {
+   "title": "Тинку и Облачная Гора",
+   "subtitle": "Любимая сказка Митры о вере в себя и упорстве",
+   "synopsis": "Каждый год самые быстрые звери джунглей соревнуются, кто первым позвонит в золотой Колокол Желаний на вершине Облачной Горы. Все смеются, когда крошечный черепашонок Тинку в жёлтой кепке выходит на старт — но его весёлая песенка, доброе сердце и упорство доказывают: шаг за шагом можно покорить любую вершину!"
+  },
+  "fr": {
+   "title": "Tinku et la Montagne des Nuages",
+   "subtitle": "Un récit Mythra Kids sur la confiance en soi et la persévérance",
+   "synopsis": "Chaque année, les animaux les plus rapides de la jungle font la course pour sonner la Cloche d'Or au sommet de la Montagne des Nuages. Tout le monde rit quand le tout petit tortue Tinku s'inscrit avec sa casquette jaune—mais sa chanson joyeuse et son courage prouvent qu'un petit pas après l'autre, on soulève des montagnes !"
+  },
+  "zh": {
+   "title": "廷库与云雾山",
+   "subtitle": "Mythra 儿童最爱系列——关于自信与永不放弃的故事",
+   "synopsis": "每年，丛林里跑得最快的动物都会比赛爬上云雾山顶，敲响金色的许愿钟。当戴着黄帽子的小海龟廷库拿着小木棍报名时，大家都笑了起来——但廷库欢快的行进歌、坚定的毅力和善良的心证明：勇敢地迈出每一小步，就能征服任何高山！"
+  }
+ },
+ "pages": [
+  {
+   "index": 0,
+   "art": "assets/kids/tinku-cloud-mountain/00_cover.webp",
+   "en": {
+    "title": "Tinku & The Cloud Mountain",
+    "narration": "Small feet. Big heart. One giant mountain waiting in the clouds!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "One tiny step, two tiny hops—a brave little turtle NEVER stops!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Tinku aur Cloud Mountain",
+    "narration": "Chhote kadam. Bada dil. Aur baadalon ko chhoota ek bada sa pahad!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Ek chhota kadam, do chhote hop—himmati turtle NEVER stops!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "टिंकू और क्लाउड माउंटेन",
+    "narration": "नन्हे कदम। बड़ा दिल। और बादलों को छूता एक ऊँचा पहाड़!",
+    "dialogue": [
+     {
+      "speaker": "टिंकू",
+      "text": "एक नन्हा कदम, दो छोटी छलांग—बहादुर कछुआ कभी न थकेगा आज!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Тинку и Облачная Гора",
+    "narration": "Маленькие лапки. Огромное сердце. И высокая гора прямо в облаках!",
+    "dialogue": [
+     {
+      "speaker": "Тинку",
+      "text": "Раз шажок, два шажок — храбрый Тинку на вершинку скок!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Tinku et la Montagne des Nuages",
+    "narration": "Petites pattes. Grand cœur. Et une montagne géante au milieu des nuages !",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Un petit pas, deux petits bonds—la brave tortue avance toujours, c'est bon !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "廷库与云雾山",
+    "narration": "小小的脚丫，大大的梦想，一座高耸入云的神奇大山正等着他！",
+    "dialogue": [
+     {
+      "speaker": "廷库",
+      "text": "一小步，两小跳——勇敢的小海龟永不停脚！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 1,
+   "art": "assets/kids/tinku-cloud-mountain/01_page.webp",
+   "en": {
+    "title": "The Wishing Bell Festival",
+    "narration": "Every sunny spring, the emerald jungle buzzed with excitement. High above the swirling pink clouds gleamed the golden Wishing Bell atop Cloud Mountain.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "This year, I'll zoom to the top before anyone even blinks!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Whoa... that golden bell looks like a tiny star!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Wishing Bell ka Mela",
+    "narration": "Har saal spring mein hara-bhara jungle khushi se jhoom uthta tha. Baadalon ke upar Cloud Mountain ki choti par chamakti thi sunheri Wishing Bell!",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Is saal toh main palak jhapakte hi upar pahunch jaunga!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Waah... wo golden bell bilkul ek chamakte taare jaisi lag rahi hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "विशिंग बेल का मेला",
+    "narration": "हर बसंत में हरा-भरा जंगल खुशी से झूम उठता था। गुलाबी बादलों के ऊपर क्लाउड माउंटेन की चोटी पर सुनहरी विशिंग बेल चमकती थी।",
+    "dialogue": [
+     {
+      "speaker": "राजू",
+      "text": "इस साल तो मैं पलक झपकते ही चोटी पर पहुँच जाऊँगा!"
+     },
+     {
+      "speaker": "टिंकू",
+      "text": "वाह... वह सुनहरी घंटी बिल्कुल एक छोटे तारे जैसी चमक रही है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Праздник Колокола Желаний",
+    "narration": "Каждой весной зелёные джунгли гудели от радости. Высоко над розовыми облаками на вершине Облачной Горы сиял золотой Колокол Желаний.",
+    "dialogue": [
+     {
+      "speaker": "Раджу",
+      "text": "В этом году я домчусь до вершины быстрее ветра!"
+     },
+     {
+      "speaker": "Тинку",
+      "text": "Ух ты... этот золотой колокол похож на настоящую звёздочку!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La Fête de la Cloche d'Or",
+    "narration": "Chaque printemps, la jungle émeraude vibrait d'excitation. Tout là-haut, au-dessus des nuages roses, brillait la Cloche d'Or de la Montagne des Nuages.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Cette année, je file au sommet en un clin d'œil !"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Ouah... cette cloche dorée brille comme une petite étoile !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "许愿钟节",
+    "narration": "每年明媚的春天，翠绿的丛林都热闹非凡。在云雾山高高的粉色云海之上，闪耀着神奇的金色许愿钟。",
+    "dialogue": [
+     {
+      "speaker": "拉朱",
+      "text": "今年，大家还没眨眼，我就能冲上山顶！"
+     },
+     {
+      "speaker": "廷库",
+      "text": "哇……那口金钟亮晶晶的，就像一颗小星星！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "art": "assets/kids/tinku-cloud-mountain/02_page.webp",
+   "en": {
+    "title": "The Tiniest Climber Signs Up",
+    "narration": "Under the bright marigold starting arch, the fastest racers lined up. Then—tap, tap, tap! Tiny baby turtle Tinku marched up in his yellow explorer cap and raised his walking twig.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Haha! Tinku, your legs are shorter than a peanut!"
+     },
+     {
+      "speaker": "Mimi",
+      "text": "Are you sure, little buddy? Cloud Mountain is super tall!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "My legs are small, yes—but my dream is HUGE!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Sabse Chhota Khiladi",
+    "narration": "Gende ke phoolon wale starting arch ke neeche saare tez dhaavak khade the. Tabhi—tak, tak, tak! Chhota Tinku apni peeli explorer cap pehne aur chhoti lakdi uthaye wahan aa pahuncha.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Haha! Tinku, tumhare pair toh mungfali se bhi chhote hain!"
+     },
+     {
+      "speaker": "Mimi",
+      "text": "Kya tum sach mein chadhoge? Cloud Mountain bahut ooncha hai!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Mere pair chhote hain, par mera sapna bahut BADA hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सबसे नन्हा खिलाड़ी",
+    "narration": "गेंदे के फूलों से सजे द्वार के नीचे सबसे तेज़ धावक खड़े थे। तभी—टक, टक, टक! नन्हा टिंकू अपनी पीली टोपी पहनकर और छोटी लकड़ी उठाकर लाइन में खड़ा हो गया।",
+    "dialogue": [
+     {
+      "speaker": "राजू",
+      "text": "हाहा! टिंकू, तुम्हारे पैर तो मूँगफली से भी छोटे हैं!"
+     },
+     {
+      "speaker": "मिमी",
+      "text": "क्या तुम पक्का चढ़ोगे, दोस्त? क्लाउड माउंटेन बहुत ऊँचा है!"
+     },
+     {
+      "speaker": "टिंकू",
+      "text": "मेरे पैर छोटे हैं, हाँ—पर मेरा सपना बहुत बड़ा है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Самый маленький участник",
+    "narration": "Под яркой цветочной аркой выстроились самые быстрые бегуны. И вдруг — тук-тук-тук! Крошка Тинку в жёлтой кепке смело встал на линию старта со своей палочкой.",
+    "dialogue": [
+     {
+      "speaker": "Раджу",
+      "text": "Ха-ха! Тинку, да у тебя лапки короче орешка!"
+     },
+     {
+      "speaker": "Мими",
+      "text": "Ты уверен, малыш? Облачная Гора такая высокая!"
+     },
+     {
+      "speaker": "Тинку",
+      "text": "Лапки у меня маленькие, зато мечта — ОГРОМНАЯ!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Plus Petit Grimpeur",
+    "narration": "Sous l'arche fleurie de départ, les coureurs les plus rapides s'alignaient. Soudain—toc, toc, toc ! Le petit Tinku s'avança fièrement avec sa casquette jaune et son bâtonnet.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Haha ! Tinku, tes pattes sont plus petites qu'une cacahuète !"
+     },
+     {
+      "speaker": "Mimi",
+      "text": "Tu es sûr, petit ami ? La montagne est tellement haute !"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Mes pattes sont petites, oui—mais mon rêve est GÉANT !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "最小的登山小将",
+    "narration": "在挂满金盏花的起点拱门下，跑得最快的选手们排好了队。突然——哒、哒、哒！戴着黄色探险帽的小廷库举着小木棍勇敢地站了出来。",
+    "dialogue": [
+     {
+      "speaker": "拉朱",
+      "text": "哈哈！廷库，你的小腿比花生米还短呢！"
+     },
+     {
+      "speaker": "米米",
+      "text": "小家伙，你确定吗？云雾山可是超级高的！"
+     },
+     {
+      "speaker": "廷库",
+      "text": "我的腿虽然小，可我的梦想超级大！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "art": "assets/kids/tinku-cloud-mountain/03_page.webp",
+   "en": {
+    "title": "Ready, Set... ZOOM!",
+    "narration": "WHOOSH! The race began in a cloud of golden dust! Raju streaked ahead like lightning and Mimi boinged over the bushes in giant bouncy leaps. Way back at the start, Tinku took step number one.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "See you at the top, slowpoke!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Go ahead, friends! Slow and steady is my superpower!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Ready, Set... ZOOOM!",
+    "narration": "WHOOSH! Race shuru hote hi sunheri dhool ud gayi! Raju bijli ki tarah bhaaga aur Mimi badi-badi chhalang lagakar jhadiyon ke paar nikal gayi. Peeche Tinku ne apna pehla pakka kadam rakha.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Choti par milte hain, slowpoke!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Jao doston! Dheere par lagataar chalna hi meri superpower hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "रेडी, सेट... ज़ूम!",
+    "narration": "ज़ूम्म! दौड़ शुरू होते ही सुनहरी धूल उड़ गई! राजू बिजली की तरह भागा और मिमी बड़ी-बड़ी छलाँगें लगाकर आगे निकल गई। पीछे टिंकू ने मुस्कराते हुए अपना पहला कदम बढ़ाया।",
+    "dialogue": [
+     {
+      "speaker": "राजू",
+      "text": "चोटी पर मिलते हैं, धीरे चलने वाले दोस्त!"
+     },
+     {
+      "speaker": "टिंकू",
+      "text": "आगे बढ़ो दोस्तों! धीरे पर लगातार चलना ही मेरी ताक़त है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "На старт, внимание... ВЖУХ!",
+    "narration": "ВЖУХ! Гонка началась в облаке золотой пыли! Раджу помчался как молния, а Мими запрыгала через кусты огромными скачками. А позади Тинку весело сделал свой первый шаг.",
+    "dialogue": [
+     {
+      "speaker": "Раджу",
+      "text": "Увидимся на вершине, тихоход!"
+     },
+     {
+      "speaker": "Тинку",
+      "text": "Бегите, друзья! А моя суперсила — идти спокойно и не сдаваться!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "À vos marques, prêts... ZOU !",
+    "narration": "VROUM ! La course démarra dans un nuage de poussière dorée ! Raju fila comme l'éclair et Mimi bondit par-dessus les buissons. Tout derrière, Tinku fit son tout premier pas avec un grand sourire.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "À tout à l'heure au sommet, petite tortue !"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Allez-y, les amis ! Avancer doucement mais sûrement, c'est mon super-pouvoir !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "预备，开始……嗖！",
+    "narration": "嗖的一声！比赛在金色的尘土中开始了！拉朱像闪电一样冲了出去，米米高高跃过灌木丛。落在最后的廷库咧嘴一笑，迈出了稳稳的第一步。",
+    "dialogue": [
+     {
+      "speaker": "拉朱",
+      "text": "山顶见啦，小慢吞吞！"
+     },
+     {
+      "speaker": "廷库",
+      "text": "朋友们加油！稳稳当当不停步，就是我的超能力！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "art": "assets/kids/tinku-cloud-mountain/04_page.webp",
+   "en": {
+    "title": "The Silly Marching Song",
+    "narration": "Up the sunlit bamboo trail marched Tinku, swinging his little twig like a band leader. Soon bluebirds and golden butterflies were dancing along to his goofy rhythm!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "One tiny step, two tiny hops—a brave little turtle NEVER stops! Tap-tap, wiggle-shell, I'm climbing to the Wishing Bell!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Mazedaar Marching Song",
+    "narration": "Dhoop se chamakte baans ke raste par Tinku apni chhoti lakdi hilaate hue aage badha. Jaldi hi neeli chidiyan aur sunheri titliyan bhi uske mazedaar gaane par naachne lagin!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Ek chhota kadam, do chhote hop—himmati turtle NEVER stops! Tak-tak, hila ke shell, main chala bajane Wishing Bell!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मज़ेदार कदमताल गाना",
+    "narration": "धूप से चमकते बाँस के रास्ते पर टिंकू अपनी छोटी लकड़ी लहराते हुए बढ़ा। जल्द ही नीली चिड़ियाँ और सुनहरी तितलियाँ भी उसके मज़ेदार गाने की धुन पर नाचने लगीं!",
+    "dialogue": [
+     {
+      "speaker": "टिंकू",
+      "text": "एक नन्हा कदम, दो छोटी छलांग—बहादुर कछुआ न रुके आज! टक-टक चलता मेरा शेल, मैं पहुँचेगा विशिंग बेल!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Весёлая походная песенка",
+    "narration": "По солнечной бамбуковой тропинке шагал Тинку, размахивая палочкой, словно дирижёр. Вскоре синие птички и золотые бабочки закружились в такт его весёлой песенке!",
+    "dialogue": [
+     {
+      "speaker": "Тинку",
+      "text": "Раз шажок, два шажок — храбрый Тинку скок-поскок! Тук-тук палочка звенит — скоро колокол зазвучит!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La Joyeuse Chanson de Marche",
+    "narration": "Sur le sentier de bambous ensoleillé, Tinku avançait en agitant son bâtonnet comme un chef d'orchestre. Bientôt, oiseaux bleus et papillons dorés dansaient au rythme de sa chanson !",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Un petit pas, deux petits bonds—la brave tortue avance toujours, c'est bon ! Toc-toc sur le sentier, la Cloche d'Or va bientôt sonner !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "欢快的行进歌",
+    "narration": "廷库沿着阳光斑驳的竹林小路快乐前行，像乐队指挥一样挥舞着小木棍。很快，蓝羽小鸟和金色蝴蝶也跟着他的节拍跳起舞来！",
+    "dialogue": [
+     {
+      "speaker": "廷库",
+      "text": "一小步，两小跳——勇敢的小海龟永不停脚！哒哒哒，摇摇壳，我要爬上云顶敲金钟！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "art": "assets/kids/tinku-cloud-mountain/05_page.webp",
+   "en": {
+    "title": "Whoops! The Slippery Slope",
+    "narration": "Suddenly the path turned shiny and slick with wet green moss. WHOA! Tinku's tiny feet flew into the air and he spun backwards on his round emerald shell like a green bowling ball!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "WHOA-OA-OA! Hold on to your hat—oops, TOO LATE!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Arre Baap Re! Phislan Bhari Dhalan",
+    "narration": "Achanak rasta geeli hari kaai se bilkul chikna ho gaya. WHOA! Tinku ke chhote pair hawa mein ud gaye aur wo apne gol hare shell par lattu ki tarah peeche ludhak gaya!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "WHOA-OA-OA! Meri peeli topi pakdo—arre, ud gayi!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अरे बाप रे! फिसलन भरी ढलान",
+    "narration": "अचानक रास्ता गीली हरी काई से एकदम चिकना हो गया। अरे! टिंकू के नन्हे पैर हवा में उछल गए और वह अपने गोल हरे खोल पर लट्टू की तरह पीछे लुढ़क गया!",
+    "dialogue": [
+     {
+      "speaker": "टिंकू",
+      "text": "अरे-रे-रे! मेरी पीली टोपी पकड़ो—अरे, उड़ गई!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Ой! Скользкий склон",
+    "narration": "Вдруг тропинка стала скользкой от мокрого зелёного мха. ОЙ! Лапки Тинку взлетели вверх, и он покатился назад на своём круглом панцире, как весёлый зелёный волчок!",
+    "dialogue": [
+     {
+      "speaker": "Тинку",
+      "text": "ОЙ-ОЙ-ОЙ! Держите мою жёлтую кепку — ой, улетела!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Oups ! La Pente Glissante",
+    "narration": "Soudain, le sentier devint tout glissant de mousse humide. OUPS ! Les petites pattes de Tinku s'envolèrent et il dévala la pente sur sa carapace ronde comme une toupie verte !",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "OUAH-OUAH-OUAH ! Attrapez ma casquette—oh, trop tard !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "哎呀！滑溜溜的苔藓坡",
+    "narration": "突然，山路被湿漉漉的绿苔藓铺得滑溜溜的。哎呀！廷库的小脚丫一滑，圆滚滚的绿龟壳像小陀螺一样倒着滚下了山坡！",
+    "dialogue": [
+     {
+      "speaker": "廷库",
+      "text": "哇呀呀呀！快抓住我的黄帽子——哎呀，飞走啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "art": "assets/kids/tinku-cloud-mountain/06_page.webp",
+   "en": {
+    "title": "SPLAT! Stuck in the Puddle",
+    "narration": "SPLAT! Tinku landed right in a splashy mud puddle, upside down with his yellow cap flopped over one eye. Two tiny green frogs on lily pads burst out giggling!",
+    "dialogue": [
+     {
+      "speaker": "Frog",
+      "text": "Ribbit-haha! Is that a turtle or a muddy teacup?"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Pffft! Mud tastes yucky... and I'm stuck like a wiggly beetle!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "CHHAPAK! Keechad Mein Phas Gaya",
+    "narration": "CHHAPAK! Tinku seedha ek keechad bhare gaddhe mein ulta ja gira, aur uski peeli cap ek aankh par ludhak gayi. Patte par baithe do chhote mendhak khilkhila kar hans pade!",
+    "dialogue": [
+     {
+      "speaker": "Mendhak",
+      "text": "Tarr-haha! Ye kachhua hai ya keechad wala teacup?"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Chhee! Keechad ka swaad kitna ganda hai... aur main ulta phas gaya!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "छपाक! कीचड़ में फँस गया",
+    "narration": "छपाक! टिंकू सीधा कीचड़ भरे गड्ढे में उल्टा जा गिरा और उसकी पीली टोपी एक आँख पर आ गई। पत्ते पर बैठे दो नन्हे मेंढक खिलखिलाकर हँस पड़े!",
+    "dialogue": [
+     {
+      "speaker": "मेंढक",
+      "text": "टर्र-हाहा! यह कछुआ है या कीचड़ से भरा प्याला?"
+     },
+     {
+      "speaker": "टिंकू",
+      "text": "छी! कीचड़ का स्वाद बहुत बुरा है... और मैं उल्टा फँस गया हूँ!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "ПЛЮХ! В грязевой луже",
+    "narration": "ПЛЮХ! Тинку приземлился прямо в лужу вверх лапками, а жёлтая кепка съехала ему на глаз. Две зелёные лягушки на кувшинках весело захихикали!",
+    "dialogue": [
+     {
+      "speaker": "Лягушка",
+      "text": "Ква-ха-ха! Это черепашка или перевёрнутая чашка?"
+     },
+     {
+      "speaker": "Тинку",
+      "text": "Тьфу! Ну и грязная лужа... я застрял, как жучок на спинке!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "SPLASH ! Coincé dans la Flaque",
+    "narration": "SPLASH ! Tinku atterrit sur le dos dans une flaque de boue, sa casquette jaune de travers sur l'œil. Deux petites grenouilles sur des nénuphars éclatèrent de rire !",
+    "dialogue": [
+     {
+      "speaker": "Grenouille",
+      "text": "Croa-haha ! C'est une tortue ou une tasse de boue ?"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Beurk ! La boue a un goût affreux... et je suis coincé !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "扑通！卡在泥水坑里啦",
+    "narration": "扑通！廷库四脚朝天地掉进了泥水坑里，黄帽子歪歪地盖住了一只眼睛。荷叶上的两只小青蛙咯咯笑了起来！",
+    "dialogue": [
+     {
+      "speaker": "小青蛙",
+      "text": "呱哈哈！这是小海龟，还是翻过来的泥巴茶杯呀？"
+     },
+     {
+      "speaker": "廷库",
+      "text": "呸呸！泥巴好难吃……我还翻不过身来啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "art": "assets/kids/tinku-cloud-mountain/07_page.webp",
+   "en": {
+    "title": "The Almost-Quitting Moment",
+    "narration": "Tinku finally rocked himself upright and sat on a mossy stone, muddy and tired. Cloud Mountain loomed SO huge above the trees. A shiny tear rolled down his cheek—until a tiny golden firefly floated right up to his nose.",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Maybe Raju was right... maybe I really am too small to climb this mountain."
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Jab Haar Maanne Ka Mann Hua",
+    "narration": "Kisi tarah seedha hokar Tinku thaka-haara ek patthar par baith gaya. Upar dekha toh Cloud Mountain bahut hi bada lag raha tha. Uski aankh mein ek aansu aa gaya—tabhi ek nanha sunhera jugnu uski naak ke paas aakar chamka.",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Shayad Raju sahi keh raha tha... shayad main sach mein is pahad ke liye bahut chhota hoon."
+     }
+    ]
+   },
+   "hi": {
+    "title": "जब हार मानने का मन हुआ",
+    "narration": "किसी तरह सीधा होकर टिंकू थका हुआ एक पत्थर पर बैठ गया। ऊपर क्लाउड माउंटेन बहुत विशाल दिख रहा था। उसकी आँख से एक आँसू छलका—तभी एक नन्हा सुनहरा जुगनू उसकी नाक के पास चमकने लगा।",
+    "dialogue": [
+     {
+      "speaker": "टिंकू",
+      "text": "शायद राजू सही था... शायद मैं सच में इस पहाड़ के लिए बहुत छोटा हूँ।"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Почти сдался...",
+    "narration": "Тинку наконец перевернулся и устало сел на камень, весь в грязи. Облачная Гора казалась такой огромной! По щеке покатилась слезинка — и вдруг прямо к его носику подлетел тёплый золотой светлячок.",
+    "dialogue": [
+     {
+      "speaker": "Тинку",
+      "text": "Может, Раджу прав... может, я и правда слишком маленький для такой горы."
+     }
+    ]
+   },
+   "fr": {
+    "title": "L'Envie d'Abandonner",
+    "narration": "Tinku réussit enfin à se retourner et s'assit, fatigué et couvert de boue. La montagne semblait si immense ! Une larme brilla sur sa joue—quand une petite luciole dorée vint flotter près de son nez.",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Peut-être que Raju avait raison... je suis peut-être trop petit pour cette montagne."
+     }
+    ]
+   },
+   "zh": {
+    "title": "差点放弃的那一刻",
+    "narration": "廷库好不容易翻过身，满身泥巴、累极了地坐在苔藓石头上。云雾山高得望不到头，一颗晶莹的泪珠滚落下来——这时，一只温暖的小萤火虫轻轻飞到了他的鼻尖前。",
+    "dialogue": [
+     {
+      "speaker": "廷库",
+      "text": "也许拉朱说得对……也许我真的太小了，爬不上这座大山。"
+     }
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "art": "assets/kids/tinku-cloud-mountain/08_page.webp",
+   "en": {
+    "title": "A Tiny Spark of Courage",
+    "narration": "Right beside his paw, Tinku spotted a teeny-tiny ant carrying a giant leaf straight up a steep rock—falling once, trying again, and climbing right on! Tinku wiped his eyes and straightened his yellow cap.",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Look at that little ant! Falling twice doesn't mean losing—quitting does! Come on, Tinku, let's try again!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Himmat Ki Nanhi Chingari",
+    "narration": "Apne paas hi Tinku ne ek chhoti si cheenti ko dekha jo apne se bada patta uthakar seedhi chattan par chadh rahi thi—ek baar giri, phir uthi, aur chadh gayi! Tinku ne aansu ponche aur apni peeli cap seedhi kar li.",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Us nanhi cheenti ko dekho! Do baar girne se haar nahi hoti—haar toh ruk jaane se hoti hai! Chalo Tinku, phir se koshish karte hain!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "हिम्मत की नन्ही चिंगारी",
+    "narration": "अपने पास ही टिंकू ने एक नन्ही चींटी को देखा जो बड़ा पत्ता उठाकर खड़ी चट्टान पर चढ़ रही थी—एक बार गिरी, फिर उठी और चढ़ गई! टिंकू ने आँसू पोंछे और अपनी पीली टोपी सीधी कर ली।",
+    "dialogue": [
+     {
+      "speaker": "टिंकू",
+      "text": "उस नन्ही चींटी को देखो! दो बार गिरने से हार नहीं होती—रुक जाने से होती है! चलो टिंकू, फिर से कोशिश करते हैं!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Искорка храбрости",
+    "narration": "Прямо у своей лапки Тинку увидел крошечного муравья, который тащил огромный лист вверх по крутому камню — сорвался, но снова полез! Тинку вытер слёзы и поправил жёлтую кепку.",
+    "dialogue": [
+     {
+      "speaker": "Тинку",
+      "text": "Посмотрите на этого муравья! Упасть дважды — не проигрыш, проигрыш — сдаться! Вперёд, Тинку, попробуем ещё раз!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Une Étincelle de Courage",
+    "narration": "Juste près de sa patte, Tinku vit une minuscule fourmi porter une immense feuille sur un rocher raide—elle glissa, puis recommença ! Tinku essuya ses yeux et redressa sa casquette jaune.",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Regarde cette petite fourmi ! Tomber deux fois, ce n'est pas perdre—abandonner, oui ! Allez Tinku, on réessaie !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "小小的勇气火花",
+    "narration": "就在脚边，廷库看见一只小小蚂蚁正扛着一片大树叶往陡峭的石头上爬——滑下来一次，又重新爬上去！廷库擦干眼泪，把黄帽子扶正。",
+    "dialogue": [
+     {
+      "speaker": "廷库",
+      "text": "看那只小蚂蚁！摔倒两次不算输，放弃才算输！加油廷库，我们再试一次！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "art": "assets/kids/tinku-cloud-mountain/09_page.webp",
+   "en": {
+    "title": "Smart Steps Over the Moss",
+    "narration": "This time, Tinku used his clever brain! Instead of rushing onto the wet moss, he tapped each dry, rough stone along the edge with his walking twig. Tap-step, tap-step—he climbed right past the slippery slope!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Aha! Dry rocks give great grip! One smart step beats ten slippery ones!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Samajhdari Ke Kadam",
+    "narration": "Is baar Tinku ne apna tez dimaag lagaya! Geeli kaai par bhaagne ke bajaye, usne apni lakdi se kinare ke sookhe aur khurdure pattharon ko check kiya. Tak-kadam, tak-kadam—wo aaram se phislan wali dhalan paar kar gaya!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Aha! Sookhe pattharon par pakad mazboot hai! Das phislan wale kadam se ek samajhdaar kadam behtar!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "समझदारी के कदम",
+    "narration": "इस बार टिंकू ने अपना दिमाग़ लगाया! गीली काई पर जाने के बजाय उसने किनारे के सूखे खुरदुरे पत्थरों को अपनी लकड़ी से जाँचा। टक-कदम, टक-कदम—वह आसानी से फिसलन भरी ढलान पार कर गया!",
+    "dialogue": [
+     {
+      "speaker": "टिंकू",
+      "text": "अहा! सूखे पत्थरों पर बढ़िया पकड़ है! दस फिसलते कदमों से एक समझदार कदम बेहतर!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Умные шаги по камням",
+    "narration": "На этот раз Тинку включил смекалку! Вместо скользкого мха он простукивал палочкой сухие шершавые камушки с краю. Тук-шаг, тук-шаг — и он легко преодолел коварный склон!",
+    "dialogue": [
+     {
+      "speaker": "Тинку",
+      "text": "Ага! Сухие камни отлично держат! Один умный шаг лучше десяти торопливых!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Des Pas Malins sur les Pierres",
+    "narration": "Cette fois, Tinku utilisa sa tête ! Au lieu de foncer sur la mousse glissante, il testa les pierres sèches sur le côté avec son bâtonnet. Toc-pas, toc-pas—il franchit la pente sans glisser !",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Aha ! Les pierres sèches accrochent bien ! Un pas malin vaut mieux que dix pas pressés !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "聪明的稳健步伐",
+    "narration": "这一次，廷库动了动聪明的小脑瓜！他不再踩滑溜溜的湿苔藓，而是用小木棍轻轻探路，踩着路边干燥粗糙的石头。哒一步、哒一步，他稳稳爬过了大滑坡！",
+    "dialogue": [
+     {
+      "speaker": "廷库",
+      "text": "啊哈！干石头可真防滑！聪明的一小步胜过莽撞的十大步！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "art": "assets/kids/tinku-cloud-mountain/10_page.webp",
+   "en": {
+    "title": "The Breathless Cheetah",
+    "narration": "High beside a sparkling waterfall, Tinku found Raju flopped against a boulder, huffing and puffing! Raju had sprinted way too fast too soon. Tinku gently offered him a cool green leaf filled with fresh spring water.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Phew... I ran out of zoom! Wait—Tinku?! You made it all the way up here?!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Drink up, Raju! Rest a minute, and we can climb together!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Thak Gaya Tez Cheetah",
+    "narration": "Upar ek chamakte jharne ke paas Tinku ko Raju ek chattan se tika haanfta hua mila! Raju shuru mein bahut tez bhaag kar jaldi thak gaya tha. Tinku ne pyar se use hare patte mein thanda taaza paani diya.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Uff... meri saans phool gayi! Ruko—Tinku?! Tum yahan tak pahunch gaye?!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Paani piyo, Raju! Thoda aaram karo, phir saath mein upar chalte hain!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "थक गया तेज़ चीता",
+    "narration": "ऊपर एक चमकते झरने के पास टिंकू को राजू एक चट्टान से टिका हाँफता मिला! राजू शुरू में बहुत तेज़ दौड़कर जल्दी थक गया था। टिंकू ने प्यार से उसे हरे पत्ते में ठंडा ताज़ा पानी दिया।",
+    "dialogue": [
+     {
+      "speaker": "राजू",
+      "text": "उफ़... मेरी साँस फूल गई! रुको—टिंकू?! तुम यहाँ तक पहुँच गए?!"
+     },
+     {
+      "speaker": "टिंकू",
+      "text": "पानी पियो, राजू! थोड़ा आराम करो, फिर हम साथ चढ़ते हैं!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Уставший гепард",
+    "narration": "Высоко у сверкающего водопада Тинку увидел Раджу — тот привалился к камню и тяжело дышал! Он слишком быстро потратил все силы. Тинку протянул ему зелёный листок с прохладной родниковой водой.",
+    "dialogue": [
+     {
+      "speaker": "Раджу",
+      "text": "Уф... весь мой разгон кончился! Постой — Тинку?! Ты добрался сюда?!"
+     },
+     {
+      "speaker": "Тинку",
+      "text": "Попей, Раджу! Отдохни минутку, и пойдём дальше вместе!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Guépard Essoufflé",
+    "narration": "Près d'une cascade étincelante, Tinku trouva Raju affalé contre un rocher, tout essoufflé ! Il avait couru trop vite trop tôt. Tinku lui tendit gentiment une feuille remplie d'eau fraîche.",
+    "dialogue": [
+     {
+      "speaker": "Raju",
+      "text": "Ouf... je n'ai plus de souffle ! Attends—Tinku ?! Tu es arrivé jusqu'ici ?!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Bois un peu, Raju ! Repose-toi une minute, et grimpons ensemble !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "喘不过气的小猎豹",
+    "narration": "在闪亮的瀑布旁，廷库看见拉朱靠在大石头上呼哧呼哧直喘气！他一开始冲得太快，早就没力气了。廷库轻轻递上一片盛满清凉泉水的绿树叶。",
+    "dialogue": [
+     {
+      "speaker": "拉朱",
+      "text": "呼……我跑不动啦！等等——廷库？！你竟然爬到这儿了？！"
+     },
+     {
+      "speaker": "廷库",
+      "text": "快喝点水吧，拉朱！歇一会儿，我们一起往上爬！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "art": "assets/kids/tinku-cloud-mountain/11_page.webp",
+   "en": {
+    "title": "Helping Dizzy Mimi",
+    "narration": "Higher still on the spiral cloud-path, Mimi sat spinning with butterflies around her ears—she had hopped way too fast around the curvy bends! Tinku held out his sturdy wooden twig to help her steady.",
+    "dialogue": [
+     {
+      "speaker": "Mimi",
+      "text": "Whoa... the clouds are doing cartwheels! Thank you, Tinku!"
+     },
+     {
+      "speaker": "Raju",
+      "text": "Guess your steady pace is smarter than our crazy speed!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Chakkar Khaayi Mimi Ki Madad",
+    "narration": "Aur upar baadalon wale ghoomavdaar raste par Mimi chakkar khaakar baithi thi—wo tezi se mod par koodte-koodte thak gayi thi! Tinku ne apni lakdi badhakar use sambhalne mein madad ki.",
+    "dialogue": [
+     {
+      "speaker": "Mimi",
+      "text": "Uff... baadal gol-gol ghoom rahe hain! Thank you, Tinku!"
+     },
+     {
+      "speaker": "Raju",
+      "text": "Maan gaye bhai, tumhari steady chaal hamari tezi se kahin zyada smart hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "चक्कर खाई मिमी की मदद",
+    "narration": "और ऊपर घुमावदार बादल-पगडंडी पर मिमी चक्कर खाकर बैठी थी—तीखे मोड़ों पर बहुत तेज़ कूदने से उसका सिर घूम गया था! टिंकू ने अपनी लकड़ी बढ़ाकर उसे सहारा दिया।",
+    "dialogue": [
+     {
+      "speaker": "मिमी",
+      "text": "उफ़... सारे बादल गोल-गोल घूम रहे हैं! धन्यवाद, टिंकू!"
+     },
+     {
+      "speaker": "राजू",
+      "text": "मान गए दोस्त, तुम्हारी सधी चाल हमारी तेज़ी से कहीं ज़्यादा समझदार है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Помощь закружившейся Мими",
+    "narration": "Ещё выше, на извилистой облачной тропе, сидела Мими — от слишком быстрых прыжков по поворотам у неё закружилась голова! Тинку протянул ей свою верную палочку, чтобы помочь встать.",
+    "dialogue": [
+     {
+      "speaker": "Мими",
+      "text": "Ой... облака кружатся каруселью! Спасибо тебе, Тинку!"
+     },
+     {
+      "speaker": "Раджу",
+      "text": "Похоже, твой ровный шаг умнее нашей безумной спешки!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Aider Mimi Étourdie",
+    "narration": "Plus haut sur le sentier en spirale, Mimi avait la tête qui tournait à force de bondir trop vite dans les virages ! Tinku lui tendit son bâtonnet solide pour l'aider à retrouver son équilibre.",
+    "dialogue": [
+     {
+      "speaker": "Mimi",
+      "text": "Ouah... les nuages font des pirouettes ! Merci, Tinku !"
+     },
+     {
+      "speaker": "Raju",
+      "text": "Ton rythme régulier est bien plus malin que notre vitesse folle !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "帮助头晕的米米",
+    "narration": "再往上走到盘旋的云间小路时，米米因为转弯跳得太快，头晕得眼冒金星！廷库伸出结实的小木棍，稳稳地扶住了她。",
+    "dialogue": [
+     {
+      "speaker": "米米",
+      "text": "哎呀……云朵都在转圈圈！谢谢你，廷库！"
+     },
+     {
+      "speaker": "拉朱",
+      "text": "看来你稳稳的节奏，比我们乱冲乱撞聪明多啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "art": "assets/kids/tinku-cloud-mountain/12_page.webp",
+   "en": {
+    "title": "One Team, One Rhythm",
+    "narration": "Across a grand stone bridge floating through sunset clouds, three friends marched together! Tiny Tinku led the beat in front while Raju and Mimi sang his silly song at the top of their lungs.",
+    "dialogue": [
+     {
+      "speaker": "All Three",
+      "text": "One tiny step, two tiny hops—a brave little team NEVER stops!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Ek Team, Ek Taal",
+    "narration": "Shaam ke sunhere baadalon ke beech bane patthar ke pul par teeno dost ek saath chale! Sabse aage chhota Tinku taal de raha tha, aur Raju-Mimi khushi se uska gaana gaa rahe the.",
+    "dialogue": [
+     {
+      "speaker": "Teeno Ek Saath",
+      "text": "Ek chhota kadam, do chhote hop—himmati team NEVER stops!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "एक टीम, एक ताल",
+    "narration": "शाम के सुनहरे बादलों के बीच बने पत्थर के पुल पर तीनों दोस्त साथ-साथ बढ़े! सबसे आगे नन्हा टिंकू ताल दे रहा था, और राजू-मिमी ज़ोर-ज़ोर से उसका गाना गा रहे थे।",
+    "dialogue": [
+     {
+      "speaker": "तीनों साथ में",
+      "text": "एक नन्हा कदम, दो छोटी छलांग—बहादुर टीम न रुके आज!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Одна команда, один ритм",
+    "narration": "По каменному мосту прямо сквозь закатные облака шагали трое друзей! Крошка Тинку задавал ритм впереди, а Раджу и Мими во весь голос подпевали его весёлую песенку.",
+    "dialogue": [
+     {
+      "speaker": "Все вместе",
+      "text": "Раз шажок, два шажок — дружная команда прямо к цели скок!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Une Équipe, Un Même Rythme",
+    "narration": "Sur un grand pont de pierre traversant les nuages dorés du coucher de soleil, les trois amis marchaient ensemble ! Tinku menait la cadence pendant que Raju et Mimi chantaient à tue-tête.",
+    "dialogue": [
+     {
+      "speaker": "Tous les trois",
+      "text": "Un petit pas, deux petits bonds—une brave équipe avance toujours, c'est bon !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "齐心协力，步调一致",
+    "narration": "在穿过晚霞云海的宏伟石桥上，三个好朋友并肩前行！小廷库走在最前面打着节拍，拉朱和米米放声唱起了他那首欢快的歌。",
+    "dialogue": [
+     {
+      "speaker": "三个小伙伴",
+      "text": "一小步，两小跳——勇敢的小队永不停脚！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "art": "assets/kids/tinku-cloud-mountain/13_page.webp",
+   "en": {
+    "title": "The Firefly Staircase",
+    "narration": "Twilight painted the sky deep indigo. Before them rose the final steep staircase of ancient cloud-stones. As if cheering them on, hundreds of golden fireflies woke up and lit every single step!",
+    "dialogue": [
+     {
+      "speaker": "Mimi",
+      "text": "Look! The fireflies are lighting our way!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Just a few more steps, friends—we've got this!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Jugnuon Ki Seedhiyan",
+    "narration": "Shaam ka aasmaan gehra neela ho gaya. Unke saamne aakhiri oonchi patthar ki seedhiyan thi. Jaise unka hausla badhane ke liye, saikdon sunhere jugnu jaag uthe aur har seedhi ko roshan kar diya!",
+    "dialogue": [
+     {
+      "speaker": "Mimi",
+      "text": "Dekho! Jugnu hamara rasta roshan kar rahe hain!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Bas thode se kadam aur doston—hum kar dikhayenge!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "जुगनुओं की सीढ़ियाँ",
+    "narration": "संध्या ने आसमान को गहरा नीला रंग दिया। सामने आखिरी ऊँची पत्थर की सीढ़ियाँ थीं। मानो उनका हौसला बढ़ाने के लिए सैकड़ों सुनहरे जुगनू जाग उठे और हर सीढ़ी रोशन हो गई!",
+    "dialogue": [
+     {
+      "speaker": "मिमी",
+      "text": "देखो! जुगनू हमारा रास्ता रोशन कर रहे हैं!"
+     },
+     {
+      "speaker": "टिंकू",
+      "text": "बस थोड़े से कदम और दोस्तों—हम कर दिखाएँगे!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Лестница светлячков",
+    "narration": "Сумерки окрасили небо в глубокий синий цвет. Впереди возвышалась последняя крутая лестница к вершине. И сотни золотых светлячков проснулись, освещая каждую ступеньку!",
+    "dialogue": [
+     {
+      "speaker": "Мими",
+      "text": "Смотрите! Светлячки освещают нам дорогу!"
+     },
+     {
+      "speaker": "Тинку",
+      "text": "Осталось всего несколько ступенек, друзья — мы сможем!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "L'Escalier des Lucioles",
+    "narration": "Le crépuscule teinta le ciel d'indigo profond. Devant eux s'élevait le dernier escalier de pierre. Comme pour les encourager, des centaines de lucioles dorées s'éveillèrent pour illuminer chaque marche !",
+    "dialogue": [
+     {
+      "speaker": "Mimi",
+      "text": "Regardez ! Les lucioles éclairent notre chemin !"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Plus que quelques marches, les amis—on va y arriver !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "萤火虫石阶",
+    "narration": "暮色把天空染成了深邃的靛蓝色，面前是通往山顶的最后一段古老石阶。仿佛在为他们加油，成百上千只金色萤火虫亮了起来，照亮了每一级台阶！",
+    "dialogue": [
+     {
+      "speaker": "米米",
+      "text": "快看！萤火虫在为我们照路呢！"
+     },
+     {
+      "speaker": "廷库",
+      "text": "只剩最后几步啦，朋友们——我们一定行！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "art": "assets/kids/tinku-cloud-mountain/14_page.webp",
+   "en": {
+    "title": "The Final Brave Step",
+    "narration": "With one last determined heave, tiny Tinku pulled himself onto the very top ledge of Cloud Mountain! His little heart drummed with joy. Right ahead, glowing in golden firefly light, hung the magnificent Wishing Bell!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "I... I MADE IT! Even the tallest mountain couldn't stop one tiny turtle!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Aakhiri Himmati Kadam",
+    "narration": "Ek aakhiri zor lagakar nanha Tinku Cloud Mountain ki sabse upari choti par chadh gaya! Uska chhota sa dil khushi se uchhal pada. Bilkul saamne, jugnuon ki roshni mein chamak rahi thi sunheri Wishing Bell!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "MAIN... MAIN PAHUNCH GAYA! Sabse ooncha pahad bhi ek chhote kachhue ko nahi rok saka!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आखिरी बहादुर कदम",
+    "narration": "एक आखिरी ज़ोर लगाकर नन्हा टिंकू क्लाउड माउंटेन की सबसे ऊँची चोटी पर पहुँच गया! उसका नन्हा दिल खुशी से उछल पड़ा। ठीक सामने जुगनुओं की रोशनी में शानदार सुनहरी विशिंग बेल चमक रही थी!",
+    "dialogue": [
+     {
+      "speaker": "टिंकू",
+      "text": "मैं... मैं पहुँच गया! सबसे ऊँचा पहाड़ भी एक नन्हे कछुए को नहीं रोक सका!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Последний смелый шаг",
+    "narration": "С последним усилием крошка Тинку взобрался на самую вершину Облачной Горы! Его сердечко радостно застучало. Прямо перед ним в свете светлячков сиял величественный Колокол Желаний!",
+    "dialogue": [
+     {
+      "speaker": "Тинку",
+      "text": "Я... Я СМОГ! Даже самая высокая гора не остановила маленького черепашонка!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Dernier Pas Courageux",
+    "narration": "D'un ultime effort, le petit Tinku se hissa sur la toute dernière marche de la Montagne des Nuages ! Son cœur battait de joie. Juste devant lui brillait la magnifique Cloche d'Or !",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "J'AI... J'AI RÉUSSI ! Même la plus haute montagne n'a pas arrêté une petite tortue !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "最后勇敢的一步",
+    "narration": "使出最后一点力气，小廷库终于爬上了云雾山的最高峰！他的小心脏激动得扑通直跳。就在正前方，宏伟的金色许愿钟在萤火虫的光芒中熠熠生辉！",
+    "dialogue": [
+     {
+      "speaker": "廷库",
+      "text": "我……我做到啦！再高的山也挡不住勇敢的小海龟！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "art": "assets/kids/tinku-cloud-mountain/15_page.webp",
+   "en": {
+    "title": "DONG! Ringing the Wishing Bell",
+    "narration": "Raju and Mimi cheered and lifted Tinku high toward the sky. Tinku swung his trusty walking twig—DOOOONG! A wave of golden music and thousands of swirling fireflies lit up the starry night!",
+    "dialogue": [
+     {
+      "speaker": "Raju & Mimi",
+      "text": "YOU DID IT, TINKU! RING IT LOUD!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "My wish? That every small kid believes they can do BIG things!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "TONG! Baj Uthi Wishing Bell",
+    "narration": "Raju aur Mimi ne khushi se Tinku ko aasmaan ki taraf upar uthaya. Tinku ne apni pyaari lakdi ghumayi—TOOOONG! Sunhere sangeet ki lehar aur hazaaron jugnuon ne taaron bhari raat ko roshan kar diya!",
+    "dialogue": [
+     {
+      "speaker": "Raju aur Mimi",
+      "text": "TUMNE KAR DIKHAYA, TINKU! ZOR SE BAJAO!"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Meri wish? Ki har chhota bachcha vishwas kare ki wo BADE kaam kar sakta hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "टॉन्ग! बज उठी विशिंग बेल",
+    "narration": "राजू और मिमी ने खुशी से टिंकू को आसमान की ओर ऊपर उठाया। टिंकू ने अपनी लकड़ी घुमाई—टॉन्न्ग! सुनहरे संगीत की लहर और हज़ारों जुगनुओं ने तारों भरी रात को जगमगा दिया!",
+    "dialogue": [
+     {
+      "speaker": "राजू और मिमी",
+      "text": "तुमने कर दिखाया, टिंकू! ज़ोर से बजाओ!"
+     },
+     {
+      "speaker": "टिंकू",
+      "text": "मेरी विश? कि हर छोटा बच्चा यक़ीन करे कि वह बड़े काम कर सकता है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "БОМ! Звонит Колокол Желаний",
+    "narration": "Раджу и Мими радостно подняли Тинку к небу. Тинку взмахнул своей верной палочкой — БОООМ! Волна золотого звона и тысячи светлячков озарили звёздную ночь!",
+    "dialogue": [
+     {
+      "speaker": "Раджу и Мими",
+      "text": "ТЫ СДЕЛАЛ ЭТО, ТИНКУ! ЗВОНИ ГРОМЧЕ!"
+     },
+     {
+      "speaker": "Тинку",
+      "text": "Моё желание? Чтобы каждый малыш верил, что способен на БОЛЬШИЕ дела!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "DONG ! La Cloche d'Or Sonne",
+    "narration": "Raju et Mimi soulevèrent Tinku vers le ciel en l'acclamant. Tinku frappa avec son bâtonnet—DOOOONG ! Une vague de lumière dorée et des milliers de lucioles illuminèrent la nuit étoilée !",
+    "dialogue": [
+     {
+      "speaker": "Raju & Mimi",
+      "text": "TU AS RÉUSSI, TINKU ! FAIS-LA SONNER FORT !"
+     },
+     {
+      "speaker": "Tinku",
+      "text": "Mon vœu ? Que chaque petit enfant croie qu'il peut faire de GRANDES choses !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "当——！敲响许愿钟",
+    "narration": "拉朱和米米欢呼着把廷库高高举向夜空。廷库挥起心爱的小木棍——当——！金色的乐声和漫天飞舞的萤火虫瞬间点亮了整片星空！",
+    "dialogue": [
+     {
+      "speaker": "拉朱和米米",
+      "text": "你太棒了，廷库！用力敲响它吧！"
+     },
+     {
+      "speaker": "廷库",
+      "text": "我的愿望？愿每一个小小的孩子，都相信自己能做成大大的事！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "art": "assets/kids/tinku-cloud-mountain/16_page.webp",
+   "en": {
+    "title": "Under a Sky of Fireflies",
+    "narration": "Above a soft ocean of moonlit clouds, Tinku, Raju, and Mimi hugged and laughed under the glowing fireflies. From that night on, the whole jungle sang Tinku's song whenever a climb looked hard!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Remember, friends: it doesn't matter how small you start—just never stop taking your next brave step!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Jugnuon Ke Aasmaan Ke Neeche",
+    "narration": "Chaandni baadalon ke samundar ke upar, Tinku, Raju aur Mimi chamakte jugnuon ke neeche gale mile aur khoob hanse. Us raat ke baad jab bhi koi mushkil aati, poora jungle Tinku ka gaana gaata!",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Yaad rakhna doston: shuruat kitni bhi chhoti ho, bas apna agla himmati kadam uthana kabhi mat chhodna!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "जुगनुओं के आसमान के नीचे",
+    "narration": "चाँदनी बादलों के सागर के ऊपर, टिंकू, राजू और मिमी चमकते जुगनुओं के नीचे गले मिले और खूब हँसे। उस रात के बाद जब भी कोई राह कठिन लगती, पूरा जंगल टिंकू का गाना गाता!",
+    "dialogue": [
+     {
+      "speaker": "टिंकू",
+      "text": "याद रखना दोस्तों: शुरुआत कितनी भी छोटी हो, बस अपना अगला बहादुर कदम बढ़ाना कभी मत छोड़ना!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Под небом светлячков",
+    "narration": "Над морем лунных облаков Тинку, Раджу и Мими обнялись и смеялись среди сияющих светлячков. С той ночи все джунгли пели песенку Тинку, когда путь казался трудным!",
+    "dialogue": [
+     {
+      "speaker": "Тинку",
+      "text": "Помните, друзья: неважно, с какого маленького шага вы начали — главное, никогда не переставайте идти вперёд!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Sous un Ciel de Lucioles",
+    "narration": "Au-dessus d'une mer de nuages argentés, Tinku, Raju et Mimi s'enlacèrent en riant sous les lucioles. Depuis cette nuit, toute la jungle chante la chanson de Tinku dès qu'un défi semble difficile !",
+    "dialogue": [
+     {
+      "speaker": "Tinku",
+      "text": "Souvenez-vous, les amis : peu importe si on commence petit—n'arrêtez jamais de faire votre prochain pas courageux !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "萤火星空下",
+    "narration": "在皎洁柔和的云海之上，廷库、拉朱和米米在萤火虫的星光下紧紧拥抱、开怀大笑。从那晚起，每当遇到困难，整片丛林都会唱起廷库的歌！",
+    "dialogue": [
+     {
+      "speaker": "廷库",
+      "text": "记住哦，朋友们：起点有多小都没关系，只要永远不停下你勇敢的下一步！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "art": "assets/kids/tinku-cloud-mountain/17_back.webp",
+   "en": {
+    "title": "Moral of the Story",
+    "narration": "Being small or stumbling twice never means you can't reach the top. Believe in yourself, keep smiling, and take one brave step at a time—because every giant mountain bows to a heart that never gives up!",
+    "dialogue": [
+     {
+      "speaker": "Mythra Kids Favourite",
+      "text": "Book 4 · Motivation & Self-Belief · Ages 4–10"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Kahani Ki Seekh",
+    "narration": "Chhota hona ya do baar gir jaana kabhi ye nahi kehta ki tum choti par nahi pahunch sakte. Khud par bharosa rakho, muskurate raho aur ek-ek himmati kadam badhao—kyunki haar na maanne wale dil ke aage har pahad jhuk jaata hai!",
+    "dialogue": [
+     {
+      "speaker": "Mythra Kids Favourite",
+      "text": "Book 4 · Motivation & Self-Belief · Ages 4–10"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कहानी की सीख",
+    "narration": "छोटा होना या दो बार गिर जाना कभी यह नहीं कहता कि तुम शिखर पर नहीं पहुँच सकते। खुद पर विश्वास रखो, मुस्कराते रहो और एक-एक बहादुर कदम बढ़ाओ—क्योंकि कभी हार न मानने वाले दिल के आगे हर पहाड़ झुक जाता है!",
+    "dialogue": [
+     {
+      "speaker": "मिथ्रा किड्स फेवरेट",
+      "text": "पुस्तक 4 · आत्मविश्वास और प्रेरणा · आयु 4–10 वर्ष"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Мораль сказки",
+    "narration": "Быть маленьким или оступиться пару раз — вовсе не значит, что вершина недостижима. Верь в себя, улыбайся и делай шаг за шагом — ведь любая гора покоряется храброму сердцу, которое не сдаётся!",
+    "dialogue": [
+     {
+      "speaker": "Mythra Kids Favourite",
+      "text": "Книга 4 · Вера в себя и упорство · 4–10 лет"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La Morale de l'Histoire",
+    "narration": "Être petit ou trébucher deux fois ne veut jamais dire qu'on ne peut pas atteindre le sommet. Crois en toi, garde le sourire et avance un pas courageux à la fois—car aucune montagne ne résiste à un cœur qui n'abandonne jamais !",
+    "dialogue": [
+     {
+      "speaker": "Mythra Kids Favourite",
+      "text": "Livre 4 · Motivation & Confiance en soi · 4–10 ans"
+     }
+    ]
+   },
+   "zh": {
+    "title": "故事的道理",
+    "narration": "个子小或摔倒两次，绝不代表你到不了山顶。相信自己，保持微笑，勇敢地迈出每一小步——因为再高的大山，也会向一颗永不放弃的心低头！",
+    "dialogue": [
+     {
+      "speaker": "Mythra 儿童最爱",
+      "text": "第4册 · 自信与永不放弃 · 适合4–10岁"
+     }
+    ]
+   }
+  }
+ ]
+}
