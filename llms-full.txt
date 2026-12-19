@@ -147,6 +147,7 @@ Clients worldwide (remote). Meetings run over WhatsApp, calls and video.
 
 ## Blog guides
 
+- [How to Build an AI Agent for Business | Anmol Gupta](https://iamanmolgupta.com/blog/how-to-build-an-ai-agent/): How to build an AI agent for your business: the 8 steps from picking one workflow to tools, guardrails, testing, deployment and monitoring.
 - [Website Development Process, Step by Step | Anmol Gupta](https://iamanmolgupta.com/blog/website-development-process/): What is the website development process? The 10 steps from brief to launch: sitemap, wireframes, design, build, SEO, testing, launch and care.
 - [App Development Process, Step by Step | Anmol Gupta](https://iamanmolgupta.com/blog/app-development-process/): What is the app development process? The 8 steps from idea to App Store and Google Play launch, what happens in each and what to prepare first.
 - [Website Maintenance Cost in 2026 | Anmol Gupta](https://iamanmolgupta.com/blog/website-maintenance-cost/): How much does website maintenance cost? What it includes, which costs repeat every year, how developers charge and how to compare maintenance plans.
