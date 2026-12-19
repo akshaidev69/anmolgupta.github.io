@@ -247,6 +247,698 @@
         "assets/thumb_ck_p29.webp",
         "assets/thumb_ck_p30.webp"
       ]
+    },
+    {
+      "id": "bholu-crown-of-kindness",
+      "title": "Bholu & The Crown of Kindness",
+      "issue": "KIDS BOOK #01",
+      "subtitle": "A Laugh-Out-Loud Jungle Tale of Respect",
+      "format": "Kids Storybook",
+      "origin": "Mythra Kids Favourite · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Kids Favourite",
+      "genres": [
+        "Kids",
+        "Adventure"
+      ],
+      "sections": [
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "Kids Favourite",
+        "Adventure",
+        "Bholu",
+        "Baby Elephant",
+        "Respect / Izzat",
+        "Jungle Story",
+        "Moral Story",
+        "6 Languages",
+        "Ages 4-10",
+        "Mythra Kids"
+      ],
+      "characters": [
+        "Bholu",
+        "Grandpa Hathi",
+        "Guru Owl",
+        "Pip"
+      ],
+      "cast": [
+        {
+          "name": "Bholu",
+          "alias": "Baby Elephant",
+          "role": "Hero · The Loud Little Show-Off",
+          "accent": "cyan",
+          "bio": "The bounciest baby elephant in Sunbeam Jungle who learns that real royalty means lifting everyone up with respect."
+        },
+        {
+          "name": "Grandpa Hathi",
+          "alias": "Wise Elder",
+          "role": "Elder · Keeper of Jungle Wisdom",
+          "accent": "sky",
+          "bio": "The gentle old elephant whose Namaste and ancient wisdom guide Bholu out of trouble."
+        },
+        {
+          "name": "Guru Owl",
+          "alias": "Jungle Teacher",
+          "role": "Teacher · Patient Mentor",
+          "accent": "violet",
+          "bio": "The wise owl whose lessons Bholu keeps ignoring—until the mud teaches him to listen."
+        },
+        {
+          "name": "Pip",
+          "alias": "Tiny Red Ant",
+          "role": "Little Friend · Captain of the Ants",
+          "accent": "cyan",
+          "bio": "The tiny red ant Bholu teases, who leads the Red Ant Express to rescue him from the sticky mud."
+        }
+      ],
+      "cover": "assets/kids/bholu-crown-of-kindness/00_cover.webp",
+      "thumbCover": "assets/kids/bholu-crown-of-kindness/thumb_00_cover.webp",
+      "backCover": "assets/kids/bholu-crown-of-kindness/17_back.webp",
+      "thumbBackCover": "assets/kids/bholu-crown-of-kindness/thumb_17_back.webp",
+      "featured": false,
+      "synopsis": "Bholu is the loudest, bounciest baby elephant in Sunbeam Jungle—too busy showing off to say Namaste to Grandpa Hathi, listen to Guru Owl, or be kind to tiny red ants. Until one giant SPLAT in sticky river mud teaches him that real royalty isn't being loud—it's lifting everyone up with respect!",
+      "moral": "Respect / Izzat",
+      "ageRange": "4-10",
+      "translationsUrl": "data/kids/bholu-crown-of-kindness/translations.json",
+      "pages": [
+        "assets/kids/bholu-crown-of-kindness/01_page.webp",
+        "assets/kids/bholu-crown-of-kindness/02_page.webp",
+        "assets/kids/bholu-crown-of-kindness/03_page.webp",
+        "assets/kids/bholu-crown-of-kindness/04_page.webp",
+        "assets/kids/bholu-crown-of-kindness/05_page.webp",
+        "assets/kids/bholu-crown-of-kindness/06_page.webp",
+        "assets/kids/bholu-crown-of-kindness/07_page.webp",
+        "assets/kids/bholu-crown-of-kindness/08_page.webp",
+        "assets/kids/bholu-crown-of-kindness/09_page.webp",
+        "assets/kids/bholu-crown-of-kindness/10_page.webp",
+        "assets/kids/bholu-crown-of-kindness/11_page.webp",
+        "assets/kids/bholu-crown-of-kindness/12_page.webp",
+        "assets/kids/bholu-crown-of-kindness/13_page.webp",
+        "assets/kids/bholu-crown-of-kindness/14_page.webp",
+        "assets/kids/bholu-crown-of-kindness/15_page.webp",
+        "assets/kids/bholu-crown-of-kindness/16_page.webp"
+      ],
+      "thumbs": [
+        "assets/kids/bholu-crown-of-kindness/thumb_01_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_02_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_03_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_04_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_05_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_06_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_07_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_08_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_09_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_10_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_11_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_12_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_13_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_14_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_15_page.webp",
+        "assets/kids/bholu-crown-of-kindness/thumb_16_page.webp"
+      ],
+      "pageCount": 18,
+      "chapters": [
+        {
+          "num": 0,
+          "title": "Front Cover",
+          "date": "Kids Favourite",
+          "pages": "Cover",
+          "startPage": 0,
+          "summary": "A Laugh-Out-Loud Jungle Tale of Respect",
+          "free": true
+        },
+        {
+          "num": 1,
+          "title": "Part 1: Good Morning, Sunbeam Jungle!",
+          "date": "Kids Favourite",
+          "pages": "Pages 1–4",
+          "startPage": 1,
+          "summary": "Meet loud, bouncy Bholu, who is too busy showing off to say Namaste to Grandpa Hathi.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Part 2: Trouble in the River Mud",
+          "date": "Kids Favourite",
+          "pages": "Pages 5–8",
+          "startPage": 5,
+          "summary": "Bholu ignores Guru Owl and teases tiny Pip, then takes a feast shortcut straight into SCHLURP-SPLAT mud.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Part 3: A Tiny Voice on a Lotus Leaf",
+          "date": "Kids Favourite",
+          "pages": "Pages 9–12",
+          "startPage": 9,
+          "summary": "Stuck tight, Bholu says the biggest 'I'm Sorry', and the Red Ant Express races in with Grandpa's ancient wisdom.",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Part 4: The Crown of Kindness",
+          "date": "Kids Favourite",
+          "pages": "Pages 13–16",
+          "startPage": 13,
+          "summary": "POP goes the mud! Bholu gives the greatest Namaste, builds a royal leaf-bridge, and earns the Crown of Kindness.",
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "Moral of the Story",
+          "date": "Kids Favourite",
+          "pages": "Back Cover",
+          "startPage": 17,
+          "summary": "Whether you are as big as an elephant or as tiny as an ant, everyone deserves respect, warmth, and a smiling Namaste. Walk gently, listen wisely, and wear your own Crown of Kindness!",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "chiku-whispering-tree",
+      "title": "Chiku & The Whispering Tree",
+      "issue": "KIDS BOOK #02",
+      "subtitle": "A Mythra Kids Favourite Adventure on the Superpower of Learning",
+      "format": "Kids Storybook",
+      "origin": "Mythra Kids Favourite · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.8,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Kids Favourite",
+      "genres": [
+        "Kids",
+        "Adventure"
+      ],
+      "sections": [
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "Kids Favourite",
+        "Adventure",
+        "Chiku",
+        "Clever Monkey",
+        "Love of Learning / Padhai",
+        "Jungle Story",
+        "Moral Story",
+        "6 Languages",
+        "Ages 4-10",
+        "Mythra Kids"
+      ],
+      "characters": [
+        "Chiku",
+        "Miss Tortoise",
+        "Whispering Tree",
+        "Tota",
+        "Bholu"
+      ],
+      "cast": [
+        {
+          "name": "Chiku",
+          "alias": "Clever Monkey",
+          "role": "Hero · Mischievous Student",
+          "accent": "cyan",
+          "bio": "A playful little monkey who would rather chase butterflies than study—until a mystery turns learning into his superpower."
+        },
+        {
+          "name": "Miss Tortoise",
+          "alias": "Jungle School Teacher",
+          "role": "Teacher · Patient Guide",
+          "accent": "sky",
+          "bio": "The kind teacher who helps Chiku discover the magic of reading, counting and asking 'Why?'."
+        },
+        {
+          "name": "Whispering Tree",
+          "alias": "Ancient Banyan",
+          "role": "Guardian · Riddle Keeper",
+          "accent": "violet",
+          "bio": "The ancient banyan whose glowing riddle holds the secret of the vanished Mango River."
+        },
+        {
+          "name": "Tota",
+          "alias": "Chatty Parrot",
+          "role": "Friend · Jungle Messenger",
+          "accent": "cyan",
+          "bio": "Chiku's chatty parrot friend who joins the hunt for the missing river."
+        },
+        {
+          "name": "Bholu",
+          "alias": "Baby Elephant",
+          "role": "Friend · Helpful Pal",
+          "accent": "sky",
+          "bio": "Bholu the baby elephant, who helps his friends follow the glowing clues."
+        }
+      ],
+      "cover": "assets/kids/chiku-whispering-tree/00_cover.webp",
+      "thumbCover": "assets/kids/chiku-whispering-tree/thumb_00_cover.webp",
+      "backCover": "assets/kids/chiku-whispering-tree/17_back.webp",
+      "thumbBackCover": "assets/kids/chiku-whispering-tree/thumb_17_back.webp",
+      "featured": false,
+      "synopsis": "Mischievous little monkey Chiku would rather chase butterflies than sit still at Jungle School—until the Mango River vanishes overnight! To solve the ancient Whispering Banyan Tree's glowing riddle and save his friends, Chiku discovers that reading, counting, and asking 'Why?' are the coolest superpowers in the jungle.",
+      "moral": "Love of Learning / Padhai",
+      "ageRange": "4-10",
+      "translationsUrl": "data/kids/chiku-whispering-tree/translations.json",
+      "pages": [
+        "assets/kids/chiku-whispering-tree/01_page.webp",
+        "assets/kids/chiku-whispering-tree/02_page.webp",
+        "assets/kids/chiku-whispering-tree/03_page.webp",
+        "assets/kids/chiku-whispering-tree/04_page.webp",
+        "assets/kids/chiku-whispering-tree/05_page.webp",
+        "assets/kids/chiku-whispering-tree/06_page.webp",
+        "assets/kids/chiku-whispering-tree/07_page.webp",
+        "assets/kids/chiku-whispering-tree/08_page.webp",
+        "assets/kids/chiku-whispering-tree/09_page.webp",
+        "assets/kids/chiku-whispering-tree/10_page.webp",
+        "assets/kids/chiku-whispering-tree/11_page.webp",
+        "assets/kids/chiku-whispering-tree/12_page.webp",
+        "assets/kids/chiku-whispering-tree/13_page.webp",
+        "assets/kids/chiku-whispering-tree/14_page.webp",
+        "assets/kids/chiku-whispering-tree/15_page.webp",
+        "assets/kids/chiku-whispering-tree/16_page.webp"
+      ],
+      "thumbs": [
+        "assets/kids/chiku-whispering-tree/thumb_01_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_02_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_03_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_04_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_05_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_06_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_07_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_08_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_09_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_10_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_11_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_12_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_13_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_14_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_15_page.webp",
+        "assets/kids/chiku-whispering-tree/thumb_16_page.webp"
+      ],
+      "pageCount": 18,
+      "chapters": [
+        {
+          "num": 0,
+          "title": "Front Cover",
+          "date": "Kids Favourite",
+          "pages": "Cover",
+          "startPage": 0,
+          "summary": "A Mythra Kids Favourite Adventure on the Superpower of Learning",
+          "free": true
+        },
+        {
+          "num": 1,
+          "title": "Part 1: Upside-Down Student",
+          "date": "Kids Favourite",
+          "pages": "Pages 1–4",
+          "startPage": 1,
+          "summary": "Chiku escapes class to chase butterflies—then discovers the Mango River has vanished overnight.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Part 2: The Ancient Whispering Banyan",
+          "date": "Kids Favourite",
+          "pages": "Pages 5–8",
+          "startPage": 5,
+          "summary": "Jungle SOS! The Whispering Banyan reveals three glowing leaves, and Chiku zooms back to school for help.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Part 3: The Magic of 'Aha!'",
+          "date": "Kids Favourite",
+          "pages": "Pages 9–12",
+          "startPage": 9,
+          "summary": "Following sunflowers, counting stones and solving the stuck boulder, Chiku cracks the clues one by one.",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Part 4: The Mango River Returns",
+          "date": "Kids Favourite",
+          "pages": "Pages 13–16",
+          "startPage": 13,
+          "summary": "Science seesaw power brings the river back with a SPLASH, and Chiku becomes the front-row storyteller.",
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "Moral of the Story",
+          "date": "Kids Favourite",
+          "pages": "Back Cover",
+          "startPage": 17,
+          "summary": "Moral of the Story: Reading, counting, and asking 'Why?' aren't boring chores—they're the real-life magic that turns every curious kid into a hero! — Mythra Kids Favourite · Book 2",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "mitu-golden-feather",
+      "title": "Mitu & The Golden Feather",
+      "issue": "KIDS BOOK #03",
+      "subtitle": "A Monsoon Tale of Good Manners, Honesty & Sharing",
+      "format": "Kids Storybook",
+      "origin": "Mythra Kids Favourite · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Kids Favourite",
+      "genres": [
+        "Kids",
+        "Adventure"
+      ],
+      "sections": [
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "Kids Favourite",
+        "Adventure",
+        "Mitu",
+        "Baby Peacock",
+        "Good Manners & Honesty / Sanskar",
+        "Jungle Story",
+        "Moral Story",
+        "6 Languages",
+        "Ages 4-10",
+        "Mythra Kids"
+      ],
+      "characters": [
+        "Mitu",
+        "Cheeku",
+        "Dadi Squirrel"
+      ],
+      "cast": [
+        {
+          "name": "Mitu",
+          "alias": "Baby Peacock",
+          "role": "Hero · The Feather-Proud Dancer",
+          "accent": "cyan",
+          "bio": "A vanity-loving baby peacock who learns that honesty, sharing and good manners make him shine from the inside."
+        },
+        {
+          "name": "Cheeku",
+          "alias": "Best Friend",
+          "role": "Friend · Loyal Companion",
+          "accent": "sky",
+          "bio": "Mitu's best friend, hurt by a little white fib but ready to forgive."
+        },
+        {
+          "name": "Dadi Squirrel",
+          "alias": "Wise Grandmother",
+          "role": "Elder · Keeper of Sanskar",
+          "accent": "violet",
+          "bio": "The warm grandmother squirrel who teaches the secret of the Golden Feather."
+        }
+      ],
+      "cover": "assets/kids/mitu-golden-feather/00_cover.webp",
+      "thumbCover": "assets/kids/mitu-golden-feather/thumb_00_cover.webp",
+      "backCover": "assets/kids/mitu-golden-feather/17_back.webp",
+      "thumbBackCover": "assets/kids/mitu-golden-feather/thumb_17_back.webp",
+      "featured": false,
+      "synopsis": "When vanity-loving baby peacock Mitu finds a magical Golden Berry Feather before the Monsoon Dance Festival, he hides it and fibs to his best friend Cheeku. As rain pours down, Mitu discovers that selfishness dims the magic—while 'Sorry', 'Thank you', honesty, and sharing make you shine brighter than a rainbow!",
+      "moral": "Good Manners & Honesty / Sanskar",
+      "ageRange": "4-10",
+      "translationsUrl": "data/kids/mitu-golden-feather/translations.json",
+      "pages": [
+        "assets/kids/mitu-golden-feather/01_page.webp",
+        "assets/kids/mitu-golden-feather/02_page.webp",
+        "assets/kids/mitu-golden-feather/03_page.webp",
+        "assets/kids/mitu-golden-feather/04_page.webp",
+        "assets/kids/mitu-golden-feather/05_page.webp",
+        "assets/kids/mitu-golden-feather/06_page.webp",
+        "assets/kids/mitu-golden-feather/07_page.webp",
+        "assets/kids/mitu-golden-feather/08_page.webp",
+        "assets/kids/mitu-golden-feather/09_page.webp",
+        "assets/kids/mitu-golden-feather/10_page.webp",
+        "assets/kids/mitu-golden-feather/11_page.webp",
+        "assets/kids/mitu-golden-feather/12_page.webp",
+        "assets/kids/mitu-golden-feather/13_page.webp",
+        "assets/kids/mitu-golden-feather/14_page.webp",
+        "assets/kids/mitu-golden-feather/15_page.webp",
+        "assets/kids/mitu-golden-feather/16_page.webp"
+      ],
+      "thumbs": [
+        "assets/kids/mitu-golden-feather/thumb_01_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_02_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_03_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_04_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_05_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_06_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_07_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_08_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_09_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_10_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_11_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_12_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_13_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_14_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_15_page.webp",
+        "assets/kids/mitu-golden-feather/thumb_16_page.webp"
+      ],
+      "pageCount": 18,
+      "chapters": [
+        {
+          "num": 0,
+          "title": "Front Cover",
+          "date": "Kids Favourite",
+          "pages": "Cover",
+          "startPage": 0,
+          "summary": "A Monsoon Tale of Good Manners, Honesty & Sharing",
+          "free": true
+        },
+        {
+          "num": 1,
+          "title": "Part 1: Mirror, Mirror, Lotus Pond!",
+          "date": "Kids Favourite",
+          "pages": "Pages 1–4",
+          "startPage": 1,
+          "summary": "Mitu admires himself, forgets his manners, and finds a Golden Surprise before the Monsoon Dance Festival.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Part 2: Mine, All Mine!",
+          "date": "Kids Favourite",
+          "pages": "Pages 5–8",
+          "startPage": 5,
+          "summary": "Mitu hides the feather, tells a little white fib, and thunder rumbles in the monsoon clouds.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Part 3: The Bravest Word: Sorry!",
+          "date": "Kids Favourite",
+          "pages": "Pages 9–12",
+          "startPage": 9,
+          "summary": "In the hollow banyan shelter the feather dims, until Mitu bravely says Sorry and welcomes his friends in.",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Part 4: Shining From the Inside",
+          "date": "Kids Favourite",
+          "pages": "Pages 13–16",
+          "startPage": 13,
+          "summary": "Mitu learns the secret of the Golden Feather, dances under the rainbow, and shines from the inside.",
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "Moral of the Story",
+          "date": "Kids Favourite",
+          "pages": "Back Cover",
+          "startPage": 17,
+          "summary": "Moral of the Story: Saying 'Thank you', 'Please', and 'Sorry', telling the truth, and sharing with friends makes you shine brighter than any golden feather!",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "tinku-cloud-mountain",
+      "title": "Tinku & The Cloud Mountain",
+      "issue": "KIDS BOOK #04",
+      "subtitle": "A Mythra Kids Favourite Story of Self-Belief & Never Giving Up",
+      "format": "Kids Storybook",
+      "origin": "Mythra Kids Favourite · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Kids Favourite",
+      "genres": [
+        "Kids",
+        "Adventure"
+      ],
+      "sections": [
+        "kids"
+      ],
+      "tags": [
+        "Kids",
+        "Kids Favourite",
+        "Adventure",
+        "Tinku",
+        "Tiny Turtle",
+        "Motivation / Never Giving Up",
+        "Jungle Story",
+        "Moral Story",
+        "6 Languages",
+        "Ages 4-10",
+        "Mythra Kids"
+      ],
+      "characters": [
+        "Tinku",
+        "Raju",
+        "Mimi",
+        "Frog"
+      ],
+      "cast": [
+        {
+          "name": "Tinku",
+          "alias": "Tiny Turtle",
+          "role": "Hero · The Never-Stopping Climber",
+          "accent": "cyan",
+          "bio": "A tiny baby turtle in a yellow cap who proves that one brave step at a time beats every mountain."
+        },
+        {
+          "name": "Raju",
+          "alias": "Speedy Rabbit",
+          "role": "Rival · Fast but Breathless",
+          "accent": "sky",
+          "bio": "The lightning-fast rabbit who zooms ahead and laughs at slowpoke Tinku."
+        },
+        {
+          "name": "Mimi",
+          "alias": "Bouncy Friend",
+          "role": "Rival · Giant Leaps",
+          "accent": "violet",
+          "bio": "The bouncy friend who leaps over bushes—and later needs Tinku's help."
+        },
+        {
+          "name": "Frog",
+          "alias": "Jungle Friend",
+          "role": "Friend · Cheerful Helper",
+          "accent": "cyan",
+          "bio": "A friendly frog cheering along the climb up Cloud Mountain."
+        }
+      ],
+      "cover": "assets/kids/tinku-cloud-mountain/00_cover.webp",
+      "thumbCover": "assets/kids/tinku-cloud-mountain/thumb_00_cover.webp",
+      "backCover": "assets/kids/tinku-cloud-mountain/17_back.webp",
+      "thumbBackCover": "assets/kids/tinku-cloud-mountain/thumb_17_back.webp",
+      "featured": false,
+      "synopsis": "Every year, the fastest jungle animals race to ring the golden Wishing Bell atop Cloud Mountain. Everyone giggles when tiny baby turtle Tinku signs up with his yellow cap and walking twig—until his silly marching song, steady grit, and big heart prove that one brave step at a time beats every mountain!",
+      "moral": "Motivation / Never Giving Up",
+      "ageRange": "4-10",
+      "translationsUrl": "data/kids/tinku-cloud-mountain/translations.json",
+      "pages": [
+        "assets/kids/tinku-cloud-mountain/01_page.webp",
+        "assets/kids/tinku-cloud-mountain/02_page.webp",
+        "assets/kids/tinku-cloud-mountain/03_page.webp",
+        "assets/kids/tinku-cloud-mountain/04_page.webp",
+        "assets/kids/tinku-cloud-mountain/05_page.webp",
+        "assets/kids/tinku-cloud-mountain/06_page.webp",
+        "assets/kids/tinku-cloud-mountain/07_page.webp",
+        "assets/kids/tinku-cloud-mountain/08_page.webp",
+        "assets/kids/tinku-cloud-mountain/09_page.webp",
+        "assets/kids/tinku-cloud-mountain/10_page.webp",
+        "assets/kids/tinku-cloud-mountain/11_page.webp",
+        "assets/kids/tinku-cloud-mountain/12_page.webp",
+        "assets/kids/tinku-cloud-mountain/13_page.webp",
+        "assets/kids/tinku-cloud-mountain/14_page.webp",
+        "assets/kids/tinku-cloud-mountain/15_page.webp",
+        "assets/kids/tinku-cloud-mountain/16_page.webp"
+      ],
+      "thumbs": [
+        "assets/kids/tinku-cloud-mountain/thumb_01_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_02_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_03_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_04_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_05_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_06_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_07_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_08_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_09_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_10_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_11_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_12_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_13_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_14_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_15_page.webp",
+        "assets/kids/tinku-cloud-mountain/thumb_16_page.webp"
+      ],
+      "pageCount": 18,
+      "chapters": [
+        {
+          "num": 0,
+          "title": "Front Cover",
+          "date": "Kids Favourite",
+          "pages": "Cover",
+          "startPage": 0,
+          "summary": "A Mythra Kids Favourite Story of Self-Belief & Never Giving Up",
+          "free": true
+        },
+        {
+          "num": 1,
+          "title": "Part 1: The Wishing Bell Festival",
+          "date": "Kids Favourite",
+          "pages": "Pages 1–4",
+          "startPage": 1,
+          "summary": "Tiny Tinku signs up for the race to Cloud Mountain, and the race begins with a ZOOM.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Part 2: The Almost-Quitting Moment",
+          "date": "Kids Favourite",
+          "pages": "Pages 5–8",
+          "startPage": 5,
+          "summary": "Slippery slopes and a puddle SPLAT test Tinku, until a tiny spark of courage lights up.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Part 3: One Team, One Rhythm",
+          "date": "Kids Favourite",
+          "pages": "Pages 9–12",
+          "startPage": 9,
+          "summary": "Smart steps over the moss, helping dizzy Mimi, and turning rivals into one team.",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Part 4: DONG! Ringing the Wishing Bell",
+          "date": "Kids Favourite",
+          "pages": "Pages 13–16",
+          "startPage": 13,
+          "summary": "Up the firefly staircase, one final brave step, and Tinku rings the golden Wishing Bell.",
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "Moral of the Story",
+          "date": "Kids Favourite",
+          "pages": "Back Cover",
+          "startPage": 17,
+          "summary": "Being small or stumbling twice never means you can't reach the top. Believe in yourself, keep smiling, and take one brave step at a time—because every giant mountain bows to a heart that never gives up!",
+          "free": true
+        }
+      ]
     }
   ]
 }
