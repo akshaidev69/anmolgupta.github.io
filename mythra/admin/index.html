@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mythra Admin Studio — Single-PDF 3D Book Assembly</title>
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#070b14" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230f172a%27/%3E%3Cpath d=%27M7 24V8l9 7 9-7v16%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="../css/app.min.css" />
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+
+<section id="adminGate" aria-label="Admin Passcode">
+  <div class="login-card">
+    <div class="login-brand-row">
+      <div class="brand">
+        <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 19V5l8 6 8-6v14" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 19l8-5 8 5" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="brand-text">
+          <span class="brand-name">MYTHRA STUDIO</span>
+          <span class="brand-sub">Admin Publisher · by Anmol Gupta</span>
+        </div>
+      </div>
+    </div>
+    <h1 class="login-title">Admin Passcode Required</h1>
+    <p class="login-subtitle">Unlock Mythra Admin Studio to upload comic PDFs and auto-assemble 3D hardcover books.</p>
+    <div id="adminGateErr" class="auth-err" style="margin-top:14px;"></div>
+    <form id="adminGateForm" style="margin-top:18px;">
+      <div class="field">
+        <label for="adminPassInput">Studio Passcode</label>
+        <input id="adminPassInput" type="password" placeholder="Enter admin passcode" required />
+      </div>
+      <button type="submit" class="btn-primary">Unlock Admin Studio</button>
+    </form>
+    <p class="login-note"><a href="../" style="color:var(--cyan);">&larr; Back to Mythra Reader</a></p>
+  </div>
+</section>
+
+<div id="appShell">
+  <header class="topnav">
+    <div class="nav-left">
+      <a class="brand" href="../">
+        <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 19V5l8 6 8-6v14" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 19l8-5 8 5" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="brand-text">
+          <span class="brand-name">MYTHRA STUDIO</span>
+          <span class="brand-sub">by Anmol Gupta</span>
+        </div>
+      </a>
+    </div>
+    <div class="nav-right">
+      <a class="hud-btn" href="../">Open Mythra App &rarr;</a>
+      <button type="button" class="btn-signout" id="btnAdminLock">Lock Studio</button>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <div class="sec-head" style="margin-bottom:22px;">
+      <div>
+        <h1 class="sec-title" style="font-size:22px;">Single-PDF Auto-Book Assembly</h1>
+        <p class="sec-sub">Upload one comic PDF — Page 1 automatically becomes the 3D Front Cover, middle pages become the 2-page flipbook spread, and the last page becomes the Back Cover.</p>
+      </div>
+    </div>
+
+    <div class="admin-grid">
+      <div>
+        <div class="panel-card">
+          <h2>1. Upload Comic PDF</h2>
+          <p class="sub">100% automatic page extraction &amp; hardcover assembly right in your browser.</p>
+          <input type="file" id="pdfFileInput" accept="application/pdf" style="display:none;" />
+          <div class="dropzone" id="pdfDropzone">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="1.8" style="margin:0 auto;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <h3>Drop Comic PDF Here or Click to Browse</h3>
+            <p>Auto-assigns: Page 1 &rarr; Front Cover · Pages 2..N-1 &rarr; Inner Spreads · Page N &rarr; Back Cover</p>
+          </div>
+          <div class="progress-wrap" id="pdfProgressWrap">
+            <div id="pdfProgressText" style="font-size:12.5px;font-weight:700;color:var(--cyan);">Ready</div>
+            <div class="progress-bar-bg"><div class="progress-bar-fill" id="pdfProgressFill"></div></div>
+          </div>
+          <div id="assembledStrip" class="assembled-strip"></div>
+          <div id="assembledActions" style="display:none;flex-wrap:wrap;gap:10px;margin-top:16px;">
+            <button type="button" class="btn-ghost" id="btnPreview3d">Test 3D Flipbook Preview</button>
+            <button type="button" class="btn-primary" id="btnPublishLocal" style="width:auto;padding:11px 20px;">Publish to Mythra Now</button>
+            <button type="button" class="btn-ghost" id="btnPublishGh">Publish Globally (GitHub)</button>
+            <button type="button" class="btn-ghost" id="btnDownloadPack">Download Pack (.json)</button>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h2>2. Comic Details</h2>
+          <p class="sub">Customize metadata before publishing to the catalog.</p>
+          <div class="form-row-2">
+            <div class="field"><label for="fTitle">Comic Title</label><input id="fTitle" type="text" placeholder="e.g. Cyber Samurai #1" /></div>
+            <div class="field"><label for="fIssue">Issue / Volume</label><input id="fIssue" type="text" value="ISSUE #01" /></div>
+          </div>
+          <div class="form-row-2">
+            <div class="field"><label for="fCreator">Author / Creator</label><input id="fCreator" type="text" value="Anmol Gupta" /></div>
+            <div class="field">
+              <label for="fFormat">Format</label>
+              <select id="fFormat"><option>Comic</option><option>Manga</option><option>Manhwa</option><option>Graphic Novel</option></select>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="field"><label for="fGenres">Genres (comma-separated)</label><input id="fGenres" type="text" value="Sci-Fi, Action" /></div>
+            <div class="field">
+              <label for="fStatus">Status</label>
+              <select id="fStatus"><option>Ongoing</option><option>Completed</option></select>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="field"><label for="fRating">Rating (1–5)</label><input id="fRating" type="number" min="1" max="5" step="0.1" value="4.9" /></div>
+            <div class="field" style="display:flex;align-items:center;gap:10px;padding-top:22px;">
+              <input id="fFeatured" type="checkbox" style="width:18px;height:18px;accent-color:var(--cyan);" />
+              <label for="fFeatured" style="margin:0;cursor:pointer;">Set as Featured Hero Premiere</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fSynopsis">Synopsis</label>
+            <textarea id="fSynopsis" rows="3" placeholder="Short description shown on the detail page and hardcover back cover..."></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel-card">
+          <h2>Published Catalog</h2>
+          <p class="sub">All built-in and custom PDF-assembled 3D books currently live in Mythra.</p>
+          <div style="overflow-x:auto;">
+            <table class="catalog-table">
+              <thead><tr><th>Comic</th><th>Pages</th><th>Source</th><th style="text-align:right;">Action</th></tr></thead>
+              <tbody id="catalogTbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel-card">
+          <h2>Global GitHub Publish Sync (Optional)</h2>
+          <p class="sub">Configure once so clicking "Publish Globally (GitHub)" commits assembled WebP pages &amp; updated catalog directly to your live site for all users worldwide.</p>
+          <div class="field"><label for="ghRepo">Repository</label><input id="ghRepo" type="text" value="akshaidev69/anmolgupta.github.io" /></div>
+          <div class="form-row-2">
+            <div class="field"><label for="ghBranch">Branch</label><input id="ghBranch" type="text" value="main" /></div>
+            <div class="field"><label for="ghToken">GitHub Personal Access Token</label><input id="ghToken" type="password" placeholder="ghp_..." /></div>
+          </div>
+          <button type="button" class="btn-ghost" id="btnSaveGh">Save Sync Settings</button>
+        </div>
+
+        <div class="panel-card">
+          <h2>Studio Security</h2>
+          <p class="sub">Change your Admin Studio passcode anytime.</p>
+          <div style="display:flex;gap:10px;">
+            <input id="newPassInput" type="password" placeholder="New passcode (min 4 chars)" style="flex:1;padding:10px 12px;border-radius:10px;background:rgba(7,11,20,0.75);border:1px solid var(--border);" />
+            <button type="button" class="btn-ghost" id="btnChangePass">Update Passcode</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<section id="readerView" aria-label="3D Book Preview">
+  <div class="reader-vignette"></div>
+  <div class="reader-hud">
+    <div class="hud-left">
+      <button type="button" class="hud-btn" id="btnClosePreview">&lsaquo; Close Preview</button>
+      <div class="hud-title" id="previewTitle">3D Book Preview</div>
+    </div>
+  </div>
+  <div class="reader-stage">
+    <button type="button" class="nav-arrow prev" id="btnPrevPreview" aria-label="Previous Page">&lsaquo;</button>
+    <div id="bookHostWrap"></div>
+    <button type="button" class="nav-arrow next" id="btnNextPreview" aria-label="Next Page">&rsaquo;</button>
+  </div>
+</section>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="../js/admin.min.js"></script>
+</body>
+</html>
