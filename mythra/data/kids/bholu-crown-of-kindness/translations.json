@@ -1,0 +1,1403 @@
+{
+ "id": "bholu-crown-of-kindness",
+ "section": "kids",
+ "moral": "Respect / Izzat",
+ "languages": [
+  "en",
+  "hinglish",
+  "hi",
+  "ru",
+  "fr",
+  "zh"
+ ],
+ "meta": {
+  "en": {
+   "title": "Bholu & The Crown of Kindness",
+   "subtitle": "A Laugh-Out-Loud Jungle Tale of Respect",
+   "synopsis": "Bholu is the loudest, bounciest baby elephant in Sunbeam Jungle—too busy showing off to say Namaste to Grandpa Hathi, listen to Guru Owl, or be kind to tiny red ants. Until one giant SPLAT in sticky river mud teaches him that real royalty isn't being loud—it's lifting everyone up with respect!"
+  },
+  "hinglish": {
+   "title": "Bholu aur Daya ka Mukut",
+   "subtitle": "Izzat aur Hansi se Bhari Jungle Kahani",
+   "synopsis": "Bholu Sunbeam Jungle ka sabse shor-machane wala nanha haathi hai—na Grandpa Hathi ko Namaste bolta, na Guru Owl ki baat sunta, aur nanhi laal cheentiyon ko chhedta rehta! Par jab uske pair chipchipe kichad mein phans jaate hain, tab usse pata chalta hai ki asli raja wo nahi jo tez chillaye—asli raja wo hai jo sabki izzat kare!"
+  },
+  "hi": {
+   "title": "भोलू और दया का मुकुट",
+   "subtitle": "इज़्ज़त और हँसी से भरी जंगल की कहानी",
+   "synopsis": "भोलू सनबीम जंगल का सबसे चंचल और शोर मचाने वाला नन्हा हाथी है—वह न दादाजी हाथी को नमस्ते कहता, न गुरु उल्लू की बात सुनता, और नन्ही लाल चींटियों को छेड़ता रहता! लेकिन जब वह नदी के चिपचिपे कीचड़ में फँस जाता है, तब उसे समझ आता है कि असली राजा वह नहीं जो सबसे ज़ोर से चिंघाड़े—असली राजा वह है जो सबकी इज़्ज़त करे!"
+  },
+  "ru": {
+   "title": "Бхолу и Корона Доброты",
+   "subtitle": "Весёлая сказка джунглей об уважении",
+   "synopsis": "Бхолу — самый громкий и озорной слонёнок в Солнечных джунглях! Он так занят хвастовством, что забывает здороваться с Дедушкой Хатхи, не слушает Гуру Сову и дразнит крошечных муравьёв. Но один весёлый плюх в липкую речную грязь научит его: настоящая корона достаётся тому, кто уважает каждого!"
+  },
+  "fr": {
+   "title": "Bholu et la Couronne de Bonté",
+   "subtitle": "Un conte joyeux de la jungle sur le respect",
+   "synopsis": "Bholu est le bébé éléphant le plus bruyant et farceur de la Jungle aux Rayons d'Or ! Trop occupé à faire le malin, il oublie de saluer Papy Hathi, n'écoute pas Maître Hibou et taquine les petites fourmis rouges. Jusqu'au jour où un énorme PLOUF dans la boue lui apprend que le vrai roi est celui qui respecte tout le monde !"
+  },
+  "zh": {
+   "title": "博卢与仁慈之冠",
+   "subtitle": "充满欢笑的丛林尊重故事",
+   "synopsis": "博卢是阳光丛林里最爱吵闹的小象——他忙着炫耀，忘了向哈提爷爷问好，不听猫头鹰老师的提醒，还逗弄小小的红蚂蚁。直到一脚“啪叽”陷进黏糊糊的河泥里，他才明白：真正的王者不是声音最大，而是用心尊重每一个人！"
+  }
+ },
+ "pages": [
+  {
+   "index": 0,
+   "art": "assets/kids/bholu-crown-of-kindness/00_cover.webp",
+   "en": {
+    "title": "Bholu & The Crown of Kindness",
+    "narration": "A Mythra Kids Favourite Jungle Adventure about Izzat (Respect)",
+    "dialogue": []
+   },
+   "hinglish": {
+    "title": "Bholu aur Daya ka Mukut",
+    "narration": "Mythra Kids Favourite — Izzat aur Hansi ki Jungle Kahani",
+    "dialogue": []
+   },
+   "hi": {
+    "title": "भोलू और दया का मुकुट",
+    "narration": "मिथ्रा किड्स फेवरेट — इज़्ज़त और हँसी की जंगल कहानी",
+    "dialogue": []
+   },
+   "ru": {
+    "title": "Бхолу и Корона Доброты",
+    "narration": "Любимая детская сказка Mythra об уважении",
+    "dialogue": []
+   },
+   "fr": {
+    "title": "Bholu et la Couronne de Bonté",
+    "narration": "Mythra Kids Favourite — Une aventure sur le respect",
+    "dialogue": []
+   },
+   "zh": {
+    "title": "博卢与仁慈之冠",
+    "narration": "Mythra 少儿精选 — 关于尊重与欢笑的丛林奇遇",
+    "dialogue": []
+   }
+  },
+  {
+   "index": 1,
+   "art": "assets/kids/bholu-crown-of-kindness/01_page.webp",
+   "en": {
+    "title": "Good Morning, Sunbeam Jungle!",
+    "narration": "As golden sunshine tickled the mango trees, chubby little Bholu sprang awake! With a bright marigold tucked behind his ear, he bounced on his round toes ready to make the biggest splash of the day.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Rise and shine, jungle! The biggest, fastest, loudest superstar is awake!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Subah Ho Gayi, Sunbeam Jungle!",
+    "narration": "Jaise hi sunehri dhoop ne aam ke pedon ko gudgudi ki, gol-matol Bholu uchhal kar uth gaya! Kaan ke peeche gende ka phool laga kar wo jungle mein dhoom machane chal pada.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Uth jao sab! Jungle ka sabse bada, tez aur superstar haathi jaag gaya hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सुप्रभात, सनबीम जंगल!",
+    "narration": "जैसे ही सुनहरी धूप ने आम के पेड़ों को गुदगुदी की, गोल-मटोल भोलू उछलकर जाग उठा! कान के पीछे गेंदे का फूल सजाकर वह दिन का सबसे बड़ा धमाल मचाने निकल पड़ा।",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "उठ जाओ सब! जंगल का सबसे बड़ा और सबसे तेज़ सुपरस्टार जाग गया है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Доброе утро, Солнечные джунгли!",
+    "narration": "Едва золотые лучи пощекотали манговые деревья, пухленький слонёнок Бхолу весело вскочил! С ярким цветком бархатца за ухом он был готов к самым шумным приключениям.",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "Подъём, джунгли! Самая большая, быстрая и громкая суперзвезда проснулась!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Bonjour, Jungle aux Rayons d'Or !",
+    "narration": "Dès que le soleil doré chatouilla les manguiers, le petit Bholu bondit de joie ! Avec une belle fleur de souci derrière l'oreille, il était prêt à faire sensation.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Debout la jungle ! La plus grande, rapide et bruyante superstar est réveillée !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "早安，阳光丛林！",
+    "narration": "金色的阳光轻轻挠痒着芒果树，圆滚滚的小象博卢一骨碌跳了起来！耳后别着一朵亮橙色的万寿菊，他已经迫不及待要大显身手啦。",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "醒醒吧，丛林！最大、最快、声音最响的超级明星起床啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "art": "assets/kids/bholu-crown-of-kindness/02_page.webp",
+   "en": {
+    "title": "The Mighty PAWOOO!",
+    "narration": "Bholu puffed out his belly, curled his trunk to the sky, and let out a booming PAWOOO! Mango leaves swirled like green snowflakes and three sleepy parrots tumbled right off their branches.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "PAWOOO! Hear that? Whoever trumpets the loudest is the King of the Jungle!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Zabardast PAWOOO!",
+    "narration": "Bholu ne apna gol pet phulaya, soond aasman ki taraf uthayi, aur lagaya ek zor daar PAWOOO! Aam ke patte ude aur teen sote hue tote daal se ludhak gaye.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "PAWOOO! Suna sabne? Jo sabse zor se chinghade, wahi Jungle ka Raja!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ज़ोरदार चिंघाड़!",
+    "narration": "भोलू ने अपना गोल पेट फुलाया, सूँड़ आसमान की ओर उठाई और लगाई एक ज़ोरदार चिंघाड़—पावूऊऊ! आम के पत्ते उड़ गए और तीन सोते हुए तोते डाल से फिसल गए।",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "पावूऊऊ! सुना सबने? जो सबसे ज़ोर से चिंघाड़े, वही जंगल का राजा!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Могучее ПАВУУУ!",
+    "narration": "Бхолу выпятил животик, задрал хобот к небу и протрубил во всю мощь: ПАВУУУ! Листья манго закружились вихрем, а три сонных попугая чуть не свалились с веток.",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "ПАВУУУ! Слышали? Кто громче всех трубит — тот и Король джунглей!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le puissant BARRIII !",
+    "narration": "Bholu gonfla son petit ventre, leva sa trompe vers le ciel et lança un énorme BARRIII ! Les feuilles de manguier tourbillonnèrent et trois perroquets endormis sursautèrent.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "BARRIII ! Vous avez entendu ? Celui qui barrit le plus fort est le Roi de la Jungle !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "响彻云霄的“叭呜——！”",
+    "narration": "博卢挺起圆肚皮，高高扬起长鼻子，发出了一声震耳欲聋的“叭呜——！”芒果叶漫天飞舞，三只打瞌睡的鹦鹉差点从树枝上滚下来。",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "叭呜——！听见没？谁的嗓门最大，谁就是丛林之王！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "art": "assets/kids/bholu-crown-of-kindness/03_page.webp",
+   "en": {
+    "title": "Too Busy for Namaste",
+    "narration": "Under the shady banyan grove, kind Grandpa Hathi lifted his trunk in a warm blessing. But Bholu zoomed right past with his chin in the air, too proud to stop and greet his grandfather.",
+    "dialogue": [
+     {
+      "speaker": "Grandpa Hathi",
+      "text": "Namaste, little Bholu! Wait—won't you share a morning hug?"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "No time for Namaste, Grandpa! Big stars don't slow down!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Namaste ke Liye Time Nahi!",
+    "narration": "Bargad ke ped ke neeche pyare Grandpa Hathi ne ashirwad dene ke liye soond uthayi. Par Bholu apni naak oopar karke tez bhaag gaya—ek Namaste tak nahi bola!",
+    "dialogue": [
+     {
+      "speaker": "Grandpa Hathi",
+      "text": "Namaste, nanhe Bholu! Ruko toh beta, subah ka pyar toh lete jao!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "Namaste ka time nahi, Grandpa! Bade stars rukte nahi hain!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नमस्ते का समय नहीं!",
+    "narration": "बरगद की छाँव में प्यारे दादाजी हाथी ने आशीर्वाद देने के लिए सूँड़ उठाई। पर भोलू अपनी नाक ऊपर किए झट से आगे निकल गया—उसने नमस्ते तक नहीं कहा!",
+    "dialogue": [
+     {
+      "speaker": "दादाजी हाथी",
+      "text": "नमस्ते नन्हे भोलू! रुको तो बेटा, सुबह का प्यार तो लेते जाओ!"
+     },
+     {
+      "speaker": "भोलू",
+      "text": "नमस्ते का समय नहीं है दादाजी! बड़े सुपरस्टार रुकते नहीं!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Некогда говорить «Намасте»",
+    "narration": "В тени баньяна добрый Дедушка Хатхи поднял хобот, чтобы поприветствовать внука. Но Бхолу промчался мимо, задрав нос — слишком важный, чтобы остановиться.",
+    "dialogue": [
+     {
+      "speaker": "Дедушка Хатхи",
+      "text": "Намасте, малыш Бхолу! Постой, обнимемся с утра!"
+     },
+     {
+      "speaker": "Бхолу",
+      "text": "Некогда мне, Дедушка! Большие звёзды не тормозят!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Trop pressé pour dire Namaste",
+    "narration": "Sous le grand banian, le doux Papy Hathi leva sa trompe pour saluer son petit-fils. Mais Bholu fila tout droit le nez en l'air, bien trop fier pour s'arrêter.",
+    "dialogue": [
+     {
+      "speaker": "Papy Hathi",
+      "text": "Namaste, petit Bholu ! Attends, pas de câlin ce matin ?"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "Pas le temps pour Namaste, Papy ! Les grandes stars ne ralentissent pas !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "忙得顾不上问好",
+    "narration": "在凉爽的榕树林下，慈祥的哈提爷爷高高扬起鼻子准备祝福小孙子。可博卢却昂着下巴一溜烟跑了过去，骄傲得连声问好都懒得停下。",
+    "dialogue": [
+     {
+      "speaker": "哈提爷爷",
+      "text": "早安呀，小博卢！等等，不给爷爷一个早安抱抱吗？"
+     },
+     {
+      "speaker": "博卢",
+      "text": "没空问好啦，爷爷！大明星从不放慢脚步！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "art": "assets/kids/bholu-crown-of-kindness/04_page.webp",
+   "en": {
+    "title": "Ears Closed to Guru Owl",
+    "narration": "At the Great Banyan School, wise Guru Owl tapped his brass glasses and pointed toward the shimmering riverbank. Bholu just flapped his giant ears over his head and giggled!",
+    "dialogue": [
+     {
+      "speaker": "Guru Owl",
+      "text": "Hoo-hoo! Careful, Bholu! The riverbank shortcut hides sticky honey-mud today!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "La-la-la! I already know everything, Guruji! Watch me zoom!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Guru Owl ki Baat Unsunee!",
+    "narration": "Bargad School ke paas samajhdar Guru Owl ne apna chashma theek kiya aur nadi ke kinare ki taraf ishara kiya. Par Bholu ne apne bade-bade kaan band kar liye aur hansne laga!",
+    "dialogue": [
+     {
+      "speaker": "Guru Owl",
+      "text": "Hoo-hoo! Sambhal kar, Bholu! Aaj nadi ke shortcut mein chipchipa kichad chhupa hai!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "La-la-la! Mujhe sab pata hai, Guruji! Dekho main kitna tez bhaagta hoon!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "गुरु उल्लू की सीख अनसुनी!",
+    "narration": "बरगद पाठशाला के पास ज्ञानी गुरु उल्लू ने अपना चश्मा ठीक किया और नदी के किनारे की ओर इशारा किया। पर भोलू ने अपने बड़े कान ढक लिए और खिलखिलाने लगा!",
+    "dialogue": [
+     {
+      "speaker": "गुरु उल्लू",
+      "text": "हू-हू! संभलकर भोलू! आज नदी वाले छोटे रास्ते में चिपचिपा कीचड़ छिपा है!"
+     },
+     {
+      "speaker": "भोलू",
+      "text": "ला-ला-ला! मुझे सब पता है गुरुजी! देखिए मैं कैसे उड़कर जाता हूँ!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Ушки на замке",
+    "narration": "У Школы Большого Баньяна мудрый Гуру Сова поправил очки и указал крылом на берег реки. Но Бхолу лишь прикрыл уши лопухами и хихикнул!",
+    "dialogue": [
+     {
+      "speaker": "Гуру Сова",
+      "text": "Угу-угу! Осторожнее, Бхолу! У реки сегодня прячется липкая грязь!"
+     },
+     {
+      "speaker": "Бхолу",
+      "text": "Тра-ля-ля! Я и так всё знаю, Гуру! Смотрите, как я мчусь!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Oreilles bouchées devant Maître Hibou",
+    "narration": "Près de l'école du Grand Banian, le sage Maître Hibou ajusta ses lunettes et montra la rivière. Mais Bholu se boucha les oreilles en gloussant !",
+    "dialogue": [
+     {
+      "speaker": "Maître Hibou",
+      "text": "Hou-hou ! Prudence, Bholu ! Le raccourci de la rivière cache une boue très collante !"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "La-la-la ! Je sais déjà tout, Maître ! Regardez-moi filer !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "捂住耳朵不听劝",
+    "narration": "在大榕树学堂旁，博学的猫头鹰老师推了推圆眼镜，指着河岸提醒。博卢却用大耳朵捂住脑袋，咯咯笑个不停！",
+    "dialogue": [
+     {
+      "speaker": "猫头鹰老师",
+      "text": "咕咕！小心点，博卢！今天河边捷径藏着黏糊糊的泥沼！"
+     },
+     {
+      "speaker": "博卢",
+      "text": "啦啦啦！我早就什么都懂啦，老师！看我飞奔过去！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "art": "assets/kids/bholu-crown-of-kindness/05_page.webp",
+   "en": {
+    "title": "Teasing Tiny Captain Pip",
+    "narration": "On a mossy log, tiny red ant Captain Pip led his neat line of ants carrying golden mango crumbs for the Harvest Feast. Bholu leaned down with a cheeky grin and went—PHOOOOF!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Hee-hee! You're tinier than a peanut! What could tiny ants ever do?"
+     },
+     {
+      "speaker": "Pip",
+      "text": "Hey! Even tiny legs work hard, Bholu—size doesn't measure a heart!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Nanhe Captain Pip ko Chhedna",
+    "narration": "Ek hari lakdi par nanha laal cheenta Captain Pip apni team ke saath Harvest Feast ke liye aam ke tukde le ja raha tha. Bholu ne shararat se jhuk kar ek tez phoonk maari—PHOOOOF!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Hee-hee! Tum toh moongphali se bhi chhote ho! Nanhi cheentiyan bhala kya kar lengi?"
+     },
+     {
+      "speaker": "Pip",
+      "text": "Hey! Chhote kadam bhi badi mehnat karte hain, Bholu—dil chhota nahi hota!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "नन्हे कैप्टन पिप को चिढ़ाना",
+    "narration": "एक काई लगे तने पर नन्हा लाल चींटा कैप्टन पिप अपनी टोली के साथ दावत के लिए आम के टुकड़े ले जा रहा था। भोलू ने शरारत से झुककर ज़ोर की फूँक मारी—फूऊऊफ!",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "ही-ही! तुम तो मूँगफली से भी छोटे हो! भला नन्ही चींटियाँ क्या कर सकती हैं?"
+     },
+     {
+      "speaker": "पिप",
+      "text": "अरे! छोटे कदम भी बड़ी मेहनत करते हैं भोलू—दिल का आकार कद से नहीं नापा जाता!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Дразнилки для Капитана Пипа",
+    "narration": "По мшистому бревну крошечный красный муравей Капитан Пип вёл отряд с крошками манго для праздника. Бхолу озорно наклонился и дунул — ФУУУХ!",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "Хи-хи! Вы меньше орешка! Что вообще могут такие крошки?"
+     },
+     {
+      "speaker": "Пип",
+      "text": "Эй! Маленькие лапки тоже трудятся, Бхолу — доброе сердце размером не измерить!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Taquiner le petit Capitaine Pip",
+    "narration": "Sur un tronc moussu, le petit Capitaine Pip guidait sa file de fourmis rouges chargées de mangue pour la fête. Bholu se pencha avec un sourire malicieux et souffla — PFOUUF !",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Hi-hi ! Vous êtes plus petites qu'une cacahuète ! Que peuvent bien faire des fourmis ?"
+     },
+     {
+      "speaker": "Pip",
+      "text": "Hé ! Même les toutes petites pattes travaillent dur, Bholu — le cœur ne se mesure pas à la taille !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "捉弄小小的皮普队长",
+    "narration": "在长满青苔的树干上，小红蚂蚁皮普队长正带着队伍搬运丰收宴的芒果碎。博卢调皮地凑过去，鼓起腮帮子一吹——呼呜！",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "嘻嘻！你们比花生米还小！小蚂蚁能做什么大事呀？"
+     },
+     {
+      "speaker": "皮普",
+      "text": "嘿！小脚丫也在努力工作呢，博卢——心的大小可不看身高！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "art": "assets/kids/bholu-crown-of-kindness/06_page.webp",
+   "en": {
+    "title": "The Feast Shortcut!",
+    "narration": "Warm golden lanterns twinkled ahead—the Jungle Harvest Feast was starting! Bholu spotted the sturdy stone bridge on the left, but he wanted the sweet mango laddoos FIRST, so he charged down the shiny riverbank shortcut!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Stone bridges are for slowpokes! Shortcut speed—ENGAGE!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Daawat ka Shortcut!",
+    "narration": "Aage sunehre lanterns chamak rahe the—Jungle Harvest Feast shuru hone wala tha! Bholu ne baayin taraf mazboot patthar ka pul dekha, par sabse pehle laddoo khaane ke chakkar mein wo nadi wale shortcut par daud pada!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Patthar ka pul toh dheere chalne walon ke liye hai! Shortcut speed—SHURU!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "दावत का छोटा रास्ता!",
+    "narration": "आगे सुनहरे लालटेन चमक रहे थे—जंगल की दावत शुरू होने वाली थी! भोलू ने बाईं ओर मज़बूत पत्थर का पुल देखा, पर सबसे पहले लड्डू खाने की जल्दी में वह नदी वाले छोटे रास्ते पर दौड़ पड़ा!",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "पत्थर का पुल तो धीमे चलने वालों के लिए है! शॉर्टकट स्पीड—शुरू!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Короткий путь на пир!",
+    "narration": "Впереди зажглись золотые фонарики — начинался Праздник урожая! Бхолу видел крепкий каменный мост слева, но хотел первым добраться до сладостей и помчался по блестящей тропинке у реки!",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "Каменный мост — для тихоходов! Полный вперёд по короткому пути!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le raccourci de la fête !",
+    "narration": "Des lanternes dorées scintillaient au loin — la Grande Fête des Récoltes commençait ! Bholu vit le solide pont de pierre, mais pour goûter aux mangues en premier, il fonça par le raccourci de la rivière !",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Le pont de pierre, c'est pour les tortues ! Vitesse raccourci — EN AVANT !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "冲向丰收宴的捷径！",
+    "narration": "前方亮起了温暖的金灯笼——丛林丰收宴开始啦！博卢看见左边结实的石桥，可他想第一个抢到香甜的芒果点心，便一头冲进了亮晶晶的河岸捷径！",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "石桥是给慢吞吞走的！捷径加速——出发！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "art": "assets/kids/bholu-crown-of-kindness/07_page.webp",
+   "en": {
+    "title": "SCHLURP! SPLAT!",
+    "narration": "Bholu took one giant bouncy leap—SCHLURP! SPLAT! Thick, gooey river mud swallowed his chubby knees in a hilarious splash! A wiggly mud blob landed right on the tip of his nose!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "WHOA-OA-OA! Wait—this isn't shiny water… IT'S STICKY MUD!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "PHACHAK! SPLAT!",
+    "narration": "Bholu ne lagayi ek badi si chhalang—PHACHAK! SPLAT! Gaadhe, chipchipe kichad ne uske gol-matol ghutnon ko pakad liya! Aur ek kichad ka gola seedha uski soond par aa chipka!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "AAREY BAAP RE! Ye chamakta paani nahi… YE TOH CHIPCHIPA KICHAD HAI!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "फचाक! छपाक!",
+    "narration": "भोलू ने लगाई एक बड़ी-सी छलांग—फचाक! छपाक! गाढ़े, चिपचिपे कीचड़ ने उसके गोल-मटोल घुटनों को जकड़ लिया! और कीचड़ का एक बड़ा गोला सीधा उसकी सूँड़ की नोक पर जा चिपका!",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "अरे बाप रे! यह चमकता पानी नहीं… यह तो चिपचिपा कीचड़ है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "ЧВАК! ПЛЮХ!",
+    "narration": "Бхолу сделал огромный весёлый прыжок — ЧВАК! ПЛЮХ! Густая липкая речная грязь мгновенно обхватила его пухлые колени, а смешная клякса шлёпнулась прямо на кончик хобота!",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "ОЙ-ОЙ-ОЙ! Постойте — это не водичка… ЭТО ЛИПКАЯ ГРЯЗЬ!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "SCRATCH ! SPLATCH !",
+    "narration": "Bholu fit un grand bond joyeux — SCRATCH ! SPLATCH ! Une boue épaisse et collante avala ses genoux dans une éclaboussure comique, et une goutte atterrit pile au bout de sa trompe !",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "OUPS ! Attendez — ce n'est pas de l'eau… C'EST DE LA BOUE COLLANTE !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "啪叽！咕啾！",
+    "narration": "博卢得意地纵身一跃——啪叽！咕啾！厚厚黏黏的河泥瞬间没过他胖乎乎的膝盖，泥点子漫天飞溅，一大块泥巴还正好糊在了他的长鼻尖上！",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "哇呀呀！等等——这不是亮晶晶的河水……是黏糊糊的大泥坑！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "art": "assets/kids/bholu-crown-of-kindness/08_page.webp",
+   "en": {
+    "title": "Stuck Tight in the Mud",
+    "narration": "Bholu tugged, wiggled, and trumpeted with all his might—but the harder he pulled, the tighter the sticky mud hugged his feet! His loud trumpet only echoed off the quiet trees, and his big ears drooped low.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "H-hello? Anybody? Oh no… Guru Owl tried to warn me, and I didn't listen!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Kichad Mein Burii Tarah Phans Gaya!",
+    "narration": "Bholu ne khincha, hilaya aur poori taqat se chillaya—par jitna wo hilta, chipchipa kichad utna hi zor se uske pair pakad leta! Uski awaaz sirf khali pedon se takra kar laut aayi.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "K-koi hai? Are nahi… Guru Owl ne mujhe roka tha, aur maine unki baat nahi maani!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कीचड़ में बुरी तरह फँस गया!",
+    "narration": "भोलू ने खींचा, हिलाया और पूरी ताक़त से चिंघाड़ा—पर वह जितना छटपटाता, कीचड़ उसके पैर उतने ही कसकर पकड़ लेता! उसकी आवाज़ सुनसान पेड़ों से टकराकर लौट आई और उसके कान लटक गए।",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "को-कोई है? अरे नहीं… गुरु उल्लू ने मुझे समझाया था, और मैंने उनकी बात नहीं सुनी!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Крепко увяз в грязи",
+    "narration": "Бхолу тянул, вертелся и трубил изо всех сил, но чем сильнее он дёргался, тем крепче грязь держала его лапы! Эхо отражалось от тихих деревьев, и большие уши грустно опустились.",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "А-ау? Кто-нибудь? Ой-ой… Гуру Сова же предупреждал меня, а я не послушал!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Coincé dans la boue !",
+    "narration": "Bholu tira, gigota et barrit de toutes ses forces, mais plus il se débattait, plus la boue lui serrait les pattes ! Son cri ne fit qu'écho dans les arbres, et ses grandes oreilles tombèrent tristement.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Ohé ? Quelqu'un ? Oh non… Maître Hibou m'avait prévenu, et je n'ai pas écouté !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "牢牢陷进泥沼里",
+    "narration": "博卢使劲拔、拼命扭、大声叫——可他越挣扎，黏稠的泥巴就把他的小脚抱得越紧！响亮的象鸣只在安静的树林里回荡，他的大耳朵委屈地耷拉了下来。",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "有、有人吗？糟了……猫头鹰老师明明提醒过我，我却没听！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "art": "assets/kids/bholu-crown-of-kindness/09_page.webp",
+   "en": {
+    "title": "A Tiny Voice on a Lotus Leaf",
+    "narration": "Just as a sparkly tear rolled down Bholu's muddy cheek, a brave little voice squeaked from a floating lotus leaf! It was Captain Pip—with dozens of tiny red ants peeking from the emerald grass!",
+    "dialogue": [
+     {
+      "speaker": "Pip",
+      "text": "Need a hand—or six hundred tiny legs—down there, Bholu?"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "P-Pip?! After I teased you… you still came to check on me?"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Kamal ke Patte se Nanhi Awaaz",
+    "narration": "Jaise hi Bholu ke gaal par ek aansoo ludhka, ek tairte kamal ke patte se ek bahadur nanhi awaaz aayi! Wo Captain Pip tha—aur uske peeche hari ghaas se darjanon laal cheentiyan jhaank rahi thin!",
+    "dialogue": [
+     {
+      "speaker": "Pip",
+      "text": "Madad chahiye, Bholu? Ek haath—ya chheh sau nanhe pair?"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "P-Pip?! Maine tumhe chheda tha… phir bhi tum mujhe dekhne aaye?"
+     }
+    ]
+   },
+   "hi": {
+    "title": "कमल के पत्ते से नन्ही आवाज़",
+    "narration": "जैसे ही भोलू के गाल पर एक आँसू लुढ़का, तैरते कमल के पत्ते से एक बहादुर नन्ही आवाज़ आई! वह कैप्टन पिप था—और उसके पीछे हरी घास से दर्जनों लाल चींटियाँ झाँक रही थीं!",
+    "dialogue": [
+     {
+      "speaker": "पिप",
+      "text": "मदद चाहिए भोलू? एक हाथ—या छह सौ नन्हे पैर?"
+     },
+     {
+      "speaker": "भोलू",
+      "text": "पि-पिप?! मैंने तुम्हें चिढ़ाया था… फिर भी तुम मेरी मदद करने आए?"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Крошечный голосок с листа лотоса",
+    "narration": "Едва по чумазой щеке Бхолу скатилась слезинка, с плавучего листа лотоса раздался смелый голосок! Это был Капитан Пип, а из травы выглядывали десятки красных муравьёв!",
+    "dialogue": [
+     {
+      "speaker": "Пип",
+      "text": "Помощь нужна, Бхолу? Или шестьсот крошечных лапок?"
+     },
+     {
+      "speaker": "Бхолу",
+      "text": "П-Пип?! Я ведь тебя дразнил… а ты всё равно пришёл мне помочь?"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Une toute petite voix sur un nénuphar",
+    "narration": "Juste au moment où une larme roulait sur la joue boueuse de Bholu, une petite voix courageuse s'éleva d'une feuille de lotus ! C'était Capitaine Pip, suivi de dizaines de fourmis rouges !",
+    "dialogue": [
+     {
+      "speaker": "Pip",
+      "text": "Besoin d'un coup de main — ou de six cents petites pattes — Bholu ?"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "P-Pip ?! Après que je t'ai taquiné… tu es quand même venu m'aider ?"
+     }
+    ]
+   },
+   "zh": {
+    "title": "荷叶上传来小小的声音",
+    "narration": "就在一颗晶莹的泪珠滚落博卢沾泥的脸颊时，一片漂浮的荷叶上传来勇敢的小声音！是皮普队长——翠绿的草丛里还探出了几十只小红蚂蚁的脑袋！",
+    "dialogue": [
+     {
+      "speaker": "皮普",
+      "text": "需要搭把手吗，博卢？或者……六百条小细腿？"
+     },
+     {
+      "speaker": "博卢",
+      "text": "皮、皮普？！我刚才还捉弄你……你居然还来看我？"
+     }
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "art": "assets/kids/bholu-crown-of-kindness/10_page.webp",
+   "en": {
+    "title": "The Biggest 'I'm Sorry'",
+    "narration": "Bholu lowered his head and rested his muddy trunk gently beside Pip's lotus leaf. For the first time ever, the biggest kid in Sunbeam Jungle spoke softly and humbly to the smallest.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "I'm truly sorry, Captain Pip. I shouldn't have blown your mangoes away. Please… will you help me?"
+     },
+     {
+      "speaker": "Pip",
+      "text": "That 'sorry' sounded huge, Bholu! Hang tight—Red Ant Rescue is on duty!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Dil se Nikla 'Maaf Kar Do'",
+    "narration": "Bholu ne apna sir jhukaya aur pyar se apni soond Pip ke kamal ke patte ke paas rakhi. Pehli baar jungle ke sabse bade bachhe ne sabse chhote dost se itni izzat aur narmi se baat ki.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Mujhe sach mein maaf kar do, Captain Pip. Mujhe tumhare aam nahi udaane chahiye the. Please… meri madad karoge?"
+     },
+     {
+      "speaker": "Pip",
+      "text": "Dil se maangi maafi sabse badi hoti hai, Bholu! Ghabrao mat—Laal Cheenti Rescue Team taiyaar hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "दिल से निकला 'माफ़ कर दो'",
+    "narration": "भोलू ने अपना सिर झुकाया और अपनी सूँड़ धीरे से पिप के कमल के पत्ते के पास रखी। पहली बार जंगल के सबसे बड़े बच्चे ने सबसे छोटे साथी से इतनी विनम्रता और इज़्ज़त से बात की।",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "मुझे सचमुच माफ़ कर दो, कैप्टन पिप। मुझे तुम्हारे आम नहीं उड़ाने चाहिए थे। कृपया… मेरी मदद करोगे?"
+     },
+     {
+      "speaker": "पिप",
+      "text": "दिल से माँगी माफ़ी सबसे बड़ी होती है भोलू! घबराओ मत—लाल चींटी बचाव दल तैयार है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Самое большое «Прости»",
+    "narration": "Бхолу опустил голову и бережно положил хобот рядом с листком Пипа. Впервые самый большой малыш джунглей заговорил с самым маленьким так мягко и уважительно.",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "Прости меня, Капитан Пип. Я не должен был сдувать ваши крошки. Пожалуйста… помоги мне!"
+     },
+     {
+      "speaker": "Пип",
+      "text": "Искреннее «прости» творит чудеса, Бхолу! Держись — Муравьиная служба спасения за работой!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le plus grand « Pardon »",
+    "narration": "Bholu baissa doucement la tête et posa sa trompe près de la feuille de Pip. Pour la toute première fois, le plus grand enfant de la jungle parla avec douceur et respect au plus petit.",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Je suis vraiment désolé, Capitaine Pip. Je n'aurais jamais dû souffler sur vos mangues. S'il te plaît… peux-tu m'aider ?"
+     },
+     {
+      "speaker": "Pip",
+      "text": "Un vrai pardon, c'est immense, Bholu ! Tiens bon — l'équipe de secours des fourmis est en mission !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "最真诚的“对不起”",
+    "narration": "博卢低下头，把长鼻子轻轻放低在皮普的荷叶旁。这是阳光丛林里个头最大的小朋友，第一次如此轻柔而恭敬地对最小的朋友说话。",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "真的对不起，皮普队长。我不该吹飞你们的芒果。求求你……能帮帮我吗？"
+     },
+     {
+      "speaker": "皮普",
+      "text": "这声“对不起”太了不起啦，博卢！抓紧了——红蚂蚁救援队出动！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "art": "assets/kids/bholu-crown-of-kindness/11_page.webp",
+   "en": {
+    "title": "The Red Ant Express!",
+    "narration": "Pip gave a crisp salute! Like a shimmering red ribbon, hundreds of tiny ants zipped straight up the giant banyan trunk to alert Guru Owl—who swooped across the canopy calling for Grandpa Hathi!",
+    "dialogue": [
+     {
+      "speaker": "Pip",
+      "text": "Ant Express—DOUBLE TIME! Alert Guru Owl!"
+     },
+     {
+      "speaker": "Guru Owl",
+      "text": "Hoo-hoo! Bravo, Captain Pip! I'll fetch Grandpa Hathi right away!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Laal Cheenti Express!",
+    "narration": "Pip ne smart salute maara! Ek chamakte laal ribbon ki tarah sainkdon cheentiyan phurtii se bargad ke ped par chadh gayin aur Guru Owl ko khabar di—jo turant Grandpa Hathi ko bulaane ud chale!",
+    "dialogue": [
+     {
+      "speaker": "Pip",
+      "text": "Cheenti Express—TEZ CHALO! Guru Owl ko khabar do!"
+     },
+     {
+      "speaker": "Guru Owl",
+      "text": "Hoo-hoo! Shabaash, Captain Pip! Main abhi Grandpa Hathi ko lekar aata hoon!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "लाल चींटी एक्सप्रेस!",
+    "narration": "पिप ने चुस्त सलामी दी! चमकते लाल रिबन की तरह सैकड़ों चींटियाँ फटाफट बरगद के पेड़ पर चढ़ गईं और गुरु उल्लू को ख़बर दी—जो तुरंत दादाजी हाथी को बुलाने उड़ चले!",
+    "dialogue": [
+     {
+      "speaker": "पिप",
+      "text": "चींटी एक्सप्रेस—तेज़ दौड़ो! गुरु उल्लू को सूचना दो!"
+     },
+     {
+      "speaker": "गुरु उल्लू",
+      "text": "हू-हू! शाबाश कैप्टन पिप! मैं अभी दादाजी हाथी को लेकर आता हूँ!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Муравьиный экспресс!",
+    "narration": "Пип браво отдал честь! Словно алая лента, сотни муравьёв мигом взбежали по стволу баньяна к Гуру Сове — и тот стремглав полетел звать Дедушку Хатхи!",
+    "dialogue": [
+     {
+      "speaker": "Пип",
+      "text": "Муравьиный экспресс — бегом! Передайте весть Гуру Сове!"
+     },
+     {
+      "speaker": "Гуру Сова",
+      "text": "Угу-угу! Молодец, Капитан Пип! Лечу за Дедушкой Хатхи!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Fourmi-Express !",
+    "narration": "Pip fit un salut impeccable ! Comme un ruban rouge étincelant, des centaines de fourmis grimpèrent à toute vitesse prévenir Maître Hibou, qui s'envola aussitôt chercher Papy Hathi !",
+    "dialogue": [
+     {
+      "speaker": "Pip",
+      "text": "Fourmi-Express — EN ROUTE ! Prévenez Maître Hibou !"
+     },
+     {
+      "speaker": "Maître Hibou",
+      "text": "Hou-hou ! Bravo, Capitaine Pip ! Je vais chercher Papy Hathi tout de suite !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "红蚂蚁特快专递！",
+    "narration": "皮普帅气地敬了个礼！几百只小红蚂蚁像一条闪亮的红丝带，飞快地爬上大榕树通知了猫头鹰老师——老师立刻振翅高飞去请哈提爷爷！",
+    "dialogue": [
+     {
+      "speaker": "皮普",
+      "text": "蚂蚁特快——全速前进！快通知猫头鹰老师！"
+     },
+     {
+      "speaker": "猫头鹰老师",
+      "text": "咕咕！干得好，皮普队长！我马上把哈提爷爷请来！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "art": "assets/kids/bholu-crown-of-kindness/12_page.webp",
+   "en": {
+    "title": "Grandpa's Ancient Wisdom",
+    "narration": "Grandpa Hathi arrived calm and smiling—not a single scold! Instead of yanking hard, he shared an ancient elephant secret: breathe slow, wiggle one foot at a time, while Pip's brave ants nibbled away the tangled mud roots!",
+    "dialogue": [
+     {
+      "speaker": "Grandpa Hathi",
+      "text": "Easy now, little one. Respect the river—wiggle gently while Pip's team frees the roots!"
+     },
+     {
+      "speaker": "Pip",
+      "text": "CHOMP, CHOMP! Roots almost loose, Grandpa!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Grandpa Hathi ki Purani Samajhdari",
+    "narration": "Grandpa Hathi muskurate hue shaanti se pahunche—ek baar bhi nahi daanta! Unhone purana haathi-raaz bataya: gehri saans lo, dheere se ek pair hilao, aur Pip ki team ne kichad ki uljhi jaden kutar din!",
+    "dialogue": [
+     {
+      "speaker": "Grandpa Hathi",
+      "text": "Shaant ho jao, beta. Dheere se pair hilao jab tak Pip ki fauj jaden kaat rahi hai!"
+     },
+     {
+      "speaker": "Pip",
+      "text": "KUTUR, KUTUR! Jaden bas khulne hi wali hain, Grandpa!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "दादाजी हाथी का अनमोल ज्ञान",
+    "narration": "दादाजी हाथी मुस्कराते हुए शांति से पहुँचे—एक बार भी नहीं डाँटा! उन्होंने पुराना रहस्य बताया: गहरी साँस लो, धीरे से एक पैर हिलाओ, और उधर पिप की टोली ने कीचड़ की उलझी जड़ें कुतर डालीं!",
+    "dialogue": [
+     {
+      "speaker": "दादाजी हाथी",
+      "text": "घबराओ मत बेटा। धीरे से पैर हिलाओ, तब तक पिप की सेना जड़ें छुड़ा रही है!"
+     },
+     {
+      "speaker": "पिप",
+      "text": "कुटुर-कुटुर! जड़ें बस खुलने ही वाली हैं, दादाजी!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Древняя мудрость Дедушки",
+    "narration": "Дедушка Хатхи пришёл спокойный и добрый — ни слова упрёка! Он подсказал старый слоновий секрет: дыши ровно, пошевели одной лапой, пока отважные муравьи Пипа перегрызают цепкие корни!",
+    "dialogue": [
+     {
+      "speaker": "Дедушка Хатхи",
+      "text": "Не спеши, малыш. Спокойно шевели лапой, а команда Пипа освободит корни!"
+     },
+     {
+      "speaker": "Пип",
+      "text": "ХРУМ-ХРУМ! Корни почти свободны, Дедушка!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La vieille sagesse de Papy",
+    "narration": "Papy Hathi arriva calme et souriant, sans même gronder ! Il partagea un vieux secret d'éléphant : respire doucement, bouge une patte à la fois, pendant que les fourmis de Pip grignotaient les racines emmêlées !",
+    "dialogue": [
+     {
+      "speaker": "Papy Hathi",
+      "text": "Doucement, mon petit. Bouge une patte pendant que l'équipe de Pip libère les racines !"
+     },
+     {
+      "speaker": "Pip",
+      "text": "CRIC, CRAC ! Les racines sont presque coupées, Papy !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "爷爷的古老智慧",
+    "narration": "哈提爷爷微笑着沉稳赶来，一句责备也没有！他教了博卢一个古老的大象秘诀：深呼吸，一次轻轻晃动一只脚，同时皮普勇敢的蚂蚁小队咬断了缠住脚踝的泥根！",
+    "dialogue": [
+     {
+      "speaker": "哈提爷爷",
+      "text": "别急，小家伙。慢慢晃动脚丫，皮普的小队正在帮你咬断树根！"
+     },
+     {
+      "speaker": "皮普",
+      "text": "咔嚓、咔嚓！树根马上就松开啦，爷爷！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "art": "assets/kids/bholu-crown-of-kindness/13_page.webp",
+   "en": {
+    "title": "POP! Goes the Mud!",
+    "narration": "Guru Owl counted from above—ONE, TWO, THREE! Grandpa Hathi braced his sturdy trunk, Pip's ants cheered, and—POP! SQUELCH! WHOOSH! Bholu popped right out of the mud in a shower of golden sunbeams and giggles!",
+    "dialogue": [
+     {
+      "speaker": "Guru Owl",
+      "text": "One… Two… HEAVE-HOO!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "WHOA-HO-HO! I'M FREE! We did it TOGETHER!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "POP! Kichad se Aazaad!",
+    "narration": "Guru Owl ne oopar se ginti ki—EK, DO, TEEN! Grandpa Hathi ne apni mazboot soond se khincha, Pip ki fauj ne josh badhaya, aur—POP! PHUSK! WHOOSH! Bholu kichad se uchhal kar bahar aa gaya!",
+    "dialogue": [
+     {
+      "speaker": "Guru Owl",
+      "text": "Ek… Do… ZOR LAGA KE HOO-HOO!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "WHOA-HO-HO! MAIN AAZAAD HO GAYA! Hum sabne MILKAR kar dikhaya!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पॉप! कीचड़ से आज़ाद!",
+    "narration": "गुरु उल्लू ने ऊपर से गिनती की—एक, दो, तीन! दादाजी हाथी ने अपनी मज़बूत सूँड़ से खींचा, पिप की टोली ने हौसला बढ़ाया, और—पॉप! छपाक! भोलू हँसते-खिलखिलाते कीचड़ से बाहर निकल आया!",
+    "dialogue": [
+     {
+      "speaker": "गुरु उल्लू",
+      "text": "एक… दो… ज़ोर लगाकर हू-हू!"
+     },
+     {
+      "speaker": "भोलू",
+      "text": "वाह-हो-हो! मैं आज़ाद हो गया! हम सबने मिलकर कर दिखाया!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "ЧПОК! И снова на свободе!",
+    "narration": "Гуру Сова отсчитал сверху: РАЗ, ДВА, ТРИ! Дедушка Хатхи крепко потянул хоботом, муравьи закричали «Ура!» — и ЧПОК! Бхолу выскочил из грязи прямо в солнечные лучи и весёлый смех!",
+    "dialogue": [
+     {
+      "speaker": "Гуру Сова",
+      "text": "Раз… Два… ВЗЯЛИ-И-И!"
+     },
+     {
+      "speaker": "Бхолу",
+      "text": "УРА-А-А! Я СВОБОДЕН! Мы справились ВМЕСТЕ!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "POP ! Sorti de la boue !",
+    "narration": "Maître Hibou compta d'en haut : UN, DEUX, TROIS ! Papy Hathi tira avec sa solide trompe, les fourmis applaudirent, et — POP ! SPLASH ! Bholu bondit hors de la boue dans un éclat de rire !",
+    "dialogue": [
+     {
+      "speaker": "Maître Hibou",
+      "text": "Un… Deux… HISS-HOU !"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "YOUPI ! JE SUIS LIBRE ! On a réussi ENSEMBLE !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "啵！跳出泥坑啦！",
+    "narration": "猫头鹰老师在空中倒数——一、二、三！哈提爷爷稳稳拉住长鼻子，皮普的蚂蚁们齐声加油——“啵！”的一声，博卢在金色阳光和欢笑声中一下子蹦出了泥坑！",
+    "dialogue": [
+     {
+      "speaker": "猫头鹰老师",
+      "text": "一……二……加油咕！"
+     },
+     {
+      "speaker": "博卢",
+      "text": "哇哈哈！我出来啦！我们齐心协力做到了！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "art": "assets/kids/bholu-crown-of-kindness/14_page.webp",
+   "en": {
+    "title": "The Greatest Namaste",
+    "narration": "After splashing squeaky-clean in the sparkling shallows, Bholu bowed deeply to Grandpa Hathi with a heartfelt Namaste, thanked Guru Owl with both ears wide open, and knelt down low for a tiny high-five with Captain Pip!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Namaste, Grandpa! Thank you, Guruji! And thank you, Captain Pip—you're the bravest hero in Sunbeam Jungle!"
+     },
+     {
+      "speaker": "Grandpa Hathi",
+      "text": "Now THAT is the voice of a true gentle giant, Bholu."
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Sabse Pyara Namaste",
+    "narration": "Saaf paani mein naha kar chamakte hue, Bholu ne jhuk kar Grandpa Hathi ko dil se Namaste kiya, Guru Owl ko shukriya kaha, aur ghutno par baith kar nanhe Captain Pip ko pyara sa high-five diya!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Namaste, Grandpa! Thank you, Guruji! Aur thank you, Captain Pip—tum jungle ke sabse bahadur hero ho!"
+     },
+     {
+      "speaker": "Grandpa Hathi",
+      "text": "Ab hui na asli samajhdar aur dayalu haathi wali baat, Bholu!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सबसे प्यारा नमस्ते",
+    "narration": "साफ़ पानी में नहाकर चमकते हुए भोलू ने झुककर दादाजी हाथी को दिल से नमस्ते किया, गुरु उल्लू को धन्यवाद दिया, और घुटनों के बल बैठकर नन्हे कैप्टन पिप को प्यारा-सा हाई-फाइव दिया!",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "नमस्ते दादाजी! धन्यवाद गुरुजी! और शुक्रिया कैप्टन पिप—तुम जंगल के सबसे बहादुर हीरो हो!"
+     },
+     {
+      "speaker": "दादाजी हाथी",
+      "text": "अब हुई न एक सच्चे और नेकदिल हाथी वाली बात, भोलू!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Самое сердечное Намасте",
+    "narration": "Умывшись до блеска в чистой речке, Бхолу низко поклонился Дедушке Хатхи со словом «Намасте», поблагодарил Гуру Сову и опустился на колени, чтобы дать крошечное «пять» Капитану Пипу!",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "Намасте, Дедушка! Спасибо, Гуру! И спасибо, Капитан Пип — ты самый смелый герой джунглей!"
+     },
+     {
+      "speaker": "Дедушка Хатхи",
+      "text": "Вот теперь я слышу голос настоящего доброго великана, Бхолу."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le plus beau des Namaste",
+    "narration": "Tout propre après un plouf dans l'eau claire, Bholu s'inclina devant Papy Hathi pour un vrai Namaste, remercia Maître Hibou, et s'agenouilla pour taper dans la petite patte du Capitaine Pip !",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Namaste, Papy ! Merci, Maître ! Et merci, Capitaine Pip — tu es le plus grand héros de la jungle !"
+     },
+     {
+      "speaker": "Papy Hathi",
+      "text": "Voilà enfin la voix d'un vrai géant au grand cœur, Bholu."
+     }
+    ]
+   },
+   "zh": {
+    "title": "最温暖的问候",
+    "narration": "在清澈的小河里洗得干干净净后，博卢深深鞠躬向哈提爷爷真诚问好，竖起大耳朵感谢猫头鹰老师，还蹲下身子和皮普队长轻轻击了个小小的掌！",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "您好，爷爷！谢谢您，老师！还有谢谢你，皮普队长——你是阳光丛林最勇敢的英雄！"
+     },
+     {
+      "speaker": "哈提爷爷",
+      "text": "这才是一位真正温柔的小巨人该有的样子呀，博卢。"
+     }
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "art": "assets/kids/bholu-crown-of-kindness/15_page.webp",
+   "en": {
+    "title": "The Royal Leaf-Bridge",
+    "narration": "At the glowing Jungle Harvest Feast, Bholu didn't push to the front! Instead, he built a bright green banana-leaf bridge straight onto the sweetest mango platter so Pip and the entire red ant army could feast like kings!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Right this way, Captain Pip! The sweetest golden mangoes are for you first!"
+     },
+     {
+      "speaker": "Pip",
+      "text": "HOORAY! Best mango bridge in jungle history!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Shahi Kela-Patta Pul",
+    "narration": "Jagmagate Jungle Harvest Feast mein Bholu aage dhakka-mukki nahi kar raha tha! Usne ek hare kele ke patte ka shahi pul banaya taaki Pip aur uski poori cheenti fauj sabse pehle meethe aam kha sake!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Idhar se aaiye, Captain Pip! Sabse meethe sunehre aam pehle aapke liye!"
+     },
+     {
+      "speaker": "Pip",
+      "text": "HURRAY! Jungle ke itihaas ka sabse shandar mango pul!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "शाही केले के पत्ते का पुल",
+    "narration": "जगमगाती जंगल की दावत में भोलू ने आगे भागकर धक्का-मुक्की नहीं की! उसने हरे केले के पत्ते का शाही पुल बनाया ताकि पिप और उसकी पूरी चींटी सेना सबसे पहले मीठे आमों का स्वाद ले सके!",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "इधर से आइए, कैप्टन पिप! सबसे मीठे सुनहरे आम पहले आपके लिए!"
+     },
+     {
+      "speaker": "पिप",
+      "text": "हुर्रे! जंगल के इतिहास का सबसे शानदार आम-पुल!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Королевский мост из листа",
+    "narration": "На сияющем Празднике урожая Бхолу не толкался вперёд! Он аккуратно построил зелёный мост из бананового листа прямо к тарелке со спелым манго, чтобы Пип и все муравьи пировали как короли!",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "Прошу сюда, Капитан Пип! Самое сладкое манго — сначала для вас!"
+     },
+     {
+      "speaker": "Пип",
+      "text": "УРА! Лучший манговый мост в истории джунглей!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Pont Royal en Feuille de Bananier",
+    "narration": "À la Grande Fête des Récoltes, Bholu ne bouscula personne ! Il installa un pont en feuille de bananier jusqu'aux mangues les plus sucrées pour que Pip et toutes les fourmis festoient comme des rois !",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Par ici, Capitaine Pip ! Les mangues les plus sucrées sont pour vous en premier !"
+     },
+     {
+      "speaker": "Pip",
+      "text": "HOURRA ! Le meilleur pont à mangues de toute la jungle !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "皇家芭蕉叶大桥",
+    "narration": "在灯火辉煌的丛林丰收宴上，博卢没有挤在最前面！他小心翼翼地搭起一座翠绿的芭蕉叶大桥，直通最甜的芒果盘，请皮普和红蚂蚁大军像国王一样先享用！",
+    "dialogue": [
+     {
+      "speaker": "博卢",
+      "text": "请往这边走，皮普队长！最甜的金芒果先请你们品尝！"
+     },
+     {
+      "speaker": "皮普",
+      "text": "万岁！这是丛林历史上最棒的芒果大桥！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "art": "assets/kids/bholu-crown-of-kindness/16_page.webp",
+   "en": {
+    "title": "The Crown of Kindness",
+    "narration": "Under the twinkling lanterns, Grandpa Hathi gently placed a radiant woven crown of bright marigolds onto Bholu's head as the whole jungle cheered! Now Bholu knew the golden secret: real royalty isn't being loud—it's lifting others up with respect!",
+    "dialogue": [
+     {
+      "speaker": "Grandpa Hathi",
+      "text": "A crown isn't won by the loudest roar, Bholu—it's earned by the kindest heart!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "I'll wear my Crown of Kindness every single day!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Daya aur Izzat ka Mukut",
+    "narration": "Jhilmilate lanterns ke neeche, Grandpa Hathi ne pyar se gende ke phoolon ka chamakta mukut Bholu ke sir par pehnaya aur poora jungle taaliyan bajane laga! Ab Bholu samajh gaya tha: asli raja wo nahi jo tez chillaye—asli raja wo hai jo sabko izzat de!",
+    "dialogue": [
+     {
+      "speaker": "Grandpa Hathi",
+      "text": "Mukut zor se chillane se nahi, Bholu—sabki izzat aur pyar karne se milta hai!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "Main ye Daya ka Mukut har roz dil se pehnunga!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "दया और इज़्ज़त का मुकुट",
+    "narration": "झिलमिलाते लालटेनों के नीचे दादाजी हाथी ने प्यार से गेंदे के फूलों का सुंदर मुकुट भोलू के सिर पर सजाया और पूरा जंगल तालियाँ बजाने लगा! अब भोलू समझ गया था: असली राजा वह नहीं जो ज़ोर से चिंघाड़े—असली राजा वह है जो सबको इज़्ज़त दे!",
+    "dialogue": [
+     {
+      "speaker": "दादाजी हाथी",
+      "text": "मुकुट ज़ोर से चिंघाड़ने से नहीं भोलू—सच्चे सम्मान और दयालु दिल से मिलता है!"
+     },
+     {
+      "speaker": "भोलू",
+      "text": "मैं अपना दया का मुकुट हर रोज़ गर्व और विनम्रता से पहनूँगा!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Корона Доброты",
+    "narration": "Под сияющими фонариками Дедушка Хатхи бережно надел на Бхолу венок из ярких бархатцев, и все джунгли радостно захлопали! Теперь Бхолу знал главный секрет: настоящая корона — это уважение и доброта!",
+    "dialogue": [
+     {
+      "speaker": "Дедушка Хатхи",
+      "text": "Корону не выигрывают громким рёвом, Бхолу — её заслуживает доброе сердце!"
+     },
+     {
+      "speaker": "Бхолу",
+      "text": "Я буду носить свою Корону Доброты каждый-каждый день!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La Couronne de Bonté",
+    "narration": "Sous les lanternes scintillantes, Papy Hathi posa une couronne de soucis lumineux sur la tête de Bholu sous les acclamations de toute la jungle ! Bholu connaissait enfin le secret : la vraie royauté, c'est d'élever les autres avec respect !",
+    "dialogue": [
+     {
+      "speaker": "Papy Hathi",
+      "text": "On ne gagne pas une couronne en criant fort, Bholu — on la mérite par un cœur bon et respectueux !"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "Je porterai ma Couronne de Bonté tous les jours !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "仁慈之冠",
+    "narration": "在闪烁的灯笼下，哈提爷爷温柔地把一顶亮闪闪的万寿菊花冠戴在博卢头上，整个丛林欢呼起来！博卢终于懂得了这个金色的秘密：真正的王者不是嗓门大，而是用尊重把大家托举起来！",
+    "dialogue": [
+     {
+      "speaker": "哈提爷爷",
+      "text": "王冠不是靠大喊大叫赢来的，博卢——它是靠一颗懂得尊重的善良之心赢得的！"
+     },
+     {
+      "speaker": "博卢",
+      "text": "我要每一天都戴着我的仁慈之冠！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "art": "assets/kids/bholu-crown-of-kindness/17_back.webp",
+   "en": {
+    "title": "Real Royalty Is Kindness",
+    "narration": "Whether you are as big as an elephant or as tiny as an ant, everyone deserves respect, warmth, and a smiling Namaste. Walk gently, listen wisely, and wear your own Crown of Kindness!",
+    "dialogue": []
+   },
+   "hinglish": {
+    "title": "Asli Raja Wahi Jo Sabki Izzat Kare",
+    "narration": "Chahe koi haathi jitna bada ho ya cheenti jitna chhota—har koi izzat, pyar aur muskurate Namaste ka haqdar hai. Bado ki baat suno, chhoton ka khayal rakho, aur apna Daya ka Mukut hamesha pehne raho!",
+    "dialogue": []
+   },
+   "hi": {
+    "title": "सच्चा सम्मान ही असली मुकुट है",
+    "narration": "चाहे कोई हाथी जितना बड़ा हो या चींटी जितना छोटा—हर कोई इज़्ज़त, प्यार और मुस्कराते नमस्ते का हक़दार है। बड़ों की बात सुनो, छोटों का ख्याल रखो, और अपना दया का मुकुट हमेशा पहने रहो!",
+    "dialogue": []
+   },
+   "ru": {
+    "title": "Настоящая корона — это доброта",
+    "narration": "Большой ты как слон или маленький как муравей — каждый заслуживает уважения, тепла и доброй улыбки. Слушай мудрых, береги маленьких и носи свою Корону Доброты!",
+    "dialogue": []
+   },
+   "fr": {
+    "title": "La vraie royauté, c'est la bonté",
+    "narration": "Qu'on soit grand comme un éléphant ou minuscule comme une fourmi, chacun mérite respect, douceur et un sourire. Écoute avec sagesse et porte ta propre Couronne de Bonté !",
+    "dialogue": []
+   },
+   "zh": {
+    "title": "真正的王冠，是善良与尊重",
+    "narration": "无论像大象一样高大，还是像蚂蚁一样娇小，每个人都值得被尊重、被温柔以待。倾听长辈的智慧，爱护身边的朋友，戴上属于你的仁慈之冠吧！",
+    "dialogue": []
+   }
+  }
+ ]
+}
