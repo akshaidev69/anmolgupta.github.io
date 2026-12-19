@@ -1,0 +1,1607 @@
+{
+ "id": "chiku-whispering-tree",
+ "section": "kids",
+ "moral": "Love of Learning / Padhai",
+ "languages": [
+  "en",
+  "hinglish",
+  "hi",
+  "ru",
+  "fr",
+  "zh"
+ ],
+ "meta": {
+  "en": {
+   "title": "Chiku & The Whispering Tree",
+   "subtitle": "A Mythra Kids Favourite Adventure on the Superpower of Learning",
+   "synopsis": "Mischievous little monkey Chiku would rather chase butterflies than sit still at Jungle School—until the Mango River vanishes overnight! To solve the ancient Whispering Banyan Tree's glowing riddle and save his friends, Chiku discovers that reading, counting, and asking 'Why?' are the coolest superpowers in the jungle."
+  },
+  "hinglish": {
+   "title": "Chiku aur Whispering Tree",
+   "subtitle": "Mythra Kids Favourite — Padhai Ki Asli Superpower!",
+   "synopsis": "Natkhat bandar Chiku ko Jungle School mein baithne se zyada titliyan pakadna pasand tha—jab tak ek din Mango River achanak gayab nahi ho gayi! Jab jaadui Whispering Banyan Tree ne chamakte patton par paheli di, tab Chiku ne jaana ki padhna, ginna aur 'Kyun?' poochna hi jungle ki sabse badi superpower hai!"
+  },
+  "hi": {
+   "title": "चीकू और फुसफुसाता बरगद",
+   "subtitle": "मिथ्रा किड्स फेवरेट — पढ़ाई की असली सुपरपावर!",
+   "synopsis": "नटखट बंदर चीकू को जंगल स्कूल में बैठने से ज़्यादा तितलियाँ पकड़ना पसंद था—जब तक एक दिन मैंगो रिवर अचानक गायब नहीं हो गई! जादुई बरगद की चमकती पत्तियों की पहेली सुलझाते-सुलझाते चीकू ने जाना कि पढ़ना, गिनना और 'क्यों?' पूछना ही दुनिया की सबसे बड़ी सुपरपावर है।"
+  },
+  "ru": {
+   "title": "Чику и Шепчущее Дерево",
+   "subtitle": "Любимые сказки Mythra — Суперсила знаний и любопытства",
+   "synopsis": "Озорной мартышонок Чику терпеть не может сидеть смирно в Лесной школе — пока однажды Манговая река не пересыхает! Чтобы разгадать загадку древнего Шепчущего Баньяна и спасти друзей, Чику открывает, что чтение, счёт и вопрос «Почему?» — это настоящая суперсила."
+  },
+  "fr": {
+   "title": "Chiku et l'Arbre qui Murmure",
+   "subtitle": "Mythra Kids Favourite — Le Super-Pouvoir d'Apprendre",
+   "synopsis": "Chiku, le petit singe espiègle, préfère courir après les papillons plutôt que d'écouter à l'École de la Jungle — jusqu'au jour où la Rivière aux Mangues disparaît ! En résolvant l'énigme lumineuse du vieux Banian, Chiku découvre que lire, compter et demander « Pourquoi ? » sont les plus grands super-pouvoirs."
+  },
+  "zh": {
+   "title": "奇库与低语古树",
+   "subtitle": "Mythra 儿童最爱系列——学习的真正超能力",
+   "synopsis": "调皮的小猴子奇库最讨厌在丛林学校乖乖坐着，总爱溜出去追蝴蝶——直到芒果河一夜之间突然干涸！为了解开古老低语榕树发光树叶上的谜题、拯救伙伴们，奇库发现原来阅读、数数和爱问“为什么”，才是丛林里最酷的超能力！"
+  }
+ },
+ "pages": [
+  {
+   "index": 0,
+   "art": "assets/kids/chiku-whispering-tree/00_cover.webp",
+   "en": {
+    "title": "Chiku & The Whispering Tree",
+    "narration": "Swing into the sunlit jungle, where one cheeky monkey discovers that books are really secret treasure maps!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Who needs boring books when you've got vines to swing on?!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Squawk! Wait till the jungle tests your brain, Chiku!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Chiku aur Whispering Tree",
+    "narration": "Chalo uss chamakte jungle mein, jahan ek natkhat bandar ko pata chalta hai ki kitaabein asli khazane ka naksha hoti hain!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Jab jhoolne ke liye bel ho, toh boring books kaun padhe?!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Tain-tain! Ruk ja Chiku, abhi jungle tera test lega!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "चीकू और फुसफुसाता बरगद",
+    "narration": "आइए चलें सुनहरे जंगल में, जहाँ एक नटखट बंदर को पता चलता है कि किताबें असली खज़ाने का नक्शा होती हैं!",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "जब झूलने के लिए बेल हो, तो बोरिंग किताबें कौन पढ़े?!"
+     },
+     {
+      "speaker": "तोता",
+      "text": "टैं-टैं! रुक जा चीकू, अभी जंगल तेरा इम्तिहान लेगा!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Чику и Шепчущее Дерево",
+    "narration": "Добро пожаловать в солнечные джунгли, где озорной мартышонок узнает, что книги — это настоящие карты сокровищ!",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Зачем скучные книжки, когда можно качаться на лианах?!"
+     },
+     {
+      "speaker": "Тота",
+      "text": "Кар-р! Погоди, Чику, скоро джунгли проверят твою смекалку!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Chiku et l'Arbre qui Murmure",
+    "narration": "Plonge dans la jungle ensoleillée où un petit singe malicieux découvre que les livres sont de vraies cartes au trésor !",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Pourquoi lire des livres ennuyeux quand on peut se balancer aux lianes ?!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Croâ ! Attends que la jungle te mette à l'épreuve, Chiku !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "奇库与低语古树",
+    "narration": "荡进阳光灿烂的丛林吧！一只调皮的小猴子即将发现，原来书本都是秘密藏宝图！",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "有藤蔓可以荡来荡去，谁要看无聊的书呀？！"
+     },
+     {
+      "speaker": "托塔",
+      "text": "嘎嘎！等着瞧吧奇库，丛林马上就要考考你的小脑袋啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 1,
+   "art": "assets/kids/chiku-whispering-tree/01_page.webp",
+   "en": {
+    "title": "Upside-Down Student",
+    "narration": "Every morning at Jungle School, kind Miss Tortoise opened her giant picture book—and every morning, Chiku wiggled like a jellybean.",
+    "dialogue": [
+     {
+      "speaker": "Miss Tortoise",
+      "text": "Today's magic lesson: how rivers flow, how sunflowers point, and how levers lift!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Hehe! From upside down, even ABC looks like a roller coaster!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Ulta-Pulta Student",
+    "narration": "Har subah Jungle School mein pyaari Miss Tortoise apni badi picture book kholti thi—aur har subah Chiku daal par ulta latak jaata tha!",
+    "dialogue": [
+     {
+      "speaker": "Miss Tortoise",
+      "text": "Aaj ka mazedaar lesson: nadiyan kaise behti hain, surajmukhi kahan mudte hain, aur lever kaise kaam karta hai!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Hehe! Ulta latak kar toh ABC bhi roller coaster lagti hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "उल्टा-पुल्टा छात्र",
+    "narration": "हर सुबह जंगल स्कूल में प्यारी मिस कछुआ अपनी बड़ी तस्वीरों वाली किताब खोलतीं—और हर सुबह चीकू डाल से उल्टा लटक जाता!",
+    "dialogue": [
+     {
+      "speaker": "मिस कछुआ",
+      "text": "आज का मज़ेदार पाठ: नदियाँ कैसे बहती हैं, सूरजमुखी किधर मुड़ते हैं और लीवर कैसे भारी चीज़ उठाता है!"
+     },
+     {
+      "speaker": "चीकू",
+      "text": "हीही! उल्टा लटककर तो ए-बी-सी भी झूला लगती है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Ученик вверх тормашками",
+    "narration": "Каждое утро в Лесной школе добрая мисс Черепаха открывала большую книгу с картинками — а Чику вертелся как юла.",
+    "dialogue": [
+     {
+      "speaker": "Мисс Черепаха",
+      "text": "Сегодня волшебный урок: куда текут реки, куда смотрят подсолнухи и как работает рычаг!"
+     },
+     {
+      "speaker": "Чику",
+      "text": "Хи-хи! Вверх ногами даже азбука похожа на американские горки!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "L'Élève la Tête en Bas",
+    "narration": "Chaque matin à l'École de la Jungle, la douce Mme Tortue ouvrait son grand livre illustré — et chaque matin, Chiku gigotait partout.",
+    "dialogue": [
+     {
+      "speaker": "Mme Tortue",
+      "text": "Leçon magique du jour : les rivières, les tournesols et le secret du levier !"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Hi hi ! La tête en bas, même l'alphabet ressemble à des montagnes russes !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "倒挂金钩的小学生",
+    "narration": "每天早上在丛林学校，温柔的乌龟老师都会翻开大绘本——而每天早上，奇库都像一颗跳跳糖一样坐不住。",
+    "dialogue": [
+     {
+      "speaker": "乌龟老师",
+      "text": "今天的神奇课程：河水怎么流动、向日葵指向哪儿，还有杠杆怎么撬动大石头！"
+     },
+     {
+      "speaker": "奇库",
+      "text": "嘿嘿！倒挂着看，连字母表都像过山车一样好玩！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "art": "assets/kids/chiku-whispering-tree/02_page.webp",
+   "en": {
+    "title": "The Great Butterfly Escape",
+    "narration": "Zippity-zap! A sparkling blue butterfly fluttered past the ferns, and Chiku tiptoed straight out of class without a single look back.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Shhh, Tota! Catching butterflies is way cooler than counting!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Squawk! Miss Tortoise is gonna turn us into homework!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Titli Ke Peeche Bhaago!",
+    "narration": "Furr-furr! Ek chamkili neeli titli patton ke paas se udi, aur Chiku dabe paon class se chupke se nikal bhaaga!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Shhh, Tota! Ginti karne se zyada maza titli pakadne mein hai!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Tain-tain! Miss Tortoise ne dekh liya toh double homework milega!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "तितली के पीछे भागा चीकू",
+    "narration": "फुर्र-फुर्र! एक चमकदार नीली तितली झाड़ियों के पास से उड़ी, और चीकू दबे पाँव क्लास से चुपचाप खिसक गया।",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "शश्श, तोता! गिनती सीखने से ज़्यादा मज़ा तितली पकड़ने में है!"
+     },
+     {
+      "speaker": "तोता",
+      "text": "टैं-टैं! मिस कछुआ ने देख लिया तो डबल होमवर्क मिलेगा!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Великий побег за бабочкой",
+    "narration": "Фр-р-р! Мимо папоротников пропорхнула сверкающая синяя бабочка, и Чику на цыпочках ускользнул с урока.",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Тсс, Тота! Ловить бабочек куда круче, чем считать!"
+     },
+     {
+      "speaker": "Тота",
+      "text": "Кар-р! Мисс Черепаха задаст нам домашку до самой луны!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La Grande Évasion du Papillon",
+    "narration": "Frou-frou ! Un papillon bleu étincelant passa près des fougères, et Chiku fila sur la pointe des pieds hors de la classe.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Chut, Tota ! Courir après un papillon, c'est bien plus rigolo que compter !"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Croâ ! Mme Tortue va nous couvrir de devoirs !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "追蝴蝶大逃亡",
+    "narration": "嗖的一下！一只闪亮的蓝蝴蝶从蕨叶旁飞过，奇库立刻踮起脚尖，头也不回地溜出了教室。",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "嘘，托塔！追蝴蝶比数数酷多了！"
+     },
+     {
+      "speaker": "托塔",
+      "text": "嘎嘎！乌龟老师发现的话，咱们就变成双倍作业啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "art": "assets/kids/chiku-whispering-tree/03_page.webp",
+   "en": {
+    "title": "Wait... Where's the Mango River?!",
+    "narration": "Chiku skidded to the riverbank for a cool splash—and froze! The sparkling Mango River had vanished into dry, cracked mud.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "WHOA! Did a giant thirsty dinosaur drink our whole river?!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Even Mr. Frog only has one teacup of water left!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Arre... Mango River Kahan Gayi?!",
+    "narration": "Chiku thande paani mein chhalang lagane nadi kinare pahuncha—aur ruk gaya! Chamakti Mango River poori tarah sookh chuki thi!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "ARRE BAAP RE! Kya koi bada sa pyaasa dinosaur poori nadi pee gaya?!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Dekh, mendhak bhai ke paas bhi sirf ek chammach paani bacha hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अरे... मैंगो रिवर कहाँ गई?!",
+    "narration": "चीकू ठंडे पानी में छलाँग लगाने नदी किनारे पहुँचा—और सन्न रह गया! चमकती मैंगो रिवर सूखकर फटी मिट्टी बन चुकी थी।",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "अरे बाप रे! क्या कोई बड़ा-सा प्यासा डायनासोर पूरी नदी पी गया?!"
+     },
+     {
+      "speaker": "तोता",
+      "text": "देखो, मेंढक भाई के पास भी बस एक चम्मच पानी बचा है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Стоп... Где Манговая река?!",
+    "narration": "Чику прибежал к берегу искупаться — и замер! Сверкающая Манговая река исчезла, оставив лишь сухую треснувшую глину.",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "ОГО! Неужели огромный динозавр выпил всю нашу реку?!"
+     },
+     {
+      "speaker": "Тота",
+      "text": "Даже у лягушонка осталась одна чайная ложка воды!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Mais... Où est la Rivière aux Mangues ?!",
+    "narration": "Chiku courut vers la rive pour plonger — et resta figé ! La Rivière aux Mangues s'était transformée en boue sèche et craquelée.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "OUAH ! Un dinosaure géant assoiffé a bu toute notre rivière ?!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Même Monsieur Grenouille n'a plus qu'une cuillère d'eau !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "等等……芒果河去哪儿了？！",
+    "narration": "奇库跑到河边想痛快玩水——却瞬间呆住了！原本波光粼粼的芒果河竟然干涸成了裂开的泥巴地。",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "哇！难道有只口渴的大恐龙把整条河一口喝光了？！"
+     },
+     {
+      "speaker": "托塔",
+      "text": "连青蛙先生都只剩下一小勺水啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "art": "assets/kids/chiku-whispering-tree/04_page.webp",
+   "en": {
+    "title": "Jungle SOS!",
+    "narration": "Soon every animal in the forest gathered with rumbling tummies and dry noses. Baby elephant Bholu even tried blowing rain clouds from his trunk!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "PFFFT! No rain yet... just one very loud sneeze!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Don't worry, guys! Let's ask the ancient Whispering Banyan Tree!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Jungle Mein Hungama!",
+    "narration": "Thodi hi der mein saare jaanwar pyaase aur pareshan hokar jama ho gaye. Chhote haathi Bholu ne toh apni soond se baadal bulane ki koshish ki!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "PFFFT! Baarish toh nahi aayi... bas ek zor ki chheenk aa gayi!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Fikar mat karo doston! Chalo purane Whispering Banyan Tree se poochte hain!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "जंगल में मची हलचल!",
+    "narration": "जल्द ही जंगल के सारे जानवर प्यासे और परेशान होकर इकट्ठा हो गए। नन्हे हाथी भोलू ने तो अपनी सूँड से बादल बुलाने की कोशिश की!",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "फूऊऊ! बारिश तो नहीं आई... बस एक ज़ोरदार छींक आ गई!"
+     },
+     {
+      "speaker": "चीकू",
+      "text": "चिंता मत करो दोस्तो! चलो पुराने फुसफुसाते बरगद से पूछते हैं!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Лесной сигнал SOS!",
+    "narration": "Вскоре все звери собрались у сухого русла. Слонёнок Бхолу даже попытался выдуть дождевую тучу из хобота!",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "ПФФФ! Дождя нет... получился только громкий чих!"
+     },
+     {
+      "speaker": "Чику",
+      "text": "Не бойтесь, друзья! Спросим у древнего Шепчущего Баньяна!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "SOS dans la Jungle !",
+    "narration": "Bientôt tous les animaux se rassemblèrent, inquiets. Le bébé éléphant Bholu essaya même de souffler des nuages de pluie avec sa trompe !",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "PFFFT ! Toujours pas de pluie... juste un énorme éternuement !"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Pas de panique ! Allons demander au vieux Banian qui Murmure !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "丛林大求助！",
+    "narration": "很快，森林里的小动物们都焦急地围了过来。小象波鲁甚至鼓起腮帮子，想用长鼻子吹出乌云来下雨！",
+    "dialogue": [
+     {
+      "speaker": "波鲁",
+      "text": "噗——！没吹出雨来……只打了个超级响的大喷嚏！"
+     },
+     {
+      "speaker": "奇库",
+      "text": "别担心，伙伴们！我们去问问古老的低语榕树吧！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "art": "assets/kids/chiku-whispering-tree/05_page.webp",
+   "en": {
+    "title": "The Ancient Whispering Banyan",
+    "narration": "Deep in the emerald grove stood the giant Whispering Banyan Tree. Its golden leaves shimmered like stars and hummed a gentle breeze.",
+    "dialogue": [
+     {
+      "speaker": "Whispering Tree",
+      "text": "Who seeks the river must use their mind—three golden clues you now must find!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Whoa... a talking tree?! This is the coolest quest ever!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Jaadui Whispering Banyan",
+    "narration": "Ghane hare jungle ke beech khada tha vishal Whispering Banyan Tree. Uske sunehre patte sitaron ki tarah chamak kar dheere se gungunane lage.",
+    "dialogue": [
+     {
+      "speaker": "Whispering Tree",
+      "text": "Jo nadi ko wapas chahega, woh dimaag lagayega—teen sunehre ishaare suljhayega!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Waah... bolne wala ped?! Ye toh sabse mast adventure hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "जादुई फुसफुसाता बरगद",
+    "narration": "घने हरे जंगल के बीच खड़ा था विशाल फुसफुसाता बरगद। उसकी सुनहरी पत्तियाँ तारों की तरह चमककर धीमे-धीमे गुनगुनाने लगीं।",
+    "dialogue": [
+     {
+      "speaker": "फुसफुसाता बरगद",
+      "text": "जो नदी को वापस लाना चाहे, वह बुद्धि चलाए—तीन सुनहरे सुराग सुलझाए!"
+     },
+     {
+      "speaker": "चीकू",
+      "text": "वाह... बोलने वाला पेड़?! यह तो सबसे शानदार सफ़र है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Древний Шепчущий Баньян",
+    "narration": "В глубине изумрудной рощи стоял великан — Шепчущий Баньян. Его золотые листья сияли, как звёзды, и шелестели на ветру.",
+    "dialogue": [
+     {
+      "speaker": "Шепчущее Дерево",
+      "text": "Кто реку хочет вернуть домой — включи смекалку, три тайны открой!"
+     },
+     {
+      "speaker": "Чику",
+      "text": "Ух ты... говорящее дерево?! Вот это приключение!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Vieux Banian qui Murmure",
+    "narration": "Au cœur du bosquet d'émeraude se dressait le géant Banian qui Murmure. Ses feuilles dorées scintillaient comme des étoiles.",
+    "dialogue": [
+     {
+      "speaker": "L'Arbre",
+      "text": "Pour retrouver la rivière cachée, trois indices d'or tu devras déchiffrer !"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Ouah... un arbre qui parle ?! C'est la quête la plus géniale du monde !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "古老的低语榕树",
+    "narration": "在翡翠般的密林深处，矗立着巨大的低语榕树。它金光闪闪的树叶像星星一样闪烁，随风轻声吟唱。",
+    "dialogue": [
+     {
+      "speaker": "低语古树",
+      "text": "想找回河水的孩子，请动动聪明脑瓜——解开三片金叶的秘密吧！"
+     },
+     {
+      "speaker": "奇库",
+      "text": "哇……会说话的大树？！这简直是最酷的大冒险！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "art": "assets/kids/chiku-whispering-tree/06_page.webp",
+   "en": {
+    "title": "Three Glowing Leaves",
+    "narration": "Twirling down like fireflies, three golden banyan leaves floated right before Chiku's nose—glowing with secret nature clues!",
+    "dialogue": [
+     {
+      "speaker": "Tota",
+      "text": "Ooh! A glowing sun, a row of pebbles, and a waving waterfall!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Easy peasy! I'll crack this riddle in two seconds flat!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Teen Chamakte Patte",
+    "narration": "Jugnuon ki tarah ghoomte hue teen sunehre patte Chiku ki naak ke saamne aa tairne lage—un par prakriti ke jaadui ishaare chamak rahe the!",
+    "dialogue": [
+     {
+      "speaker": "Tota",
+      "text": "Oho! Chamakta suraj, line mein patthar, aur lehrata jharna!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Arre ye toh baayein haath ka khel hai! Do second mein solve kar dunga!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "तीन चमकती पत्तियाँ",
+    "narration": "जुगनुओं की तरह नाचते हुए तीन सुनहरी पत्तियाँ चीकू के सामने आकर तैरने लगीं—उन पर प्रकृति के अनोखे सुराग चमक रहे थे!",
+    "dialogue": [
+     {
+      "speaker": "तोता",
+      "text": "ओहो! चमकता सूरज, कतार में पत्थर, और लहराता झरना!"
+     },
+     {
+      "speaker": "चीकू",
+      "text": "अरे, यह तो बाएँ हाथ का खेल है! दो सेकंड में सुलझा दूँगा!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Три сияющих листа",
+    "narration": "Кружась, как светлячки, три золотых листа баньяна опустились прямо перед носом Чику — на них светились загадочные знаки природы!",
+    "dialogue": [
+     {
+      "speaker": "Тота",
+      "text": "Ого! Сияющее солнце, ряд камешков и волна водопада!"
+     },
+     {
+      "speaker": "Чику",
+      "text": "Проще простого! Разгадаю эту загадку за две секунды!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Les Trois Feuilles Lumineuses",
+    "narration": "Tournoyant comme des lucioles, trois feuilles d'or flottèrent devant le nez de Chiku, brillant d'indices mystérieux !",
+    "dialogue": [
+     {
+      "speaker": "Tota",
+      "text": "Oh ! Un soleil brillant, des galets alignés et une vague de cascade !"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Trop facile ! Je vais résoudre cette énigme en deux secondes !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "三片发光的树叶",
+    "narration": "像萤火虫一样旋转飘落，三片金色的榕树叶浮在奇库眼前——上面闪耀着神秘的自然线索！",
+    "dialogue": [
+     {
+      "speaker": "托塔",
+      "text": "哇！发光的太阳、一排小石头，还有翻滚的瀑布波纹！"
+     },
+     {
+      "speaker": "奇库",
+      "text": "小菜一碟！我两秒钟就能解开这个谜题！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "art": "assets/kids/chiku-whispering-tree/07_page.webp",
+   "en": {
+    "title": "Uh-Oh... It's Upside Down!",
+    "narration": "Chiku squinted. He turned the leaf sideways. He turned it upside down. Nothing made sense! Skipping school suddenly didn't feel so clever.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Uhhh... does this squiggle mean 'eat bananas' or 'turn left'?"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Squawk! If only someone hadn't skipped Miss Tortoise's class today!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Arre... Ye Toh Ulta Hai!",
+    "narration": "Chiku ne aankhein sikodi. Patte ko tedha kiya. Ulta kiya. Kuch samajh nahi aaya! School bunk karna ab bilkul smart nahi lag raha tha.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Uhhh... iska matlab 'kela khao' hai ya 'baayein mudo'?"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Tain-tain! Kaash kisi ne aaj Miss Tortoise ki class bunk na ki hoti!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अरे... यह तो उल्टा है!",
+    "narration": "चीकू ने आँखें सिकोड़ीं। पत्ती को टेढ़ा किया, फिर उल्टा किया। कुछ समझ न आया! स्कूल से भागना अब बिल्कुल होशियारी नहीं लग रहा था।",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "उम्म... इसका मतलब 'केला खाओ' है या 'बाएँ मुड़ो'?"
+     },
+     {
+      "speaker": "तोता",
+      "text": "टैं-टैं! काश किसी ने आज मिस कछुआ की क्लास न छोड़ी होती!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Ой... Он же вверх ногами!",
+    "narration": "Чику прищурился. Повернул лист боком. Перевернул вверх ногами. Ничего не понятно! Прогуливать уроки вдруг расхотелось.",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Э-э... эта закорючка значит «съешь банан» или «поверни налево»?"
+     },
+     {
+      "speaker": "Тота",
+      "text": "Кар-р! Вот если бы кто-то не сбежал сегодня с урока мисс Черепахи!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Oups... C'est à l'envers !",
+    "narration": "Chiku plissa les yeux. Il tourna la feuille de côté, puis à l'envers. Rien n'avait de sens ! Sécher l'école semblait soudain moins malin.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Euh... ce dessin veut dire « mange des bananes » ou « tourne à gauche » ?"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Croâ ! Si seulement quelqu'un n'avait pas séché le cours de Mme Tortue !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "哎呀……拿反啦！",
+    "narration": "奇库眯起眼睛，把树叶横着看，又倒过来看，还是完全看不懂！翘课这件事突然一点也不酷了。",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "呃……这个弯弯的图案是“吃香蕉”还是“向左转”呀？"
+     },
+     {
+      "speaker": "托塔",
+      "text": "嘎嘎！要是某只小猴今天没溜出乌龟老师的课堂就好啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "art": "assets/kids/chiku-whispering-tree/08_page.webp",
+   "en": {
+    "title": "Zooming Back to School!",
+    "narration": "WHOOSH! Faster than a flying coconut, Chiku zoomed straight back to Jungle School and skidded to a dusty halt in front of Miss Tortoise.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Miss Tortoise! I'm sorry I ran away! Please teach me how to read these clues!"
+     },
+     {
+      "speaker": "Miss Tortoise",
+      "text": "Ho-ho! Curiosity is the best teacher of all, little Chiku. Come sit!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Seedha School Ki Taraf Daud!",
+    "narration": "SHOOOM! Udte hue nariyal se bhi tez, Chiku seedha Jungle School bhaaga aur Miss Tortoise ke saamne break lagakar ruk gaya!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Miss Tortoise! Bhaagne ke liye sorry! Please mujhe ye clues padhna sikha dijiye!"
+     },
+     {
+      "speaker": "Miss Tortoise",
+      "text": "Ho-ho! Seekhne ki jigyasa sabse badi taqat hai, Chiku. Aao baitho!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सीधा स्कूल की ओर दौड़!",
+    "narration": "सन्न से! उड़ते नारियल से भी तेज़, चीकू सीधा जंगल स्कूल दौड़ा और मिस कछुआ के सामने धूल उड़ाते हुए रुक गया।",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "मिस कछुआ! भागने के लिए माफ़ कीजिए! प्लीज़ मुझे ये सुराग पढ़ना सिखा दीजिए!"
+     },
+     {
+      "speaker": "मिस कछुआ",
+      "text": "हो-हो! सीखने की जिज्ञासा ही सबसे बड़ी ताक़त है, नन्हे चीकू। आओ बैठो!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Срочно обратно в школу!",
+    "narration": "ВЖУХ! Быстрее летящего кокоса Чику помчался обратно в Лесную школу и с пыльным торможением остановился перед мисс Черепахой.",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Мисс Черепаха! Простите, что убежал! Научите меня читать эти подсказки!"
+     },
+     {
+      "speaker": "Мисс Черепаха",
+      "text": "Хо-хо! Любопытство — лучший учитель на свете, Чику. Садись!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Retour Éclair à l'École !",
+    "narration": "VROUM ! Plus vite qu'une noix de coco volante, Chiku fila vers l'École de la Jungle et freina net devant Mme Tortue.",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Mme Tortue ! Pardon d'avoir fui ! Apprenez-moi à lire ces indices, s'il vous plaît !"
+     },
+     {
+      "speaker": "Mme Tortue",
+      "text": "Ho ho ! La curiosité est la plus belle des qualités, petit Chiku. Assieds-toi !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "飞奔回学校！",
+    "narration": "嗖——！比飞驰的椰子还快，奇库一路冲回丛林学校，扬起一阵树叶灰尘，稳稳刹停在乌龟老师面前。",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "乌龟老师！对不起我不该逃课！请教我怎么读懂这些线索吧！"
+     },
+     {
+      "speaker": "乌龟老师",
+      "text": "呵呵！好奇心是最好的老师，小奇库。快坐下吧！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "art": "assets/kids/chiku-whispering-tree/09_page.webp",
+   "en": {
+    "title": "The Magic of 'Aha!'",
+    "narration": "Side by side with the giant nature book, Miss Tortoise sounded out the clues with Chiku—and suddenly his eyes lit up like twin suns!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "AHA! Sunflowers face east! Seven stepping stones cross the gorge! And a lever moves heavy rocks!"
+     },
+     {
+      "speaker": "Miss Tortoise",
+      "text": "You see? Every page you read unlocks a real-life superpower!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Padhai Ka 'Aha!' Jaadu",
+    "narration": "Badi nature kitaab ke saath baithkar Miss Tortoise ne Chiku ko saare ishaare samjhaye—aur Chiku ki aankhein bulb ki tarah chamak uthi!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "AHA! Surajmukhi poorab ki taraf dekhte hain! Saat patthar ghaati paar karate hain! Aur lever bhaari chattan hila deta hai!"
+     },
+     {
+      "speaker": "Miss Tortoise",
+      "text": "Dekha? Jo panna tum padhte ho, woh ek asli superpower khol deta hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पढ़ाई का 'आहा!' जादू",
+    "narration": "प्रकृति की बड़ी किताब खोलकर मिस कछुआ ने चीकू के साथ सुराग पढ़े—और अचानक चीकू की आँखें दो सूरजों की तरह चमक उठीं!",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "आहा! सूरजमुखी पूरब की ओर मुड़ते हैं! सात पत्थर घाटी पार कराते हैं! और लीवर भारी चट्टान हिला देता है!"
+     },
+     {
+      "speaker": "मिस कछुआ",
+      "text": "देखा? हर पढ़ा हुआ पन्ना एक असली सुपरपावर खोल देता है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Волшебство момента «Ага!»",
+    "narration": "Открыв большую энциклопедию природы, мисс Черепаха разобрала знаки вместе с Чику — и его глаза вспыхнули от восторга!",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "АГА! Подсолнухи смотрят на восток! Семь камней ведут через ручей! А рычаг сдвинет тяжёлый валун!"
+     },
+     {
+      "speaker": "Мисс Черепаха",
+      "text": "Видишь? Каждая прочитанная страница дарит настоящую суперсилу!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La Magie du « Eurêka ! »",
+    "narration": "En ouvrant le grand livre de la nature avec Mme Tortue, Chiku comprit soudain tout — ses yeux brillèrent comme deux soleils !",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "EURÊKA ! Les tournesols regardent l'est ! Sept pierres traversent le ravin ! Et un levier soulève les gros rochers !"
+     },
+     {
+      "speaker": "Mme Tortue",
+      "text": "Tu vois ? Chaque page lue réveille un vrai super-pouvoir !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "神奇的“啊哈！”时刻",
+    "narration": "翻开大大的自然百科全书，乌龟老师陪着奇库一点点破解线索——奇库的眼睛顿时像两颗小太阳一样亮了起来！",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "啊哈！向日葵朝向东方！七块垫脚石通向峡谷！杠杆能撬动超级重的大石头！"
+     },
+     {
+      "speaker": "乌龟老师",
+      "text": "看吧？你读过的每一页书，都会解锁一项真正的超能力！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "art": "assets/kids/chiku-whispering-tree/10_page.webp",
+   "en": {
+    "title": "Clue One: Follow the Sunflowers!",
+    "narration": "With his leaf map held high, Captain Chiku led Tota and Bholu across a bright golden meadow where tall sunflowers pointed straight east!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Science compass activated! Follow where the sunflowers smile!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "Whoa, Chiku! You sound just like a real explorer!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Pehla Clue: Surajmukhi Ke Peeche!",
+    "narration": "Apna patte wala map lekar Captain Chiku ne Tota aur Bholu ko uss sunehre maidan mein le jaaya jahan saare surajmukhi poorab ki taraf ishara kar rahe the!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Science compass chalu! Jidhar surajmukhi muskura rahe hain, udhar chalo!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "Waah Chiku! Tum toh bilkul asli explorer lag rahe ho!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "पहला सुराग: सूरजमुखी के पीछे!",
+    "narration": "अपना पत्तों का नक्शा थामे कैप्टन चीकू, तोता और भोलू को उस सुनहरे मैदान में ले चला जहाँ सारे सूरजमुखी पूरब की ओर देख रहे थे!",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "साइंस कम्पास चालू! जिधर सूरजमुखी मुस्कुरा रहे हैं, उधर चलो!"
+     },
+     {
+      "speaker": "भोलू",
+      "text": "वाह चीकू! तुम तो बिल्कुल असली खोजकर्ता लग रहे हो!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Подсказка первая: за подсолнухами!",
+    "narration": "Высоко держа карту из листа, капитан Чику повёл Тоту и Бхолу через золотой луг, где высокие подсолнухи указывали прямо на восток!",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Научный компас включён! Идём туда, куда улыбаются подсолнухи!"
+     },
+     {
+      "speaker": "Бхолу",
+      "text": "Ух ты, Чику! Ты говоришь совсем как настоящий исследователь!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Indice Un : Suivons les Tournesols !",
+    "narration": "Brandissant sa carte en feuille, le capitaine Chiku guida Tota et Bholu dans une prairie dorée où les tournesols pointaient droit vers l'est !",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Boussole scientifique activée ! Suivons le sourire des tournesols !"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "Ouah, Chiku ! On dirait un vrai grand explorateur !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "线索一：跟着向日葵走！",
+    "narration": "高高举起树叶地图，奇库队长带着托塔和波鲁穿过金色草地——高高的向日葵全都齐刷刷地指向东方！",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "科学指南针启动！向日葵朝哪儿笑，我们就往哪儿走！"
+     },
+     {
+      "speaker": "波鲁",
+      "text": "哇，奇库！你现在听起来就像真正的探险家！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "art": "assets/kids/chiku-whispering-tree/11_page.webp",
+   "en": {
+    "title": "Clue Two: Count Every Stone!",
+    "narration": "At the misty canyon gorge, mossy stones zigzagged across the hidden brook. Chiku hopped proudly, counting every single jump out loud!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "One, two, three, four, five, six... SEVEN! Look—a hidden cave behind the vines!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Squawk! Counting actually saved us from falling in the mud!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Doosra Clue: Ginti Ki Chhalang!",
+    "narration": "Dhundh bhari ghaati mein kaai wale patthar chhipe hue naale ke paar jaate the. Chiku har chhalang par zor se ginti karta gaya!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Ek, do, teen, chaar, paanch, chheh... SAAT! Dekho—belon ke peeche ek gufa hai!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Tain-tain! Ginti ne toh humein keechad mein girne se bacha liya!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "दूसरा सुराग: गिनती की छलाँग!",
+    "narration": "धुंध भरी घाटी में काई लगे पत्थर छिपे नाले के पार जाते थे। चीकू हर छलाँग पर गर्व से ज़ोर-ज़ोर से गिनती गिनता गया!",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "एक, दो, तीन, चार, पाँच, छह... सात! देखो—बेलों के पीछे एक गुफ़ा है!"
+     },
+     {
+      "speaker": "तोता",
+      "text": "टैं-टैं! गिनती ने तो हमें कीचड़ में गिरने से बचा लिया!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Подсказка вторая: считай камни!",
+    "narration": "В туманном ущелье мшистые камни вели через тайный ручей. Чику весело прыгал, громко считая каждый шаг!",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Раз, два, три, четыре, пять, шесть... СЕМЬ! Смотрите — тайная пещера за лианами!"
+     },
+     {
+      "speaker": "Тота",
+      "text": "Кар-р! Счёт и правда спас нас от падения в грязь!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Indice Deux : Comptons les Pierres !",
+    "narration": "Dans la gorge brumeuse, des pierres moussues traversaient le ruisseau caché. Chiku sauta joyeusement en comptant chaque bond à voix haute !",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Un, deux, trois, quatre, cinq, six... SEPT ! Regardez : une grotte cachée !"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Croâ ! Savoir compter nous a évité de tomber dans la boue !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "线索二：数清每一块石头！",
+    "narration": "在雾气蒙蒙的峡谷里，长满青苔的石头横跨秘密小溪。奇库神气地跳着，大声数出每一步！",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "一、二、三、四、五、六……七！快看——藤蔓后面藏着一个山洞！"
+     },
+     {
+      "speaker": "托塔",
+      "text": "嘎嘎！会数数真的救了我们，没掉进泥坑里！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "art": "assets/kids/chiku-whispering-tree/12_page.webp",
+   "en": {
+    "title": "The Mystery of the Stuck Boulder",
+    "narration": "Inside the sparkling emerald cavern, they found the culprit! A gigantic round boulder had rolled down and plugged the glowing river spring!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Whoa! That rock is bigger than my grandma's bathtub!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Push it straight? Too heavy! Wait... remember Miss Tortoise's third clue?!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Atki Hui Chattan Ka Raaz",
+    "narration": "Chamakti hari gufa ke andar unhe asli wajah mil gayi! Ek bahut badi gol chattan ludhak kar nadi ke jharne ka muh band kar baithi thi!",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Baap re! Ye patthar toh meri dadi ke tub se bhi bada hai!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Seedha dhakka? Bahut bhaari hai! Ruko... Miss Tortoise ka teesra clue yaad hai?!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अटकी हुई चट्टान का राज़",
+    "narration": "चमकती हरी गुफ़ा के अंदर उन्हें असली कारण मिल गया! एक विशाल गोल चट्टान लुढ़ककर नदी के झरने के मुँह में अटक गई थी!",
+    "dialogue": [
+     {
+      "speaker": "भोलू",
+      "text": "बाप रे! यह पत्थर तो मेरी दादी के टब से भी बड़ा है!"
+     },
+     {
+      "speaker": "चीकू",
+      "text": "सीधा धक्का? बहुत भारी है! रुको... मिस कछुआ का तीसरा सुराग याद है?!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Тайна застрявшего валуна",
+    "narration": "Внутри сияющей изумрудной пещеры они нашли виновника! Огромный круглый валун скатился и наглухо заткнул речной родник!",
+    "dialogue": [
+     {
+      "speaker": "Бхолу",
+      "text": "Ого! Этот камень больше ванны моей бабушки!"
+     },
+     {
+      "speaker": "Чику",
+      "text": "Просто толкать? Слишком тяжело! Стоп... помните третью подсказку мисс Черепахи?!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Mystère du Rocher Coincé",
+    "narration": "Dans la grotte d'émeraude étincelante, ils découvrirent le coupable ! Un gigantesque rocher rond bloquait la source de la rivière !",
+    "dialogue": [
+     {
+      "speaker": "Bholu",
+      "text": "Ouah ! Ce rocher est plus gros que la baignoire de ma mamie !"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Le pousser ? Trop lourd ! Attendez... vous vous souvenez du troisième indice ?!"
+     }
+    ]
+   },
+   "zh": {
+    "title": "卡住大巨石的秘密",
+    "narration": "在闪亮的翡翠山洞里，他们终于找到了罪魁祸首！一块圆滚滚的巨石滚下来，把发光的河水泉眼堵得严严实实！",
+    "dialogue": [
+     {
+      "speaker": "波鲁",
+      "text": "哇！这块石头比我奶奶的大浴缸还要大！"
+     },
+     {
+      "speaker": "奇库",
+      "text": "硬推肯定推不动！等等……还记得乌龟老师的第三个线索吗？！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "art": "assets/kids/chiku-whispering-tree/13_page.webp",
+   "en": {
+    "title": "Clue Three: Science Seesaw Power!",
+    "narration": "Chiku wedged a strong bamboo log under the boulder and balanced it on a small pivot rock—just like a giant playground seesaw!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Lever power, activate! Bholu, step on the high end—Tota, pull the vine!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "IT'S MOVING! Brain power beats muscle power!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Teesra Clue: Science Seesaw Power!",
+    "narration": "Chiku ne ek mazboot baans ka danda chattan ke neeche fasaya aur chhote patthar par tika diya—bilkul park ke seesaw jaisa!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Lever power shuru! Bholu, upar wale sire par chadh ja—Tota, bel kheench!"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "YE HIL RAHA HAI! Dimaag ki taqat sabse badi hoti hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "तीसरा सुराग: साइंस सी-सॉ की ताक़त!",
+    "narration": "चीकू ने एक मज़बूत बाँस का लट्ठा चट्टान के नीचे फँसाकर छोटे पत्थर पर टिका दिया—बिल्कुल पार्क के सी-सॉ झूले जैसा!",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "लीवर पावर चालू! भोलू, ऊँचे सिरे पर दबाओ—तोता, बेल खींचो!"
+     },
+     {
+      "speaker": "भोलू",
+      "text": "यह हिल रहा है! सच में दिमाग की ताक़त सबसे बड़ी है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Подсказка третья: сила качелей-рычага!",
+    "narration": "Чику подсунул крепкий ствол бамбука под валун и опёр его на маленький камень — точь-в-точь как гигантские качели!",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Сила рычага, вперёд! Бхолу, жми на верхний край — Тота, тяни лиану!"
+     },
+     {
+      "speaker": "Бхолу",
+      "text": "ОН ДВИЖЕТСЯ! Ум сильнее любой силы!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Indice Trois : La Force du Levier !",
+    "narration": "Chiku glissa un solide tronc de bambou sous le rocher en l'appuyant sur une petite pierre — comme une balançoire géante !",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Pouvoir du levier, activé ! Bholu, appuie en haut — Tota, tire la liane !"
+     },
+     {
+      "speaker": "Bholu",
+      "text": "ÇA BOUGE ! L'intelligence bat tous les muscles !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "线索三：科学跷跷板超能力！",
+    "narration": "奇库把一根结实的竹竿插进巨石底下，架在一块小支点石上——就像游乐场里的超级大跷跷板！",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "杠杆超能力，启动！波鲁，踩住高的一头——托塔，拉紧藤蔓！"
+     },
+     {
+      "speaker": "波鲁",
+      "text": "石头动啦！动脑筋真的比蛮力厉害多啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "art": "assets/kids/chiku-whispering-tree/14_page.webp",
+   "en": {
+    "title": "SPLASH! The Mango River Returns!",
+    "narration": "KER-PLUNK! The boulder rolled aside and a dazzling rainbow waterfall roared back to life! Chiku surfed the sparkling wave on a giant banana leaf!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "WOOHOO! Surfing on science! Best day EVER!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Squawk! Three cheers for Professor Chiku!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "CHHAPAK! Mango River Wapas Aa Gayi!",
+    "narration": "DHADAAAM! Chattan ludhak gayi aur indradhanush wala chamakta jharna garaj kar beh nikla! Chiku bade kele ke patte par surf karne laga!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "WOOHOO! Science ki lehar par surfing! Sabse mast din!"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Tain-tain! Professor Chiku ki jai ho!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "छपाक! मैंगो रिवर वापस आ गई!",
+    "narration": "धड़ाम! चट्टान लुढ़क गई और इंद्रधनुषी झरना गरजकर बह निकला! चीकू बड़े केले के पत्ते पर लहरों की सवारी करने लगा!",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "वाहू! साइंस की लहर पर सर्फ़िंग! अब तक का सबसे मज़ेदार दिन!"
+     },
+     {
+      "speaker": "तोता",
+      "text": "टैं-टैं! प्रोफ़ेसर चीकू की जय हो!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "ПЛЮХ! Манговая река вернулась!",
+    "narration": "БУМ! Валун откатился, и сверкающий радужный водопад с рёвом вырвался наружу! Чику помчался по волнам на огромном банановом листе!",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "УРААА! Сёрфинг на волне науки! Лучший день на свете!"
+     },
+     {
+      "speaker": "Тота",
+      "text": "Кар-р! Трижды ура профессору Чику!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "PLOUF ! La Rivière est de Retour !",
+    "narration": "BADABOUM ! Le rocher roula de côté et une cascade arc-en-ciel jaillit en rugissant ! Chiku surfa sur la vague avec une feuille de bananier !",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "YOUHOU ! Vive le surf scientifique ! C'est le meilleur jour de ma vie !"
+     },
+     {
+      "speaker": "Tota",
+      "text": "Croâ ! Hourra pour le Professeur Chiku !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "哗啦！芒果河回来啦！",
+    "narration": "咕噜一声！巨石滚到一旁，一道挂着彩虹的闪亮瀑布轰隆隆地奔涌而出！奇库踩着大芭蕉叶在浪花上快乐冲浪！",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "呜呼！乘着科学的浪花冲浪！这是最棒的一天！"
+     },
+     {
+      "speaker": "托塔",
+      "text": "嘎嘎！为奇库小教授欢呼三声！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "art": "assets/kids/chiku-whispering-tree/15_page.webp",
+   "en": {
+    "title": "The Whispering Tree's Golden Gift",
+    "narration": "Back beside the sparkling river, the Whispering Banyan rained golden petals and sweet ripe mangoes while the whole jungle cheered!",
+    "dialogue": [
+     {
+      "speaker": "Miss Tortoise",
+      "text": "Look at Chiku's leaf backpack—stuffed full of books instead of butterflies!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Hehe! Turns out books are treasure maps in disguise!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Whispering Tree Ka Sunehra Tohfa",
+    "narration": "Chamakti nadi ke kinare Whispering Banyan ne sunehri pankhudiyan aur meethe aam barsaye, aur poora jungle khushi se jhoom utha!",
+    "dialogue": [
+     {
+      "speaker": "Miss Tortoise",
+      "text": "Dekho Chiku ka leaf backpack—titliyon ki jagah kitaabon se bhara hai!"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Hehe! Ab pata chala ki kitaabein chhupa hua khazana hoti hain!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "फुसफुसाते बरगद का सुनहरा उपहार",
+    "narration": "चमकती नदी के किनारे बरगद ने सुनहरी पंखुड़ियाँ और मीठे आम बरसाए, और पूरा जंगल खुशी से झूम उठा!",
+    "dialogue": [
+     {
+      "speaker": "मिस कछुआ",
+      "text": "देखो चीकू का पत्तों वाला बैग—तितलियों की जगह किताबों से भरा है!"
+     },
+     {
+      "speaker": "चीकू",
+      "text": "हीही! अब पता चला कि किताबें तो खज़ाने का नक्शा होती हैं!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Золотой подарок Шепчущего Дерева",
+    "narration": "На берегу сверкающей реки Баньян осыпал всех золотыми лепестками и сладкими манго, а весь лес радостно ликовал!",
+    "dialogue": [
+     {
+      "speaker": "Мисс Черепаха",
+      "text": "Посмотрите на рюкзачок Чику — он полон книжек вместо бабочек!"
+     },
+     {
+      "speaker": "Чику",
+      "text": "Хи-хи! Оказывается, книги — это настоящие карты сокровищ!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Cadeau Doré de l'Arbre",
+    "narration": "Près de la rivière étincelante, le Banian fit pleuvoir des pétales d'or et des mangues sucrées sous les acclamations de toute la jungle !",
+    "dialogue": [
+     {
+      "speaker": "Mme Tortue",
+      "text": "Regardez le sac de Chiku : il déborde de livres au lieu de papillons !"
+     },
+     {
+      "speaker": "Chiku",
+      "text": "Hi hi ! En fait, les livres sont de vraies cartes au trésor !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "低语古树的金色礼物",
+    "narration": "回到波光粼粼的河边，低语榕树洒下金色的花瓣和香甜的芒果，整片丛林都欢呼起来！",
+    "dialogue": [
+     {
+      "speaker": "乌龟老师",
+      "text": "快看奇库的树叶小背包——装的不再是蝴蝶，而是满满的书本！"
+     },
+     {
+      "speaker": "奇库",
+      "text": "嘿嘿！原来每一本书都是伪装起来的藏宝图呀！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "art": "assets/kids/chiku-whispering-tree/16_page.webp",
+   "en": {
+    "title": "Front-Row Storyteller!",
+    "narration": "Now every golden evening at Jungle School, Chiku sits right in the front row—never upside down—asking 'Why?' and reading adventures aloud!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Next chapter: how fireflies glow! Ready for tomorrow's mystery, everyone?"
+     },
+     {
+      "speaker": "All Friends",
+      "text": "YAY! Read one more page, Chiku!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Front Row Ka Star!",
+    "narration": "Ab har sunehri shaam Jungle School mein Chiku sabse aage baith kar—kabhi ulta nahi!—'Kyun?' poochta hai aur mazedaar kahaniyan sunata hai!",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Agla chapter: jugnu kaise chamakte hain! Kal ke naye rahasya ke liye taiyaar ho doston?"
+     },
+     {
+      "speaker": "Sab Dost",
+      "text": "YAY! Ek aur panna padho na, Chiku!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सबसे आगे बैठने वाला सितारा!",
+    "narration": "अब हर सुनहरी शाम जंगल स्कूल में चीकू सबसे आगे बैठकर—कभी उल्टा नहीं!—'क्यों?' पूछता है और सबको मज़ेदार कहानियाँ पढ़कर सुनाता है!",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "अगला अध्याय: जुगनू कैसे चमकते हैं! कल के नए रहस्य के लिए तैयार हो दोस्तो?"
+     },
+     {
+      "speaker": "सभी दोस्त",
+      "text": "हुर्रे! एक पन्ना और पढ़ो ना, चीकू!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Звезда первого ряда!",
+    "narration": "Теперь каждый золотой вечер в Лесной школе Чику сидит в самом первом ряду, задаёт сто «Почему?» и читает друзьям приключения вслух!",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Следующая глава: почему светятся светлячки! Готовы к новой тайне, друзья?"
+     },
+     {
+      "speaker": "Все друзья",
+      "text": "УРА! Прочитай ещё одну страничку, Чику!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Conteur du Premier Rang !",
+    "narration": "Désormais, chaque soir doré à l'École de la Jungle, Chiku s'assoit au tout premier rang, pose mille « Pourquoi ? » et lit des aventures à voix haute !",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Chapitre suivant : pourquoi les lucioles brillent ! Prêts pour le mystère de demain ?"
+     },
+     {
+      "speaker": "Tous les amis",
+      "text": "OUAIS ! Encore une page, Chiku !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "第一排的故事大王！",
+    "narration": "现在，每个金色的傍晚，奇库都端端正正坐在丛林学校的第一排——再也不倒挂啦！他总爱问“为什么”，还大声给大家读冒险故事！",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "下一章：萤火虫为什么会发光！大家准备好明天的神秘探险了吗？"
+     },
+     {
+      "speaker": "所有伙伴",
+      "text": "耶！再多读一页吧，奇库！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "art": "assets/kids/chiku-whispering-tree/17_back.webp",
+   "en": {
+    "title": "Every Book Is a Superpower",
+    "narration": "Moral of the Story: Reading, counting, and asking 'Why?' aren't boring chores—they're the real-life magic that turns every curious kid into a hero! — Mythra Kids Favourite · Book 2",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Stay curious, keep reading, and see you on the next jungle adventure!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Har Kitaab Ek Superpower Hai",
+    "narration": "Kahani Ki Seekh: Padhna, ginna aur 'Kyun?' poochna boring kaam nahi—ye woh asli jaadu hai jo har jigyasu bachhe ko hero bana deta hai! — Mythra Kids Favourite · Book 2",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Hamesha sawaal poocho, padhte raho, aur milte hain agle jungle adventure mein!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "हर किताब एक सुपरपावर है",
+    "narration": "कहानी की सीख: पढ़ना, गिनना और 'क्यों?' पूछना बोरिंग काम नहीं—यह वह असली जादू है जो हर जिज्ञासु बच्चे को हीरो बना देता है! — मिथ्रा किड्स फेवरेट · बुक 2",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "हमेशा जिज्ञासु रहो, पढ़ते रहो, और मिलते हैं अगले जंगल एडवेंचर में!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Каждая книга — это суперсила",
+    "narration": "Мораль сказки: чтение, счёт и вопрос «Почему?» — не скучная обязанность, а настоящее волшебство, которое делает каждого любознательного ребёнка героем! — Mythra Kids Favourite · Книга 2",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Будь любознательным, читай книги и до встречи в новом приключении!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Chaque Livre Est un Super-Pouvoir",
+    "narration": "Morale de l'histoire : lire, compter et demander « Pourquoi ? » ne sont pas des corvées — c'est la vraie magie qui transforme chaque enfant curieux en héros ! — Mythra Kids Favourite · Livre 2",
+    "dialogue": [
+     {
+      "speaker": "Chiku",
+      "text": "Reste curieux, continue de lire, et à bientôt pour la prochaine aventure !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "每一本书都是超能力",
+    "narration": "故事寓意：阅读、数数和爱问“为什么”绝不是无聊的任务——它们是真正的魔法，能把每个充满好奇心的孩子变成小英雄！—— Mythra 儿童最爱系列 · 第2册",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "保持好奇心，爱上阅读，我们下一次丛林大冒险再见！"
+     }
+    ]
+   }
+  }
+ ]
+}
