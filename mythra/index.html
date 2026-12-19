@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://iamanmolgupta.com/mythra/assets/hero_banner.webp" />
 <meta name="theme-color" content="#070b14" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230f172a%27/%3E%3Cpath d=%27M7 24V8l9 7 9-7v16%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="css/app.min.css" />
+<link rel="stylesheet" href="css/app.min.css?v=6" />
 </head>
 <body>
 <div class="bg-grid" aria-hidden="true"></div>
@@ -84,9 +84,11 @@
       </nav>
     </div>
 
-    <div class="nav-search">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      <input id="globalSearch" type="search" placeholder="Search comics, characters, stories..." aria-label="Search catalog" />
+    <div class="nav-search" id="navSearchWrap">
+      <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="globalSearch" type="text" placeholder="Search titles, characters, genres..." aria-label="Search catalog" autocomplete="off" />
+      <button type="button" class="search-clear-btn" id="globalSearchClear" aria-label="Clear search">&times;</button>
+      <div class="search-dropdown" id="globalSearchDropdown" role="listbox" aria-label="Search results"></div>
     </div>
 
     <div class="nav-right">
@@ -116,7 +118,12 @@
   </header>
 
   <div class="mobile-search-bar" id="mobileSearchBar">
-    <input id="mobileSearchInput" type="search" placeholder="Search comics, characters, stories..." aria-label="Search catalog" />
+    <div class="mobile-search-inner">
+      <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="mobileSearchInput" type="text" placeholder="Search titles, characters, genres..." aria-label="Search catalog" autocomplete="off" />
+      <button type="button" class="search-clear-btn" id="mobileSearchClear" aria-label="Clear search">&times;</button>
+      <div class="search-dropdown" id="mobileSearchDropdown" role="listbox" aria-label="Search results"></div>
+    </div>
   </div>
 
   <main class="main-wrap">
@@ -144,63 +151,10 @@
 
       <!-- SECTION 2: TRENDING GLOBAL RELEASES -->
       <div class="sec-head">
-        <div>
-          <h2 class="sec-title"><span aria-hidden="true">🔥</span> TRENDING GLOBAL RELEASES</h2>
-          <p class="sec-sub">Complete original 3D hardcover graphic novel — built from Prologue to Epilogue</p>
-        </div>
+        <h2 class="sec-title"><span aria-hidden="true">🔥</span> TRENDING GLOBAL RELEASES</h2>
         <button type="button" class="sec-link" data-view="explore">See All &rarr;</button>
       </div>
-      <div class="release-grid" id="homeGrid"></div>
-
-      <!-- SECTION 3: MEET THE CAST & STORY TIMELINE -->
-      <div class="sec-head" id="castSection">
-        <div>
-          <h2 class="sec-title"><span aria-hidden="true">🌟</span> MEET THE CAST &amp; STORY TIMELINE</h2>
-          <p class="sec-sub">Know every hero, villain, and story act before you flip Page 1 of Chrono Knight: Eclipse #1</p>
-        </div>
-        <button type="button" class="sec-link" id="btnJumpPrologue">Open Cast Guide (Page 1) &rarr;</button>
-      </div>
-      <div class="cast-grid" id="homeCastGrid"></div>
-      <div class="arc-grid" id="homeArcGrid"></div>
-
-      <!-- SECTION 4: MYTHRA ORIGINALS & 3D READING EXPERIENCE -->
-      <div class="sec-head">
-        <div>
-          <h2 class="sec-title"><span aria-hidden="true">⚡</span> MYTHRA ORIGINALS &amp; 3D BOOK EXPERIENCE</h2>
-          <p class="sec-sub">Designed to feel like holding a real physical collector's hardcover graphic novel</p>
-        </div>
-      </div>
-      <div class="experience-banner">
-        <div class="exp-grid">
-          <div class="exp-item">
-            <div class="exp-icon">📖</div>
-            <h3>Closed Hardcover to Open Spread</h3>
-            <p>Start with a closed 3D hardcover book on a dark walnut desk, then tap or drag the corner to open.</p>
-          </div>
-          <div class="exp-item">
-            <div class="exp-icon">✨</div>
-            <h3>Real Page-Curl Physics</h3>
-            <p>Smooth corner drag-to-flip curl with spine shadows, keyboard arrows, Auto-Flip, and Fullscreen mode.</p>
-          </div>
-          <div class="exp-item">
-            <div class="exp-icon">🔊</div>
-            <h3>Ambient Paper-Turn Audio</h3>
-            <p>Subtle procedural paper-turn audio synthesized in real time as you flip through every page.</p>
-          </div>
-          <div class="exp-item">
-            <div class="exp-icon">📱</div>
-            <h3>Desktop, Tablet &amp; Mobile Sync</h3>
-            <p>2-page hardcover spread on desktop &amp; tablet, crisp full-screen portrait flip on mobile, with saved progress.</p>
-          </div>
-        </div>
-        <div class="exp-cta-row">
-          <div>
-            <strong>Ready to start Chrono Knight: Eclipse — Issue #01?</strong>
-            <span>14 full pages · Cast Intro · Complete Story Arc · Collector's Back Cover</span>
-          </div>
-          <button type="button" class="btn-primary" id="expOpenBookBtn">OPEN 3D BOOK</button>
-        </div>
-      </div>
+      <div class="comic-grid home-poster-grid" id="homeGrid"></div>
     </section>
 
     <!-- BROWSE / EXPLORE VIEW -->
@@ -212,10 +166,17 @@
       <div class="genre-pills" id="genrePills">
         <button type="button" class="pill active" data-genre="All">All Stories</button>
         <button type="button" class="pill" data-genre="Sci-Fi">Sci-Fi</button>
+        <button type="button" class="pill" data-genre="Cyberpunk">Cyberpunk</button>
         <button type="button" class="pill" data-genre="Action">Action</button>
+        <button type="button" class="pill" data-genre="Suspense">Suspense</button>
         <button type="button" class="pill" data-genre="Originals">Originals</button>
       </div>
       <div class="filter-bar">
+        <div class="browse-search-wrap">
+          <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="browseSearchInput" type="text" placeholder="Search titles, characters, genres..." aria-label="Filter comics" autocomplete="off" />
+          <button type="button" class="search-clear-btn" id="browseSearchClear" aria-label="Clear search">&times;</button>
+        </div>
         <label class="filter-sel">Sort by:
           <select id="sortSelect">
             <option value="popular">Most Popular</option>
@@ -331,7 +292,7 @@
         </div>
         <div class="pub-stats">
           <div class="stat-box"><b>1</b><span>Complete Issue Live</span></div>
-          <div class="stat-box"><b>14</b><span>Hardcover Pages</span></div>
+          <div class="stat-box"><b>32</b><span>Hardcover Pages</span></div>
           <div class="stat-box"><b>4.9 ★</b><span>Reader Rating</span></div>
           <div class="stat-box"><b>PDF → 3D</b><span>Auto-Book Pipeline</span></div>
         </div>
@@ -454,7 +415,7 @@
     </div>
     <div class="hud-center">
       <div class="hud-page-label" id="readerPageLabel">CLOSED HARDCOVER &middot; 0%</div>
-      <input type="range" id="readerSlider" class="hud-slider" min="0" max="13" value="0" aria-label="Page Slider" />
+      <input type="range" id="readerSlider" class="hud-slider" min="0" max="31" value="0" aria-label="Page Slider" />
     </div>
     <div class="hud-right">
       <button type="button" class="hud-btn" id="btnAutoFlip">Auto-Flip (Off)</button>
@@ -481,6 +442,6 @@
 </section>
 
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="js/app.min.js"></script>
+<script src="js/app.min.js?v=6"></script>
 </body>
 </html>
