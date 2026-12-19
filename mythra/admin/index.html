@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex, nofollow" />
 <meta name="theme-color" content="#070b14" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230f172a%27/%3E%3Cpath d=%27M7 24V8l9 7 9-7v16%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="../css/app.min.css?v=8" />
+<link rel="stylesheet" href="../css/app.min.css?v=9" />
 </head>
 <body>
 <div class="bg-grid" aria-hidden="true"></div>
@@ -64,6 +64,16 @@
 
     <div class="admin-grid">
       <div>
+        <div class="edit-banner" id="editModeBanner" hidden>
+          <div class="edit-banner-text"><span class="edit-banner-kicker">&#9998; EDIT MODE</span><strong id="editModeTitle">Editing</strong><span id="editModeNote">PDF already saved (no need to re-upload). Drop a new PDF only if you want to replace the pages.</span></div>
+          <button type="button" class="btn-ghost" id="btnCancelEdit">Cancel Edit</button>
+        </div>
+        <div class="edit-savebar" id="editSaveBar" hidden>
+          <button type="button" class="btn-ghost" id="btnEditPreview">Test 3D Flipbook Preview</button>
+          <button type="button" class="btn-primary" id="btnEditSave" style="width:auto;padding:11px 20px;">Save Changes</button>
+          <button type="button" class="btn-ghost" id="btnEditGh">Publish Globally (GitHub)</button>
+          <button type="button" class="btn-ghost" id="btnEditCancel2">Cancel Edit</button>
+        </div>
         <div class="panel-card">
           <h2>1. Upload Comic PDF</h2>
           <p class="sub">100% automatic page extraction &amp; hardcover assembly right in your browser.</p>
@@ -112,15 +122,29 @@
             </div>
           </div>
           <div class="form-row-2">
-            <div class="field"><label for="fGenres">Genres (comma-separated)</label><input id="fGenres" type="text" value="Sci-Fi, Action" /></div>
             <div class="field"><label for="fRating">Rating (1&ndash;5)</label><input id="fRating" type="number" min="1" max="5" step="0.1" value="4.9" /></div>
+            <div class="field"><label for="fRating">Rating (1&ndash;5)</label><input id="fRating" type="number" min="1" max="5" step="0.1" value="4.9" /></div>
+          </div>
+          <div class="field">
+            <label>Category / Genres (pick one or more)</label>
+            <div class="pick-pills" id="genrePick" role="group" aria-label="Category / Genres"><button type="button" class="pick-pill" data-genre="Sci-Fi" aria-pressed="false">Sci-Fi</button><button type="button" class="pick-pill" data-genre="Action" aria-pressed="false">Action</button><button type="button" class="pick-pill" data-genre="Fantasy" aria-pressed="false">Fantasy</button><button type="button" class="pick-pill" data-genre="Magic" aria-pressed="false">Magic</button><button type="button" class="pick-pill" data-genre="Cyberpunk" aria-pressed="false">Cyberpunk</button><button type="button" class="pick-pill" data-genre="Suspense" aria-pressed="false">Suspense</button><button type="button" class="pick-pill" data-genre="Mystery" aria-pressed="false">Mystery</button><button type="button" class="pick-pill" data-genre="Horror" aria-pressed="false">Horror</button><button type="button" class="pick-pill" data-genre="Adventure" aria-pressed="false">Adventure</button><button type="button" class="pick-pill" data-genre="Romance" aria-pressed="false">Romance</button><button type="button" class="pick-pill" data-genre="Superhero" aria-pressed="false">Superhero</button><button type="button" class="pick-pill" data-genre="Historical" aria-pressed="false">Historical</button></div>
+            <input id="fCustomGenres" type="text" placeholder="Custom genre (optional, comma-separated)" aria-label="Custom genre (optional, comma-separated)" style="margin-top:10px;" />
+            <input id="fGenres" type="hidden" value="" />
+          </div>
+          <div class="field">
+            <label>Show In Sections (where this comic appears)</label>
+            <div class="pick-pills" id="sectionPick" role="group" aria-label="Show In Sections">
+              <button type="button" class="pick-pill sec-pill active" data-section="trending" aria-pressed="true">&#128293; Trending</button>
+              <button type="button" class="pick-pill sec-pill active" data-section="popular" aria-pressed="true">&#9889; Popular Today</button>
+              <button type="button" class="pick-pill sec-pill active" data-section="originals" aria-pressed="true">&#10024; Originals</button>
+              <button type="button" class="pick-pill sec-pill" data-section="featured" aria-pressed="false">&#127775; Hero Featured</button>
+              <button type="button" class="pick-pill sec-pill" data-section="new" aria-pressed="false">&#127381; New Releases</button>
+            </div>
+            <div class="field-hint">Tap to add or remove this comic from Home sections, the Trending tab and the Originals tab.</div>
           </div>
           <div class="form-row-2">
             <div class="field"><label for="fTags">Tags (comma-separated)</label><input id="fTags" type="text" placeholder="e.g. Sci-Fi, Cyberpunk, Action, Suspense" /></div>
-            <div class="field" style="display:flex;align-items:center;gap:10px;padding-top:22px;">
-              <input id="fFeatured" type="checkbox" style="width:18px;height:18px;accent-color:var(--cyan);" />
-              <label for="fFeatured" style="margin:0;cursor:pointer;">Set as Featured Hero Premiere</label>
-            </div>
+            <input id="fFeatured" type="checkbox" hidden />
           </div>
           <div class="field">
             <label for="fSynopsis">Synopsis / Story Brief</label>
@@ -142,7 +166,7 @@
       <div>
         <div class="panel-card">
           <h2>Published Catalog</h2>
-          <p class="sub">All built-in and custom PDF-assembled 3D books currently live in Mythra.</p>
+          <p class="sub">All built-in and custom PDF-assembled 3D books currently live in Mythra. Click <b>Edit</b> on any comic to change its genres, sections or details without re-uploading the PDF.</p>
           <div style="overflow-x:auto;">
             <table class="catalog-table">
               <thead><tr><th>Comic</th><th>Pages</th><th>Source</th><th style="text-align:right;">Action</th></tr></thead>
@@ -191,6 +215,6 @@
 </section>
 
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="../js/admin.min.js?v=8"></script>
+<script src="../js/admin.min.js?v=9"></script>
 </body>
 </html>
