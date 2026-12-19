@@ -2,3 +2,27 @@
 .detail-subtitle{font-size:15px;font-weight:600;color:var(--cyan);margin-top:6px;letter-spacing:0.01em}
 .field-hint{font-size:11.5px;color:var(--dim);margin-top:5px;line-height:1.45}
 .field textarea{resize:vertical;min-height:74px;line-height:1.5}
+.pick-pills{display:flex;flex-wrap:wrap;gap:8px}
+.pick-pill{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;font-size:12.5px;font-weight:700;background:#0f172a;border:1px solid rgba(148,163,184,0.28);color:#cbd5e1;cursor:pointer;transition:all 0.18s;line-height:1.2}
+.pick-pill:hover{border-color:rgba(34,211,238,0.6);color:#fff;background:#172033}
+.pick-pill.active{background:linear-gradient(95deg,rgba(6,182,212,0.28),rgba(139,92,246,0.3));border-color:var(--cyan);color:#fff;box-shadow:0 0 0 1px rgba(34,211,238,0.35),0 0 14px rgba(34,211,238,0.22)}
+.pick-pill.sec-pill.active{border-color:#a78bfa;box-shadow:0 0 0 1px rgba(139,92,246,0.45),0 0 14px rgba(139,92,246,0.28)}
+.edit-banner{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 16px;margin-bottom:14px;border-radius:14px;background:linear-gradient(95deg,rgba(34,211,238,0.12),rgba(139,92,246,0.16));border:1px solid rgba(34,211,238,0.45);box-shadow:0 0 22px rgba(34,211,238,0.12)}
+.edit-banner[hidden],.edit-savebar[hidden]{display:none !important}
+.edit-banner-text{display:flex;flex-direction:column;gap:3px;min-width:0}
+.edit-banner-kicker{font-size:10.5px;font-weight:800;letter-spacing:0.1em;color:var(--cyan)}
+.edit-banner-text strong{font-size:15px;color:#fff;word-break:break-word}
+.edit-banner-text span:last-child{font-size:12px;color:var(--muted)}
+.edit-savebar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 14px;margin-bottom:18px;border-radius:12px;background:rgba(13,19,34,0.85);border:1px solid var(--border)}
+.btn-edit{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 13px;border-radius:9px;font-size:12px;font-weight:700;background:rgba(34,211,238,0.12);border:1px solid rgba(34,211,238,0.4);color:#67e8f9;cursor:pointer;transition:all 0.2s}
+.btn-edit:hover{background:rgba(34,211,238,0.24);color:#fff}
+.catalog-badges{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.catalog-badges .badge{font-size:10px;padding:2px 7px}
+.catalog-actions{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.section-more-grid{margin-top:22px}
+.section-more-grid:empty{display:none}
+.badge.sec-badge{background:rgba(251,191,36,0.12);border-color:rgba(251,191,36,0.38);color:#fcd34d}
+.detail-genre-pill{cursor:pointer}
+@media (max-width:640px){.pick-pill{padding:7px 11px;font-size:12px}.catalog-actions{justify-content:flex-start}}
+[hidden]{display:none !important}
+#homePopularSection,#homeNewSection{margin-top:34px}
