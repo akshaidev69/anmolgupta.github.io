@@ -13,12 +13,21 @@
 <meta property="og:image" content="https://iamanmolgupta.com/mythra/assets/hero_banner.webp" />
 <meta name="theme-color" content="#070b14" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%230f172a%27/%3E%3Cpath d=%27M7 24V8l9 7 9-7v16%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%273%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="css/app.min.css?v=9" />
+<link rel="stylesheet" href="css/app.min.css?v=10" />
 </head>
 <body>
+<div id="mythraIntro" class="mx-intro" hidden aria-hidden="true">
+  <div class="mx-intro-glow"></div>
+  <div class="mx-intro-stage">
+    <div class="mx-intro-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19V5l8 6 8-6v14" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 19l8-5 8 5" stroke="#8b5cf6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div class="mx-intro-word"><span>M</span><span>Y</span><span>T</span><span>H</span><span>R</span><span>A</span><i class="mx-intro-sweep"></i></div>
+    <div class="mx-intro-sub">by Anmol Gupta</div>
+  </div>
+</div>
+<script>(function(){try{if(!sessionStorage.getItem("mythra_intro_seen")){var e=document.getElementById("mythraIntro");if(e){e.hidden=false;e.classList.add("play");}sessionStorage.setItem("mythra_intro_seen","1");}}catch(_){}})();</script>
 <div class="bg-grid" aria-hidden="true"></div>
 
-<section id="loginGate" aria-label="Member Sign In">
+<section id="loginGate" class="hidden" hidden aria-hidden="true" aria-label="Member Sign In" role="dialog" aria-modal="true">
   <div class="login-collage" aria-hidden="true">
     <img src="assets/ck_cover_front.webp" alt="" />
     <img src="assets/ck_p01.webp" alt="" />
@@ -29,6 +38,8 @@
   </div>
   <div class="login-vignette" aria-hidden="true"></div>
   <div class="login-card">
+    <button type="button" class="login-close" id="loginCloseBtn" aria-label="Close sign in">&times;</button>
+    <div class="login-gate-note" id="loginGateNote" hidden></div>
     <div class="login-brand-row">
       <div class="brand">
         <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 19V5l8 6 8-6v14" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 19l8-5 8 5" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -38,7 +49,7 @@
         </div>
       </div>
     </div>
-    <h1 class="login-title">Enter the Multiverse</h1>
+    <h2 class="login-title" id="loginTitle">Enter the Multiverse</h2>
     <p class="login-subtitle">Sign in or create a free reader account to unlock Mythra Originals, personal reading progress, and the 3D hardcover book reader.</p>
     <div class="login-tabs" role="tablist">
       <button type="button" class="login-tab active" id="tabSignin" role="tab">Sign In</button>
@@ -60,7 +71,7 @@
       </div>
       <button type="submit" class="btn-primary" id="authSubmitBtn">Sign In to Mythra</button>
     </form>
-    <p class="login-note">Member login is required to save your personal library, bookmarks, and 3D hardcover reading progress.</p>
+    <p class="login-note">Free account · saves your library, bookmarks, and 3D hardcover reading progress on this device.</p>
   </div>
 </section>
 
@@ -96,6 +107,7 @@
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
       </button>
       <button type="button" class="nav-badge-cta" id="navOriginalsPill" data-view="originals">FREE ACCESS</button>
+      <button type="button" class="nav-signin-btn" id="navSignInBtn">Sign In</button>
       <div class="user-menu-wrap">
         <button type="button" class="user-pill" id="userPillBtn" title="Account &amp; Profile" aria-haspopup="true" aria-expanded="false">
           <span class="user-avatar" id="userAvatar">AG</span>
@@ -129,24 +141,13 @@
   <main class="main-wrap">
     <!-- HOME VIEW -->
     <section id="view-home" class="view active">
-      <!-- SECTION 1: HERO BANNER -->
-      <div class="hero-card">
-        <img id="heroBannerImg" class="hero-bg" src="assets/hero_banner.webp" alt="Chrono Knight: Eclipse #1" />
-        <div class="hero-scrim"></div>
-        <div class="hero-content">
-          <div class="hero-kicker"><span class="dot"></span><span id="heroKickerText">ENTER THE MULTIVERSE · MYTHRA ORIGINALS PREMIERE</span></div>
-          <h1 class="hero-title" id="heroTitle">CHRONO KNIGHT: ECLIPSE #1</h1>
-          <div class="hero-badges" id="heroBadges"></div>
-          <p class="hero-desc" id="heroDesc"></p>
-          <div class="hero-actions">
-            <button type="button" class="btn-primary" id="heroReadBtn">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-              READ NOW
-            </button>
-            <button type="button" class="btn-ghost" id="heroAddBtn">+ ADD TO LIBRARY</button>
-            <div class="hero-rating" id="heroRating"></div>
-          </div>
-        </div>
+      <!-- SECTION 1: TOP-RATED HERO CAROUSEL -->
+      <div class="hero-card hero-carousel" id="heroCarousel" aria-roledescription="carousel" aria-label="Top rated comics">
+        <div class="hx-slides" id="heroSlides"></div>
+        <div class="hx-glow" aria-hidden="true"></div>
+        <button type="button" class="hx-arrow hx-prev" id="heroPrevBtn" aria-label="Previous featured comic">&lsaquo;</button>
+        <button type="button" class="hx-arrow hx-next" id="heroNextBtn" aria-label="Next featured comic">&rsaquo;</button>
+        <div class="hx-dots" id="heroDots" role="tablist" aria-label="Featured comics"></div>
       </div>
 
       <!-- SECTION 2: TRENDING GLOBAL RELEASES -->
@@ -466,6 +467,6 @@
 </section>
 
 <div id="toast" role="status" aria-live="polite"></div>
-<script src="js/app.min.js?v=9"></script>
+<script src="js/app.min.js?v=10"></script>
 </body>
 </html>
