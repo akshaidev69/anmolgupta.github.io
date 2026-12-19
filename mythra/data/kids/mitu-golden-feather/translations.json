@@ -1,0 +1,1391 @@
+{
+ "id": "mitu-golden-feather",
+ "section": "kids",
+ "moral": "Good Manners & Honesty / Sanskar",
+ "languages": [
+  "en",
+  "hinglish",
+  "hi",
+  "ru",
+  "fr",
+  "zh"
+ ],
+ "meta": {
+  "en": {
+   "title": "Mitu & The Golden Feather",
+   "subtitle": "A Monsoon Tale of Good Manners, Honesty & Sharing",
+   "synopsis": "When vanity-loving baby peacock Mitu finds a magical Golden Berry Feather before the Monsoon Dance Festival, he hides it and fibs to his best friend Cheeku. As rain pours down, Mitu discovers that selfishness dims the magic—while 'Sorry', 'Thank you', honesty, and sharing make you shine brighter than a rainbow!"
+  },
+  "hinglish": {
+   "title": "Mitu aur Sunehra Pankh",
+   "subtitle": "Achhe Sanskar, Sachai aur Sharing ki Monsoon Kahani",
+   "synopsis": "Jab cute baby peacock Mitu ko Monsoon Dance Festival se pehle ek jaadui Golden Berry Feather milta hai, toh woh use chhupa leta hai aur apne best friend Cheeku se jhooth bol deta hai. Baarish aane par Mitu seekhta hai ki selfish banne se jaadu bujh jaata hai—par 'Sorry', 'Thank you', sachai aur sharing se dil rainbow se bhi zyada chamakta hai!"
+  },
+  "hi": {
+   "title": "मीटू और सुनहरा पंख",
+   "subtitle": "अच्छे संस्कार, सच्चाई और मिल-बांटने की मानसून कहानी",
+   "synopsis": "जब प्यारे नन्हे मोर मीटू को मानसून डांस फेस्टिवल से पहले एक जादुई सुनहरा पंख मिलता है, तो वह उसे छिपाकर अपने दोस्त चीकू से झूठ बोल देता है। बारिश आने पर मीटू सीखता है कि स्वार्थ से जादू फीका पड़ जाता है, जबकि 'सॉरी', 'थैंक यू', सच्चाई और मिल-बांटने से दिल इंद्रधनुष से भी ज़्यादा चमकता है!"
+  },
+  "ru": {
+   "title": "Миту и Золотое Перо",
+   "subtitle": "Муссонная сказка о вежливости, честности и доброте",
+   "synopsis": "Когда озорной павлинёнок Миту находит волшебное Золотое Перо перед Праздником Муссонных Танцев, он прячет его и говорит неправду другу Чику. Под ливнем Миту понимает: жадность гасит волшебство, а слова «Извини», «Спасибо», честность и щедрость заставляют сиять ярче радуги!"
+  },
+  "fr": {
+   "title": "Mitu et la Plume d'Or",
+   "subtitle": "Un conte de mousson sur la politesse, l'honnêteté et le partage",
+   "synopsis": "Quand Mitu, le petit paon coquet, trouve une Plume d'Or magique avant le Festival de la Mousson, il la cache et ment à son meilleur ami Cheeku. Sous la pluie, Mitu découvre que l'égoïsme éteint la magie, tandis que « Pardon », « Merci », la vérité et le partage font briller plus fort qu'un arc-en-ciel !"
+  },
+  "zh": {
+   "title": "米图与金色羽毛",
+   "subtitle": "关于礼貌、诚实与分享的雨季童话",
+   "synopsis": "爱美的小孔雀米图在雨季舞蹈节前捡到了一根会发光的金色浆果羽毛，他偷偷藏了起来，还对好朋友奇库撒了谎。大雨来临时，米图终于明白：自私会让魔法熄灭，而真诚地说“对不起”“谢谢”、守信用和乐于分享，才会让心灵比彩虹更闪耀！"
+  }
+ },
+ "pages": [
+  {
+   "index": 0,
+   "art": "assets/kids/mitu-golden-feather/00_cover.webp",
+   "en": {
+    "title": "Mitu & The Golden Feather",
+    "narration": "A Mythra Kids Favourite — Good Manners, Honesty & Sharing (Sanskar)",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Ooh! Look how shiny my feathers look today!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Mitu aur Sunehra Pankh",
+    "narration": "Mythra Kids Favourite — Achhe Sanskar, Sachai aur Sharing",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Waah! Aaj mere pankh kitne chamak rahe hain!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मीटू और सुनहरा पंख",
+    "narration": "मिथ्रा किड्स फेवरेट — अच्छे संस्कार, सच्चाई और मिल-बांटना",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "वाह! आज मेरे पंख कितने चमक रहे हैं!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Миту и Золотое Перо",
+    "narration": "Любимая книга Mythra для детей — Вежливость, честность и доброта",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Ого! Как красиво блестят сегодня мои пёрышки!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Mitu et la Plume d'Or",
+    "narration": "Favori des enfants Mythra — Politesse, honnêteté et partage",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Oh ! Regardez comme mes plumes brillent aujourd'hui !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "米图与金色羽毛",
+    "narration": "Mythra 儿童最爱 — 好礼貌、诚实与分享",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "哇！今天我的羽毛闪闪发亮呢！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 1,
+   "art": "assets/kids/mitu-golden-feather/01_page.webp",
+   "en": {
+    "title": "Mirror, Mirror, Lotus Pond!",
+    "narration": "Every sunny morning, little Mitu tiptoed to the lotus pond to admire his turquoise feathers and his bouncy three-plume crest.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Boing-boing! Who is the shiniest baby peacock in the whole jungle? Me!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Sheesha, Sheesha, Lotus Pond!",
+    "narration": "Har subah nanha Mitu lotus pond ke paas jaakar apne chamakdaar neele pankh aur uchhalti hui kalgi dekhta tha.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Boing-boing! Poore jungle ka sabse chamakdaar baby peacock kaun hai? Main!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "आईना, आईना, कमल का तालाब!",
+    "narration": "हर सुहानी सुबह नन्हा मीटू कमल के तालाब पर जाकर अपने चमकीले पंख और उछलती कलगी निहारता था।",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "बोइंग-बोइंग! पूरे जंगल का सबसे चमकीला नन्हा मोर कौन है? मैं!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Зеркальце-пруд с лотосами!",
+    "narration": "Каждое солнечное утро малыш Миту подбегал к пруду с лотосами, чтобы полюбоваться своими бирюзовыми пёрышками и смешным хохолком.",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Прыг-скок! Кто самый блестящий павлинёнок в джунглях? Конечно я!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Miroir, miroir, joli étang !",
+    "narration": "Chaque matin ensoleillé, le petit Mitu courait à l'étang aux lotus pour admirer ses plumes turquoise et sa petite huppe bondissante.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Boing-boing ! Qui est le plus brillant des petits paons de la jungle ? C'est moi !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "镜子呀镜子，荷花池塘！",
+    "narration": "每个阳光明媚的清晨，小米图都会踮着脚来到荷花池边，照着水面欣赏自己碧绿的羽毛和一蹦一跳的小羽冠。",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "蹦呀蹦！全森林最闪亮的小孔雀是谁？当然是我啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "art": "assets/kids/mitu-golden-feather/02_page.webp",
+   "en": {
+    "title": "Sweet Berries & Forgotten Manners",
+    "narration": "Cheeku the spotted fawn and kind Dadi Squirrel brought fresh purple berries. Mitu was so busy staring at his reflection that he forgot to say 'Thank you!'",
+    "dialogue": [
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "Good morning, Mitu dear! Here is a sweet berry for you."
+     },
+     {
+      "speaker": "Mitu",
+      "text": "Mmm, drop it here, Dadi—don't make ripples in my mirror!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Meethe Berries aur Bhoole Sanskar",
+    "narration": "Cheeku aur pyaari Dadi Squirrel taaze purple berries lekar aayin. Mitu apne reflection mein itna khoya tha ki 'Thank you' bolna hi bhool gaya!",
+    "dialogue": [
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "Good morning, pyaare Mitu! Yeh meetha berry tumhare liye hai."
+     },
+     {
+      "speaker": "Mitu",
+      "text": "Haan yahin rakh do Dadi—mere paani ke sheeshe mein lehren mat banao!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मीठे जामुन और भूले संस्कार",
+    "narration": "चीकू और प्यारी दादी गिलहरी ताज़े जामुन लेकर आईं। मीटू अपनी परछाईं में इतना खोया था कि 'थैंक यू' कहना ही भूल गया!",
+    "dialogue": [
+     {
+      "speaker": "दादी गिलहरी",
+      "text": "सुप्रभात प्यारे मीटू! यह मीठा जामुन तुम्हारे लिए है।"
+     },
+     {
+      "speaker": "मीटू",
+      "text": "यहीं रख दो दादी—मेरे पानी के आईने को मत हिलाओ!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Сладкие ягоды и забытая вежливость",
+    "narration": "Оленёнок Чику и добрая бабушка Белка принесли свежие ягоды. Миту так залюбовался собой, что совсем забыл сказать «Спасибо!»",
+    "dialogue": [
+     {
+      "speaker": "Бабушка Белка",
+      "text": "Доброе утро, Миту! Вот тебе сладкая ягодка."
+     },
+     {
+      "speaker": "Миту",
+      "text": "Положи сюда, бабушка, только не мути моё зеркало!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Baies sucrées et politesse oubliée",
+    "narration": "Cheeku le petit faon et la douce Mamie Écureuil apportèrent des baies juteuses. Trop occupé à s'admirer, Mitu oublia de dire « Merci ! »",
+    "dialogue": [
+     {
+      "speaker": "Mamie Écureuil",
+      "text": "Bonjour, cher Mitu ! Voici une baie sucrée pour toi."
+     },
+     {
+      "speaker": "Mitu",
+      "text": "Pose-la là, Mamie, ne fais pas de vagues dans mon miroir !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "甜甜的浆果与忘记的礼貌",
+    "narration": "小梅花鹿奇库和慈祥的松鼠奶奶送来了新鲜的紫浆果。米图只顾着照水面，连一句“谢谢”都忘了说！",
+    "dialogue": [
+     {
+      "speaker": "松鼠奶奶",
+      "text": "早上好呀，小米图！这颗甜甜的浆果送给你。"
+     },
+     {
+      "speaker": "米图",
+      "text": "放这儿就行，奶奶——别把我的水面镜子弄皱啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "art": "assets/kids/mitu-golden-feather/03_page.webp",
+   "en": {
+    "title": "The Monsoon Dance Festival",
+    "narration": "The jungle clearing sparkled with marigold garlands and firefly lanterns! Everyone was practicing together for the grand Monsoon Dance Trophy.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "I want to win that shiny lotus trophy ALL by myself!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Monsoon Dance Festival",
+    "narration": "Jungle ka maidaan gende ke phoolon aur jugnu lanterns se saja tha! Sab milkar grand Monsoon Dance Trophy ke liye practice kar rahe the.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Mujhe woh chamakdaar lotus trophy bas AKELE jeetni hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "मानसून डांस फेस्टिवल",
+    "narration": "जंगल का मैदान गेंदे की मालाओं और जुगनू की लालटेनों से सजा था! सब मिलकर मानसून डांस ट्रॉफी के लिए अभ्यास कर रहे थे।",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "मुझे वह चमकती कमल ट्रॉफी बस अकेले जीतनी है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Праздник Муссонных Танцев",
+    "narration": "Поляна сияла гирляндами бархатцев и фонариками светлячков! Все зверята вместе репетировали танец ради кубка Лотоса.",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Я хочу выиграть этот блестящий кубок ОДИН!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le Festival de Danse de la Mousson",
+    "narration": "La clairière brillait de guirlandes de soucis et de lanternes de lucioles ! Tous les amis s'entraînaient ensemble pour le trophée du Lotus.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Je veux gagner ce trophée brillant TOUT SEUL !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "雨季舞蹈节",
+    "narration": "森林空地挂满了万寿菊花环和萤火虫灯笼！大家正一起排练，期待赢得闪亮的莲花奖杯。",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "我要一个人把那座闪亮的莲花奖杯赢回家！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "art": "assets/kids/mitu-golden-feather/04_page.webp",
+   "en": {
+    "title": "A Golden Surprise!",
+    "narration": "Beside a mossy banyan root, Mitu gasped! Resting on a fern was a magical Golden Berry Feather glowing with rainbow sparks.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Whoa! A real Golden Berry Feather! With this, I'll be the brightest star!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Ek Sunehra Surprise!",
+    "narration": "Bargad ki jad ke paas Mitu chaunk gaya! Ek patte par jaadui Golden Berry Feather chamak raha tha, jismein rainbow ki chingariyan thin.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Waah! Asli Golden Berry Feather! Iske saath toh main sabse bada star ban jaunga!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "एक सुनहरा अचंभा!",
+    "narration": "बरगद की जड़ के पास मीटू चौंक उठा! एक पत्ते पर जादुई सुनहरा पंख रखा था, जिससे इंद्रधनुषी चिंगारियाँ निकल रही थीं।",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "वाह! असली सुनहरा पंख! इसके साथ तो मैं सबसे बड़ा सितारा बन जाऊँगा!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Золотой сюрприз!",
+    "narration": "У корней старого баньяна Миту ахнул! На листе папоротника лежало волшебное Золотое Перо, искрящееся всеми цветами радуги.",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Ух ты! Настоящее Золотое Перо! С ним я стану главной звездой!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Une surprise dorée !",
+    "narration": "Près d'une racine de banian, Mitu resta bouche bée ! Posée sur une fougère, une Plume d'Or magique étincelait de mille feux.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Ouah ! Une vraie Plume d'Or ! Avec ça, je serai la plus grande star !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "金色的惊喜！",
+    "narration": "在长满青苔的榕树根旁，米图惊呼出声！一片蕨叶上静静躺着一根散发着彩虹星光的金色浆果羽毛。",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "哇！真正的金色浆果羽毛！有了它，我就是最耀眼的明星！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "art": "assets/kids/mitu-golden-feather/05_page.webp",
+   "en": {
+    "title": "Mine, All Mine!",
+    "narration": "Instead of telling his friends, Mitu tiptoed behind a giant fern and tucked the feather into his tail. Strange—its golden glow flickered slightly dimmer!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Shhh! Nobody needs to know. It's mine, all mine!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Bas Mera, Sirf Mera!",
+    "narration": "Doston ko batane ke bajaye, Mitu bade patte ke peeche chhup gaya aur pankh apni poonch mein chhupa liya. Ajeeb baat—uski chamak thodi kam ho gayi!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Shhh! Kisi ko batane ki zaroorat nahi. Yeh bas mera hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बस मेरा, सिर्फ़ मेरा!",
+    "narration": "दोस्तों को बताने के बजाय मीटू बड़े पत्ते के पीछे छिप गया और पंख को अपनी पूँछ में छिपा लिया। अजीब बात—उसकी चमक थोड़ी कम हो गई!",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "श्श्श! किसी को बताने की ज़रूरत नहीं। यह सिर्फ़ मेरा है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Моё и только моё!",
+    "narration": "Вместо того чтобы позвать друзей, Миту спрятался за папоротником и сунул перо в свой хвост. Странно — его сияние чуть померкло!",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Тсс! Никому не скажу. Оно моё, только моё!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "À moi, rien qu'à moi !",
+    "narration": "Au lieu d'appeler ses amis, Mitu se cacha derrière une fougère et glissa la plume dans sa queue. Bizarre : son éclat faiblit un peu !",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Chut ! Personne n'a besoin de savoir. Elle est à moi tout seul !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "都是我的，只属于我！",
+    "narration": "米图没有告诉朋友，而是偷偷躲到大蕨叶后面，把羽毛藏进自己的尾巴里。奇怪——羽毛的金光微微暗了一点！",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "嘘！谁也不用知道。它是我一个人的！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "art": "assets/kids/mitu-golden-feather/06_page.webp",
+   "en": {
+    "title": "A Little White Fib",
+    "narration": "Cheeku spotted a sparkle peeking out and trotted over. Mitu hid his tail behind a banana leaf and told a fib—and the feather dimmed even more!",
+    "dialogue": [
+     {
+      "speaker": "Cheeku",
+      "text": "Hey Mitu! What's that pretty golden light behind you?"
+     },
+     {
+      "speaker": "Mitu",
+      "text": "G-golden light? Nope! Nothing at all—just a sleepy firefly!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Ek Chhota Sa Jhooth",
+    "narration": "Cheeku ne halki si chamak dekhi aur bhaag kar aaya. Mitu ne kele ke patte ke peeche pankh chhupa kar jhooth bol diya—aur pankh aur feeka pad gaya!",
+    "dialogue": [
+     {
+      "speaker": "Cheeku",
+      "text": "Arre Mitu! Tumhare peeche woh pyaari golden light kya hai?"
+     },
+     {
+      "speaker": "Mitu",
+      "text": "G-golden light? Nahi toh! Kuch nahi—bas koi jugnu hoga!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "एक छोटा सा झूठ",
+    "narration": "चीकू ने हल्की सी चमक देखी और दौड़ा आया। मीटू ने केले के पत्ते के पीछे पूँछ छिपाकर झूठ बोल दिया—और पंख की रोशनी और कम हो गई!",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "अरे मीटू! तुम्हारे पीछे वह प्यारी सुनहरी रोशनी क्या है?"
+     },
+     {
+      "speaker": "मीटू",
+      "text": "सु-सुनहरी रोशनी? नहीं तो! कुछ नहीं—बस कोई जुगनू होगा!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Маленькая неправда",
+    "narration": "Чику заметил блеск и радостно подбежал. Миту спрятал хвост за банановым листом и соврал — и перо потускнело ещё сильнее!",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Привет, Миту! Что это за красивый золотой огонёк у тебя за спиной?"
+     },
+     {
+      "speaker": "Миту",
+      "text": "О-огонёк? Да ничего! Просто сонный светлячок!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Un petit mensonge",
+    "narration": "Cheeku aperçut une lueur et accourut. Mitu cacha sa queue derrière une feuille de bananier et mentit — aussitôt, la plume pâlit encore !",
+    "dialogue": [
+     {
+      "speaker": "Cheeku",
+      "text": "Coucou Mitu ! Quelle est cette jolie lumière dorée derrière toi ?"
+     },
+     {
+      "speaker": "Mitu",
+      "text": "U-une lumière ? Mais non ! Rien du tout, juste une luciole !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "一个小小的谎言",
+    "narration": "奇库看到一闪一闪的光，开心地跑了过来。米图赶紧把尾巴藏在芭蕉叶后面撒了个谎——羽毛的光立刻变得更暗了！",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "嗨，米图！你身后那道漂亮的金光是什么呀？"
+     },
+     {
+      "speaker": "米图",
+      "text": "金、金光？没有呀！什么也没有——只是一只打瞌睡的萤火虫！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "art": "assets/kids/mitu-golden-feather/07_page.webp",
+   "en": {
+    "title": "Rumble in the Clouds!",
+    "narration": "WHOOSH! Suddenly, plump purple monsoon clouds rolled across the sky. Cool wind swirled the leaves, and plip-plop went the first silver raindrops!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Eeek! Rain! My fabulous feathers must NOT get wet!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Baadalon ki Gadgadahat!",
+    "narration": "WHOOSH! Achanak aasmaan mein gehre monsoon baadal chha gaye. Thandi hawa chali aur tip-tip pehli baarish ki boondein girne lagin!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Arey baap re! Baarish! Mere sundar pankh bilkul geele nahi hone chahiye!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बादलों की गड़गड़ाहट!",
+    "narration": "सूँ-सूँ! अचानक आसमान में गहरे मानसूनी बादल छा गए। ठंडी हवा चली और टिप-टिप पहली बारिश की बूँदें गिरने लगीं!",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "अरे बाप रे! बारिश! मेरे सुंदर पंख बिल्कुल गीले नहीं होने चाहिए!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Гром в облаках!",
+    "narration": "ВЖУХ! Вдруг набежали пушистые фиолетовые тучи. Ветер закружил листья, и кап-кап — упали первые серебряные капли дождя!",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Ой! Дождь! Мои чудесные пёрышки ни за что не должны намокнуть!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Grondement dans les nuages !",
+    "narration": "VROUM ! Soudain, de gros nuages violets couvrirent le ciel. Le vent fit danser les feuilles, et plic-ploc tombèrent les premières gouttes !",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Aïe ! La pluie ! Mes magnifiques plumes ne doivent surtout pas être mouillées !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "乌云轰隆隆！",
+    "narration": "呼——！忽然，厚厚的紫色雨云滚滚而来。凉风卷起树叶，滴答、滴答，第一批银色雨点落了下来！",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "哎呀！下雨了！我漂亮的羽毛可千万不能淋湿！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "art": "assets/kids/mitu-golden-feather/08_page.webp",
+   "en": {
+    "title": "The Hollow Banyan Shelter",
+    "narration": "Mitu zoomed into a cozy, dry hollow inside the old banyan tree. Outside in the pouring rain, Cheeku and Dadi Squirrel shivered hopefully.",
+    "dialogue": [
+     {
+      "speaker": "Cheeku",
+      "text": "Brrr! Mitu, please, may we share your shelter until the rain stops?"
+     },
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "My little acorn basket is getting soaked, dear!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Bargad ka Sookha Ghar",
+    "narration": "Mitu bhaag kar purane bargad ke sookhe hollow mein ghus gaya. Baahar tez baarish mein Cheeku aur Dadi Squirrel thand se kaamp rahe the.",
+    "dialogue": [
+     {
+      "speaker": "Cheeku",
+      "text": "Brrr! Mitu, please, kya hum bhi baarish rukne tak andar aa sakte hain?"
+     },
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "Beta, meri chhoti si tokri bhi poori bheeg rahi hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बरगद का सूखा आश्रय",
+    "narration": "मीटू दौड़कर पुराने बरगद के सूखे खोखल में घुस गया। बाहर तेज़ बारिश में चीकू और दादी गिलहरी ठंड से काँप रहे थे।",
+    "dialogue": [
+     {
+      "speaker": "चीकू",
+      "text": "थ-ठंड लग रही है! मीटू, प्लीज़, क्या हम भी बारिश रुकने तक अंदर आ सकते हैं?"
+     },
+     {
+      "speaker": "दादी गिलहरी",
+      "text": "बेटा, मेरी छोटी सी टोकरी भी पूरी भीग रही है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Уютное дупло баньяна",
+    "narration": "Миту юркнул в сухое дупло старого баньяна. А снаружи под сильным ливнем дрожали Чику и бабушка Белка.",
+    "dialogue": [
+     {
+      "speaker": "Чику",
+      "text": "Бррр! Миту, пожалуйста, пусти нас переждать дождь!"
+     },
+     {
+      "speaker": "Бабушка Белка",
+      "text": "Моя корзинка совсем промокла, милый!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "L'abri du vieux banian",
+    "narration": "Mitu fila dans le creux bien sec du vieux banian. Dehors, sous l'averse, Cheeku et Mamie Écureuil grelottaient.",
+    "dialogue": [
+     {
+      "speaker": "Cheeku",
+      "text": "Brrr ! Mitu, s'il te plaît, peux-tu partager ton abri avec nous ?"
+     },
+     {
+      "speaker": "Mamie Écureuil",
+      "text": "Mon petit panier est tout trempé, mon trésor !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "榕树洞避雨处",
+    "narration": "米图一溜烟钻进老榕树干爽暖和的树洞里。树洞外的大雨中，奇库和松鼠奶奶冻得直发抖。",
+    "dialogue": [
+     {
+      "speaker": "奇库",
+      "text": "好冷呀！米图，求求你，能让我们一起躲会儿雨吗？"
+     },
+     {
+      "speaker": "松鼠奶奶",
+      "text": "好孩子，奶奶的小橡果篮子都淋湿啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "art": "assets/kids/mitu-golden-feather/09_page.webp",
+   "en": {
+    "title": "No Room for Sharing",
+    "narration": "Mitu spread his wings to block the doorway. Cheeku's ears drooped sadly. Instantly—POOF!—the Golden Feather went completely cold, dull, and gray!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "No way! You're dripping wet—you'll ruin my fancy dance feathers!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Sharing ke Liye Jagah Nahi",
+    "narration": "Mitu ne pankh faila kar raasta rok diya. Cheeku udaas ho gaya. Usi pal—POOF!—Golden Feather ki saari chamak bujh gayi aur woh bilkul feeka gray ho gaya!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Bilkul nahi! Tum sab geele ho—mere fancy dance feathers kharab ho jayenge!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बाँटने की कोई जगह नहीं",
+    "narration": "मीटू ने पंख फैलाकर रास्ता रोक दिया। चीकू के कान उदासी से झुक गए। उसी पल—फुस्स!—सुनहरे पंख की सारी चमक बुझ गई और वह बेजान स्लेटी हो गया!",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "बिल्कुल नहीं! तुम सब गीले हो—मेरे सुंदर नाचने वाले पंख खराब हो जाएँगे!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Нет места для друзей",
+    "narration": "Миту расправил крылышки и загородил вход. Ушки Чику грустно опустились. И тут же — ПШИК! — Золотое Перо стало холодным и серым!",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Ни за что! Вы все мокрые — испортите мои нарядные пёрышки!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Pas de place pour partager",
+    "narration": "Mitu écarta les ailes pour bloquer l'entrée. Cheeku baissa tristement les oreilles. Aussitôt — POUF ! — la Plume d'Or devint terne et grise !",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Pas question ! Vous êtes trempés, vous allez abîmer mes belles plumes !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "不肯分享的树洞",
+    "narration": "米图张开翅膀挡住了洞口。奇库的耳朵伤心地耷拉下来。就在那一瞬间——噗！——金色羽毛彻底熄灭，变成了暗淡的灰色！",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "不行！你们浑身湿漉漉的，会弄脏我漂亮的舞蹈羽毛的！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "art": "assets/kids/mitu-golden-feather/10_page.webp",
+   "en": {
+    "title": "The Dimmed Feather",
+    "narration": "Alone in the dry hollow, Mitu stared at the dull gray feather. Outside, Dadi Squirrel gently wrapped her own green shawl around shivering Cheeku. Mitu's heart ached.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Oh no... My feather lost its glow. Look how kind Dadi is—even in the rain!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Bujha Hua Pankh",
+    "narration": "Sookhe hollow mein akela baitha Mitu feeke gray pankh ko dekhta raha. Baahar Dadi Squirrel apni shawl thithurte Cheeku ko odha rahi thin. Mitu ko apni galti samajh aayi.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Oh no... Mere pankh ki chamak chali gayi. Dekho Dadi baarish mein bhi kitni dayalu hain!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "फीका पड़ा पंख",
+    "narration": "सूखे खोखल में अकेला बैठा मीटू बेजान स्लेटी पंख को देखता रहा। बाहर दादी गिलहरी अपनी शॉल काँपते चीकू को ओढ़ा रही थीं। मीटू का दिल भर आया।",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "अरे नहीं... मेरे पंख की चमक चली गई। देखो दादी बारिश में भी कितनी दयालु हैं!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Потухшее перо",
+    "narration": "Оставшись один, Миту смотрел на тусклое серое перо. А снаружи бабушка Белка нежно укрыла дрожащего Чику своим зелёным платком. Сердце Миту сжалось.",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Ой нет... Перо совсем погасло. А бабушка такая добрая даже под дождём!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La plume éteinte",
+    "narration": "Tout seul au sec, Mitu regardait la plume grise. Dehors, Mamie Écureuil enveloppait doucement Cheeku de son propre châle. Le cœur de Mitu se serra.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Oh non... Ma plume ne brille plus. Et regarde comme Mamie est gentille sous la pluie !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "黯淡的羽毛",
+    "narration": "独自待在干爽树洞里的米图望着灰暗的羽毛。树洞外，松鼠奶奶正温柔地把自己的绿披肩裹在发抖的奇库身上。米图心里酸酸的。",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "糟糕……羽毛不发光了。你看，松鼠奶奶在雨里也那么善良！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "art": "assets/kids/mitu-golden-feather/11_page.webp",
+   "en": {
+    "title": "The Bravest Word: Sorry!",
+    "narration": "Mitu grabbed a giant leaf umbrella and ran right out into the rain! He bowed his head and told the whole truth. PING! A bright golden spark jumped back onto the feather!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "I'm so sorry, Cheeku and Dadi! I fibbed about the feather and I was selfish. Please forgive me!"
+     },
+     {
+      "speaker": "Cheeku",
+      "text": "Thank you for telling the truth, Mitu! Look—it's glowing again!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Sabse Bahadur Shabd: Sorry!",
+    "narration": "Mitu ne bada sa patta chhatri banaya aur baarish mein daud pada! Usne sar jhuka kar poora sach bataya. PING! Pankh par fir se sunehri chingari chamak uthi!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Mujhe maaf kar do, Cheeku aur Dadi! Maine pankh ke baare mein jhooth bola aur selfish bana. I am really sorry!"
+     },
+     {
+      "speaker": "Cheeku",
+      "text": "Sach bolne ke liye thank you, Mitu! Dekho—pankh fir se chamak raha hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सबसे बहादुर शब्द: सॉरी!",
+    "narration": "मीटू ने बड़ा सा पत्ता छाते की तरह उठाया और बारिश में दौड़ पड़ा! उसने सिर झुकाकर पूरा सच बताया। टिंग! पंख पर फिर से सुनहरी चिंगारी चमक उठी!",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "मुझे माफ़ कर दो, चीकू और दादी! मैंने पंख के बारे में झूठ बोला और स्वार्थी बना। आई एम सॉरी!"
+     },
+     {
+      "speaker": "चीकू",
+      "text": "सच बोलने के लिए थैंक यू, मीटू! देखो—पंख फिर से चमकने लगा!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Самое смелое слово — «Извини!»",
+    "narration": "Миту схватил огромный лист-зонтик и выбежал под дождь! Он поклонился и рассказал всю правду. ДЗИНЬ! На пере снова вспыхнула золотая искра!",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Простите меня, Чику и бабушка! Я соврал про перо и пожадничал. Извините!"
+     },
+     {
+      "speaker": "Чику",
+      "text": "Спасибо за честность, Миту! Смотри — оно снова сияет!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le mot le plus courageux : Pardon !",
+    "narration": "Mitu attrapa une grande feuille-parapluie et courut sous la pluie ! Il baissa la tête et dit toute la vérité. TING ! Une étincelle d'or jaillit sur la plume !",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Je suis désolé, Cheeku et Mamie ! J'ai menti pour la plume et j'ai été égoïste. Pardon !"
+     },
+     {
+      "speaker": "Cheeku",
+      "text": "Merci d'avoir dit la vérité, Mitu ! Regarde, elle brille à nouveau !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "最勇敢的词：对不起！",
+    "narration": "米图举起一片大大的荷叶伞冲进雨里！他低下头，诚实地说出了全部真相。叮！一颗明亮的金星立刻在羽毛上重新点亮！",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "对不起，奇库，松鼠奶奶！我藏了羽毛还撒了谎，太自私了，请原谅我！"
+     },
+     {
+      "speaker": "奇库",
+      "text": "谢谢你说出真话，米图！快看——它又发光啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "art": "assets/kids/mitu-golden-feather/12_page.webp",
+   "en": {
+    "title": "Come In, Friends!",
+    "narration": "Mitu happily shared the driest spot in the hollow, patted Cheeku's ears dry, and thanked Dadi for her berries earlier. The Golden Feather blazed like a warm lantern!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Please sit right here, Dadi! And thank you so much for those sweet berries this morning!"
+     },
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "Oh, what lovely manners, Mitu! You make this hollow so warm!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Andar Aao, Dosto!",
+    "narration": "Mitu ne khushi-khushi sabse sookhi jagah share ki, Cheeku ke kaan ponchhe, aur subah ke berries ke liye Dadi ko thank you bola. Golden Feather laltain jaisa chamak utha!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Please yahin baithiye, Dadi! Aur subah ke meethe berries ke liye bahut-bahut thank you!"
+     },
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "Kitne pyaare sanskar hain, Mitu! Tumne is jagah ko kitna khushnuma bana diya!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अंदर आओ, दोस्तों!",
+    "narration": "मीटू ने खुशी-खुशी सबसे सूखी जगह बाँटी, चीकू के कान पोंछे, और सुबह के जामुन के लिए दादी को धन्यवाद कहा। सुनहरा पंख गर्म लालटेन की तरह दमक उठा!",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "प्लीज़ यहीं बैठिए, दादी! और सुबह के मीठे जामुन के लिए बहुत-बहुत थैंक यू!"
+     },
+     {
+      "speaker": "दादी गिलहरी",
+      "text": "कितने प्यारे संस्कार हैं, मीटू! तुमने इस खोखल को रोशन कर दिया!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Заходите, друзья!",
+    "narration": "Миту радостно уступил самое сухое место, вытер ушки Чику и поблагодарил бабушку за утренние ягоды. Золотое Перо засияло, словно тёплый фонарь!",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Садитесь сюда, пожалуйста, бабушка! И большое спасибо за сладкие ягоды утром!"
+     },
+     {
+      "speaker": "Бабушка Белка",
+      "text": "Какие чудесные манеры, Миту! С тобой здесь так тепло!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Entrez vite, les amis !",
+    "narration": "Mitu partagea la place la plus sèche, sécha les oreilles de Cheeku et remercia Mamie pour ses baies. La Plume d'Or brilla comme une lanterne chaleureuse !",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Assieds-toi ici, s'il te plaît, Mamie ! Et merci beaucoup pour tes délicieuses baies !"
+     },
+     {
+      "speaker": "Mamie Écureuil",
+      "text": "Quelles jolies manières, Mitu ! Tu rends cet abri si chaleureux !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "快进来吧，朋友们！",
+    "narration": "米图开心地让出最干爽的位置，轻轻擦干奇库的耳朵，还向松鼠奶奶补说了一句谢谢。金色羽毛像暖暖的灯笼一样亮了起来！",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "奶奶请坐这里！还有，非常谢谢您早上送我的甜浆果！"
+     },
+     {
+      "speaker": "松鼠奶奶",
+      "text": "真是个有礼貌的好孩子，米图！树洞一下子暖和起来啦！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "art": "assets/kids/mitu-golden-feather/13_page.webp",
+   "en": {
+    "title": "The Secret of the Golden Feather",
+    "narration": "Dadi Squirrel smiled and gently tapped Mitu's bobbing crest. She told them the true magic of the Golden Berry Feather.",
+    "dialogue": [
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "This feather only glows with good manners, honesty, and sharing. True beauty shines from the inside!"
+     },
+     {
+      "speaker": "Mitu",
+      "text": "Saying 'Please', 'Sorry', and 'Thank you' really IS magic!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Sunehre Pankh ka Raaz",
+    "narration": "Dadi Squirrel muskurayin aur pyaar se Mitu ki kalgi thapthapayi. Unhone Golden Berry Feather ka asli jaadu bataya.",
+    "dialogue": [
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "Yeh pankh sirf achhe sanskar, sachai aur sharing se chamakta hai. Asli sundarta dil ke andar se aati hai!"
+     },
+     {
+      "speaker": "Mitu",
+      "text": "'Please', 'Sorry' aur 'Thank you' bolna sach mein jaadu hai!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सुनहरे पंख का रहस्य",
+    "narration": "दादी गिलहरी मुस्कुराईं और प्यार से मीटू की कलगी थपथपाई। उन्होंने सुनहरे पंख का असली जादू बताया।",
+    "dialogue": [
+     {
+      "speaker": "दादी गिलहरी",
+      "text": "यह पंख केवल अच्छे संस्कार, सच्चाई और मिल-बांटने से चमकता है। असली सुंदरता भीतर से चमकती है!"
+     },
+     {
+      "speaker": "मीटू",
+      "text": "'प्लीज़', 'सॉरी' और 'थैंक यू' कहना सचमुच जादू है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Секрет Золотого Пера",
+    "narration": "Бабушка Белка улыбнулась и ласково погладила хохолок Миту. Она открыла друзьям тайну волшебного пера.",
+    "dialogue": [
+     {
+      "speaker": "Бабушка Белка",
+      "text": "Это перо сияет только от вежливости, честности и щедрости. Настоящая красота — внутри!"
+     },
+     {
+      "speaker": "Миту",
+      "text": "Слова «Пожалуйста», «Извини» и «Спасибо» и правда волшебные!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Le secret de la Plume d'Or",
+    "narration": "Mamie Écureuil sourit et tapota tendrement la huppe de Mitu. Elle leur révéla le vrai secret de la Plume d'Or.",
+    "dialogue": [
+     {
+      "speaker": "Mamie Écureuil",
+      "text": "Cette plume ne brille que grâce à la politesse, la vérité et le partage. La vraie beauté vient du cœur !"
+     },
+     {
+      "speaker": "Mitu",
+      "text": "Dire « S'il te plaît », « Pardon » et « Merci », c'est vraiment magique !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "金色羽毛的秘密",
+    "narration": "松鼠奶奶微笑着轻轻拍了拍米图的小羽冠，告诉他们金色浆果羽毛真正的魔法秘密。",
+    "dialogue": [
+     {
+      "speaker": "松鼠奶奶",
+      "text": "这根羽毛只会被礼貌、诚实和分享点亮。真正的美，是从心里发出来的光！"
+     },
+     {
+      "speaker": "米图",
+      "text": "原来“请”“对不起”和“谢谢”真的有魔法呀！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "art": "assets/kids/mitu-golden-feather/14_page.webp",
+   "en": {
+    "title": "After the Rain, a Rainbow!",
+    "narration": "The rain stopped! A giant rainbow arched across the glistening jungle as Mitu, Cheeku, and Dadi Squirrel skipped out laughing together.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Come on, Cheeku! Let's dance at the festival TOGETHER!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Baarish ke Baad, Indradhanush!",
+    "narration": "Baarish ruk gayi! Chamakte jungle par ek bada sa rainbow khil utha, aur Mitu, Cheeku aur Dadi hanste hue bahar nikle.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Chalo Cheeku! Aaj festival mein hum SAATH milkar dance karenge!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "बारिश के बाद इंद्रधनुष!",
+    "narration": "बारिश थम गई! चमचमाते जंगल के ऊपर एक विशाल इंद्रधनुष खिल उठा, और मीटू, चीकू व दादी हँसते हुए बाहर निकले।",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "चलो चीकू! आज फेस्टिवल में हम सब साथ मिलकर नाचेंगे!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "После дождя — радуга!",
+    "narration": "Дождь закончился! Над сияющими джунглями раскинулась огромная радуга, и Миту, Чику и бабушка Белка весело зашагали на праздник.",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Побежали, Чику! Давай танцевать на празднике ВМЕСТЕ!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Après la pluie, l'arc-en-ciel !",
+    "narration": "La pluie s'arrêta ! Un immense arc-en-ciel illumina la jungle étincelante tandis que Mitu, Cheeku et Mamie sortaient en riant.",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Viens, Cheeku ! Dansons au festival ENSEMBLE !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "雨后彩虹来啦！",
+    "narration": "雨停了！一道巨大的彩虹横跨在晶莹的森林上空，米图、奇库和松鼠奶奶一路欢笑着走向节日空地。",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "快来呀，奇库！我们一起去舞蹈节跳舞吧！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "art": "assets/kids/mitu-golden-feather/15_page.webp",
+   "en": {
+    "title": "The Rainbow Dance Together",
+    "narration": "Mitu invited Cheeku and every baby jungle friend into the dance circle! As they twirled together, the Golden Feather burst into sparkles brighter than the rainbow!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Twirl, hop, clap! Dancing with friends is a million times more fun!"
+     },
+     {
+      "speaker": "Cheeku",
+      "text": "Hooray! Look at the golden sparkles!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Sabke Saath Rainbow Dance",
+    "narration": "Mitu ne Cheeku aur jungle ke saare doston ko dance circle mein bulaya! Jab sab saath naache, toh Golden Feather rainbow se bhi zyada chamak utha!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Ghoomo, koodo, taali bajao! Doston ke saath naachne ka mazaa hi kuch aur hai!"
+     },
+     {
+      "speaker": "Cheeku",
+      "text": "Hooray! Dekho kitni pyaari golden sparkles ud rahi hain!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "सबके साथ इंद्रधनुषी नृत्य",
+    "narration": "मीटू ने चीकू और जंगल के सभी नन्हे दोस्तों को नाचने बुलाया! जब सब साथ नाचे, तो सुनहरा पंख इंद्रधनुष से भी ज़्यादा चमक उठा!",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "घूमो, कूदो, ताली बजाओ! दोस्तों के साथ नाचने का मज़ा ही कुछ और है!"
+     },
+     {
+      "speaker": "चीकू",
+      "text": "हुर्रे! देखो कितनी सुंदर सुनहरी चमक उड़ रही है!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Радужный танец вместе",
+    "narration": "Миту позвал в круг Чику и всех лесных малышей! Когда друзья закружились вместе, Золотое Перо вспыхнуло ярче самой радуги!",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Кружись, прыгай, хлопай! Танцевать с друзьями в миллион раз веселее!"
+     },
+     {
+      "speaker": "Чику",
+      "text": "Ура! Смотрите на эти золотые искорки!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La danse arc-en-ciel ensemble",
+    "narration": "Mitu invita Cheeku et tous les petits animaux dans la ronde ! Quand ils tournoyèrent ensemble, la Plume d'Or brilla plus fort que l'arc-en-ciel !",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Tournez, sautez, tapez des mains ! Danser entre amis, c'est tellement plus amusant !"
+     },
+     {
+      "speaker": "Cheeku",
+      "text": "Hourra ! Regardez toutes ces étincelles dorées !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "一起跳彩虹舞",
+    "narration": "米图拉着奇库和所有森林小伙伴一起走进舞池！当大家手拉手旋转时，金色羽毛绽放出比彩虹还要耀眼的光芒！",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "转个圈，跳起来，拍拍手！和朋友们一起跳舞开心一百万倍！"
+     },
+     {
+      "speaker": "奇库",
+      "text": "好耶！快看漫天的金色星光！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "art": "assets/kids/mitu-golden-feather/16_page.webp",
+   "en": {
+    "title": "Shining From the Inside",
+    "narration": "When Mitu won the lotus-leaf trophy, he bowed politely to Dadi Squirrel and held it up with Cheeku. Now Mitu knew: good manners make every heart golden!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Thank you, everyone! This trophy belongs to ALL of us!"
+     },
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "Bravo, Mitu! You truly shine from the inside out!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Dil ke Andar se Chamak",
+    "narration": "Jab Mitu ko lotus trophy mili, usne Dadi ko pyaar se pranaam kiya aur Cheeku ke saath trophy share ki. Ab Mitu jaanta tha: achhe sanskar har dil ko sona bana dete hain!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Thank you, sabhi ko! Yeh trophy hum SABKI hai!"
+     },
+     {
+      "speaker": "Dadi Squirrel",
+      "text": "Shabaash, Mitu! Aaj tum sach mein dil ke andar se chamak rahe ho!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भीतर से चमकता दिल",
+    "narration": "जब मीटू को कमल ट्रॉफी मिली, उसने दादी को आदर से नमस्ते किया और चीकू के साथ ट्रॉफी बाँटी। अब मीटू जान गया था: अच्छे संस्कार हर दिल को सुनहरा बना देते हैं!",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "थैंक यू, सभी को! यह ट्रॉफी हम सबकी है!"
+     },
+     {
+      "speaker": "दादी गिलहरी",
+      "text": "शाबाश, मीटू! आज तुम सच में भीतर से चमक रहे हो!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Сияние изнутри",
+    "narration": "Получив кубок Лотоса, Миту вежливо поклонился бабушке Белке и поднял награду вместе с Чику. Теперь Миту знал: добрые манеры делают сердце золотым!",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Спасибо всем! Этот кубок принадлежит нам ВСЕМ!"
+     },
+     {
+      "speaker": "Бабушка Белка",
+      "text": "Браво, Миту! Ты по-настоящему сияешь изнутри!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "Briller de l'intérieur",
+    "narration": "En recevant le trophée du Lotus, Mitu s'inclina poliment devant Mamie et le souleva avec Cheeku. Il le savait désormais : la politesse rend chaque cœur en or !",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Merci à tous ! Ce trophée appartient à nous TOUS !"
+     },
+     {
+      "speaker": "Mamie Écureuil",
+      "text": "Bravo, Mitu ! Tu brilles vraiment de l'intérieur !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "由内而外的光芒",
+    "narration": "当米图捧起莲花奖杯时，他礼貌地向松鼠奶奶鞠躬，并和奇库一起高高举起。米图明白了：好礼貌和好品格，会让每颗心都像金子一样闪亮！",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "谢谢大家！这座奖杯属于我们所有人！"
+     },
+     {
+      "speaker": "松鼠奶奶",
+      "text": "太棒了，米图！你真正从心里发出了光芒！"
+     }
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "art": "assets/kids/mitu-golden-feather/17_back.webp",
+   "en": {
+    "title": "The Magic of Sanskar",
+    "narration": "Moral of the Story: Saying 'Thank you', 'Please', and 'Sorry', telling the truth, and sharing with friends makes you shine brighter than any golden feather!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Good manners are our real superpower! See you in the next Mythra adventure!"
+     }
+    ]
+   },
+   "hinglish": {
+    "title": "Achhe Sanskar ka Jaadu",
+    "narration": "Kahani ki Seekh: 'Thank you', 'Please' aur 'Sorry' bolna, hamesha sach bolna aur doston ke saath share karna aapko kisi bhi sunehre pankh se zyada chamkata hai!",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Achhe sanskar hi hamari asli superpower hain! Milte hain agli Mythra kahani mein!"
+     }
+    ]
+   },
+   "hi": {
+    "title": "अच्छे संस्कारों का जादू",
+    "narration": "कहानी की सीख: 'थैंक यू', 'प्लीज़' और 'सॉरी' कहना, हमेशा सच बोलना और दोस्तों के साथ मिल-बांटना आपको किसी भी सुनहरे पंख से ज़्यादा चमकाता है!",
+    "dialogue": [
+     {
+      "speaker": "मीटू",
+      "text": "अच्छे संस्कार ही हमारी असली सुपरपावर हैं! मिलते हैं अगली मिथ्रा कहानी में!"
+     }
+    ]
+   },
+   "ru": {
+    "title": "Волшебство добрых манер",
+    "narration": "Мораль сказки: слова «Спасибо», «Пожалуйста» и «Извини», честность и умение делиться с друзьями заставляют тебя сиять ярче любого золотого пера!",
+    "dialogue": [
+     {
+      "speaker": "Миту",
+      "text": "Добрые манеры — наша настоящая суперсила! До встречи в новой сказке Mythra!"
+     }
+    ]
+   },
+   "fr": {
+    "title": "La magie des bonnes manières",
+    "narration": "Morale de l'histoire : dire « Merci », « S'il te plaît » et « Pardon », dire la vérité et partager avec ses amis fait briller plus fort que n'importe quelle plume d'or !",
+    "dialogue": [
+     {
+      "speaker": "Mitu",
+      "text": "Les bonnes manières sont notre vrai super-pouvoir ! À bientôt dans une nouvelle aventure Mythra !"
+     }
+    ]
+   },
+   "zh": {
+    "title": "好品格的魔法",
+    "narration": "故事寓意：常说“谢谢”“请”和“对不起”，诚实守信并乐于与朋友分享，会让你比任何金色羽毛都更加闪耀！",
+    "dialogue": [
+     {
+      "speaker": "米图",
+      "text": "好礼貌才是我们真正的超能力！下一个 Mythra 故事再见啦！"
+     }
+    ]
+   }
+  }
+ ]
+}
