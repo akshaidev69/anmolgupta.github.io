@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>Mythra — Global Comics, Manga &amp; 3D Book Reader by Anmol Gupta</title>
-<meta name="description" content="Read global comics, manga, manhwa, and graphic novels in Mythra's realistic 3D hardcover page-flip book reader by Anmol Gupta." />
+<title>Mythra — Global Comics, Originals &amp; 3D Book Reader by Anmol Gupta</title>
+<meta name="description" content="Read original graphic novels and global comics in Mythra's realistic 3D hardcover page-flip book reader by Anmol Gupta." />
 <link rel="canonical" href="https://iamanmolgupta.com/mythra/" />
-<meta property="og:title" content="Mythra — Global Comics, Manga &amp; 3D Book Reader by Anmol Gupta" />
-<meta property="og:description" content="Experience global comics and manga with realistic 3D hardcover page-flip physics and ambient paper audio." />
+<meta property="og:title" content="Mythra — Global Comics, Originals &amp; 3D Book Reader by Anmol Gupta" />
+<meta property="og:description" content="Experience Chrono Knight: Eclipse #1 and global comics with realistic 3D hardcover page-flip physics and ambient paper audio." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://iamanmolgupta.com/mythra/" />
 <meta property="og:image" content="https://iamanmolgupta.com/mythra/assets/hero_banner.webp" />
@@ -20,12 +20,12 @@
 
 <section id="loginGate" aria-label="Member Sign In">
   <div class="login-collage" aria-hidden="true">
-    <img src="assets/cover_last_horizon.webp" alt="" />
-    <img src="assets/cover_nightfall_protocol.webp" alt="" />
-    <img src="assets/cover_shadow_bound.webp" alt="" />
-    <img src="assets/cover_iron_vanguard.webp" alt="" />
-    <img src="assets/cover_witch_tower.webp" alt="" />
-    <img src="assets/cover_chronicles_yuki.webp" alt="" />
+    <img src="assets/ck_cover_front.webp" alt="" />
+    <img src="assets/ck_p01.webp" alt="" />
+    <img src="assets/ck_p04.webp" alt="" />
+    <img src="assets/ck_p07.webp" alt="" />
+    <img src="assets/ck_p09.webp" alt="" />
+    <img src="assets/ck_p11.webp" alt="" />
   </div>
   <div class="login-vignette" aria-hidden="true"></div>
   <div class="login-card">
@@ -39,7 +39,7 @@
       </div>
     </div>
     <h1 class="login-title">Enter the Multiverse</h1>
-    <p class="login-subtitle">Sign in or create a free reader account to unlock global comics, manga, and the 3D hardcover book reader.</p>
+    <p class="login-subtitle">Sign in or create a free reader account to unlock Mythra Originals, personal reading progress, and the 3D hardcover book reader.</p>
     <div class="login-tabs" role="tablist">
       <button type="button" class="login-tab active" id="tabSignin" role="tab">Sign In</button>
       <button type="button" class="login-tab" id="tabSignup" role="tab">Create Account</button>
@@ -60,14 +60,14 @@
       </div>
       <button type="submit" class="btn-primary" id="authSubmitBtn">Sign In to Mythra</button>
     </form>
-    <p class="login-note">Member login is required to save your personal library, bookmarks, and 3D reading progress.</p>
+    <p class="login-note">Member login is required to save your personal library, bookmarks, and 3D hardcover reading progress.</p>
   </div>
 </section>
 
 <div id="appShell">
   <header class="topnav">
     <div class="nav-left">
-      <div class="brand" id="brandLogo">
+      <div class="brand" id="brandLogo" role="button" tabindex="0" aria-label="Mythra Home">
         <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 19V5l8 6 8-6v14" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 19l8-5 8 5" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
         <div class="brand-text">
           <span class="brand-name">MYTHRA</span>
@@ -76,44 +76,65 @@
       </div>
       <nav class="nav-links" aria-label="Primary">
         <button type="button" class="nav-link active" data-view="home">Home</button>
-        <button type="button" class="nav-link" data-view="explore">Explore</button>
+        <button type="button" class="nav-link" data-view="explore">Browse</button>
+        <button type="button" class="nav-link" data-view="trending">Trending</button>
+        <button type="button" class="nav-link" data-view="originals">Originals</button>
         <button type="button" class="nav-link" data-view="library">My Library <span id="libCount">(0)</span></button>
+        <button type="button" class="nav-link" data-view="publishers">Publishers</button>
       </nav>
     </div>
+
     <div class="nav-search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-      <input id="globalSearch" type="search" placeholder="Search comics, manga, genres..." aria-label="Search catalog" />
+      <input id="globalSearch" type="search" placeholder="Search comics, characters, stories..." aria-label="Search catalog" />
     </div>
+
     <div class="nav-right">
       <button type="button" class="mobile-search-btn" id="mobileSearchBtn" aria-label="Toggle Search">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
       </button>
-      <button type="button" class="user-pill" id="userPillBtn" title="My Profile">
-        <span class="user-avatar" id="userAvatar">AG</span>
-        <span class="user-name" id="userName">Reader</span>
-      </button>
-      <button type="button" class="btn-signout" id="btnSignOut">Sign Out</button>
+      <button type="button" class="nav-badge-cta" id="navOriginalsPill" data-view="originals">FREE ACCESS</button>
+      <div class="user-menu-wrap">
+        <button type="button" class="user-pill" id="userPillBtn" title="Account &amp; Profile" aria-haspopup="true" aria-expanded="false">
+          <span class="user-avatar" id="userAvatar">AG</span>
+          <span class="user-name" id="userName">Reader</span>
+          <svg class="user-caret" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="user-dropdown" id="userDropdown" role="menu">
+          <div class="ud-head">
+            <div class="ud-name" id="udName">Reader</div>
+            <div class="ud-email" id="udEmail">reader@mythra.app</div>
+          </div>
+          <button type="button" class="ud-item" data-view="profile" role="menuitem">My Profile &amp; Stats</button>
+          <button type="button" class="ud-item" data-view="library" role="menuitem">My Library</button>
+          <a class="ud-item" href="admin/" role="menuitem">Admin Studio (Upload PDF)</a>
+          <div class="ud-sep"></div>
+          <button type="button" class="ud-item danger" id="btnSignOut" role="menuitem">Sign Out</button>
+        </div>
+      </div>
     </div>
   </header>
 
   <div class="mobile-search-bar" id="mobileSearchBar">
-    <input id="mobileSearchInput" type="search" placeholder="Search comics, manga, genres..." aria-label="Search catalog" />
+    <input id="mobileSearchInput" type="search" placeholder="Search comics, characters, stories..." aria-label="Search catalog" />
   </div>
 
   <main class="main-wrap">
+    <!-- HOME VIEW -->
     <section id="view-home" class="view active">
+      <!-- SECTION 1: HERO BANNER -->
       <div class="hero-card">
-        <img id="heroBannerImg" class="hero-bg" src="assets/hero_banner.webp" alt="Featured Premiere" />
+        <img id="heroBannerImg" class="hero-bg" src="assets/hero_banner.webp" alt="Chrono Knight: Eclipse #1" />
         <div class="hero-scrim"></div>
         <div class="hero-content">
-          <div class="hero-kicker"><span class="dot"></span><span id="heroKickerText">ENTER THE MULTIVERSE · FEATURED PREMIERE</span></div>
-          <h1 class="hero-title" id="heroTitle">THE LAST HORIZON #1</h1>
+          <div class="hero-kicker"><span class="dot"></span><span id="heroKickerText">ENTER THE MULTIVERSE · MYTHRA ORIGINALS PREMIERE</span></div>
+          <h1 class="hero-title" id="heroTitle">CHRONO KNIGHT: ECLIPSE #1</h1>
           <div class="hero-badges" id="heroBadges"></div>
           <p class="hero-desc" id="heroDesc"></p>
           <div class="hero-actions">
             <button type="button" class="btn-primary" id="heroReadBtn">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-              READ NOW (3D BOOK)
+              READ NOW
             </button>
             <button type="button" class="btn-ghost" id="heroAddBtn">+ ADD TO LIBRARY</button>
             <div class="hero-rating" id="heroRating"></div>
@@ -121,129 +142,306 @@
         </div>
       </div>
 
+      <!-- SECTION 2: TRENDING GLOBAL RELEASES -->
       <div class="sec-head">
         <div>
-          <h2 class="sec-title">Trending Global Releases</h2>
-          <p class="sec-sub">Curated international comics, manga &amp; graphic novels — tap any cover to read in 3D</p>
+          <h2 class="sec-title"><span aria-hidden="true">🔥</span> TRENDING GLOBAL RELEASES</h2>
+          <p class="sec-sub">Complete original 3D hardcover graphic novel — built from Prologue to Epilogue</p>
         </div>
-        <button type="button" class="sec-link" id="exploreAllLink">Explore Full Catalog &rarr;</button>
+        <button type="button" class="sec-link" data-view="explore">See All &rarr;</button>
       </div>
-      <div id="homeGrid" class="comic-grid-6"></div>
+      <div class="release-grid" id="homeGrid"></div>
+
+      <!-- SECTION 3: MEET THE CAST & STORY TIMELINE -->
+      <div class="sec-head" id="castSection">
+        <div>
+          <h2 class="sec-title"><span aria-hidden="true">🌟</span> MEET THE CAST &amp; STORY TIMELINE</h2>
+          <p class="sec-sub">Know every hero, villain, and story act before you flip Page 1 of Chrono Knight: Eclipse #1</p>
+        </div>
+        <button type="button" class="sec-link" id="btnJumpPrologue">Open Cast Guide (Page 1) &rarr;</button>
+      </div>
+      <div class="cast-grid" id="homeCastGrid"></div>
+      <div class="arc-grid" id="homeArcGrid"></div>
+
+      <!-- SECTION 4: MYTHRA ORIGINALS & 3D READING EXPERIENCE -->
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title"><span aria-hidden="true">⚡</span> MYTHRA ORIGINALS &amp; 3D BOOK EXPERIENCE</h2>
+          <p class="sec-sub">Designed to feel like holding a real physical collector's hardcover graphic novel</p>
+        </div>
+      </div>
+      <div class="experience-banner">
+        <div class="exp-grid">
+          <div class="exp-item">
+            <div class="exp-icon">📖</div>
+            <h3>Closed Hardcover to Open Spread</h3>
+            <p>Start with a closed 3D hardcover book on a dark walnut desk, then tap or drag the corner to open.</p>
+          </div>
+          <div class="exp-item">
+            <div class="exp-icon">✨</div>
+            <h3>Real Page-Curl Physics</h3>
+            <p>Smooth corner drag-to-flip curl with spine shadows, keyboard arrows, Auto-Flip, and Fullscreen mode.</p>
+          </div>
+          <div class="exp-item">
+            <div class="exp-icon">🔊</div>
+            <h3>Ambient Paper-Turn Audio</h3>
+            <p>Subtle procedural paper-turn audio synthesized in real time as you flip through every page.</p>
+          </div>
+          <div class="exp-item">
+            <div class="exp-icon">📱</div>
+            <h3>Desktop, Tablet &amp; Mobile Sync</h3>
+            <p>2-page hardcover spread on desktop &amp; tablet, crisp full-screen portrait flip on mobile, with saved progress.</p>
+          </div>
+        </div>
+        <div class="exp-cta-row">
+          <div>
+            <strong>Ready to start Chrono Knight: Eclipse — Issue #01?</strong>
+            <span>14 full pages · Cast Intro · Complete Story Arc · Collector's Back Cover</span>
+          </div>
+          <button type="button" class="btn-primary" id="expOpenBookBtn">OPEN 3D BOOK</button>
+        </div>
+      </div>
     </section>
 
+    <!-- BROWSE / EXPLORE VIEW -->
     <section id="view-explore" class="view">
-      <div class="explore-header">
-        <div class="genre-pills" id="genrePills">
-          <button type="button" class="pill active" data-genre="All">All Stories</button>
-          <button type="button" class="pill" data-genre="Sci-Fi">Sci-Fi</button>
-          <button type="button" class="pill" data-genre="Action">Action</button>
-          <button type="button" class="pill" data-genre="Fantasy">Fantasy</button>
-          <button type="button" class="pill" data-genre="Cyberpunk">Cyberpunk</button>
-          <button type="button" class="pill" data-genre="Mystery">Mystery</button>
-        </div>
-        <div class="filter-controls">
-          <select id="formatSelect" class="filter-select" aria-label="Filter by format">
-            <option value="All">All Formats</option>
+      <div class="page-head">
+        <h1>Explore Global Comics &amp; Originals</h1>
+        <p>Filter by genre, format, or status — or search by character and story title.</p>
+      </div>
+      <div class="genre-pills" id="genrePills">
+        <button type="button" class="pill active" data-genre="All">All Stories</button>
+        <button type="button" class="pill" data-genre="Sci-Fi">Sci-Fi</button>
+        <button type="button" class="pill" data-genre="Action">Action</button>
+        <button type="button" class="pill" data-genre="Originals">Originals</button>
+      </div>
+      <div class="filter-bar">
+        <label class="filter-sel">Sort by:
+          <select id="sortSelect">
+            <option value="popular">Most Popular</option>
+            <option value="rating">Highest Rated</option>
+            <option value="title">Title A–Z</option>
+          </select>
+        </label>
+        <label class="filter-sel">Format:
+          <select id="formatSelect">
+            <option value="All">All</option>
+            <option value="Graphic Novel">Graphic Novel</option>
             <option value="Comic">Comic</option>
             <option value="Manga">Manga</option>
-            <option value="Manhwa">Manhwa</option>
-            <option value="Graphic Novel">Graphic Novel</option>
           </select>
-          <select id="statusSelect" class="filter-select" aria-label="Filter by status">
-            <option value="All">All Status</option>
+        </label>
+        <label class="filter-sel">Status:
+          <select id="statusSelect">
+            <option value="All">All</option>
+            <option value="Complete">Complete</option>
             <option value="Ongoing">Ongoing</option>
-            <option value="Completed">Completed</option>
           </select>
-          <select id="sortSelect" class="filter-select" aria-label="Sort catalog">
-            <option value="popular">Popular</option>
-            <option value="rating">Top Rated</option>
-            <option value="title">A – Z</option>
-          </select>
-        </div>
+        </label>
+        <span class="filter-count" id="exploreCount">Showing 1 title</span>
       </div>
-      <p id="exploreCount" class="sec-sub" style="margin-bottom:14px;"></p>
       <div class="explore-layout">
-        <div id="exploreGrid" class="comic-grid-4"></div>
-        <aside>
-          <div class="sidebar-card">
-            <h3>Most Read This Week</h3>
+        <div class="comic-grid explore-grid" id="exploreGrid"></div>
+        <aside class="sidebar">
+          <div class="side-card">
+            <h3>Trending This Week</h3>
             <div id="trendingSidebar"></div>
           </div>
-          <div class="sidebar-card">
-            <h3>3D Hardcover Engine</h3>
-            <p style="font-size:12.5px;color:var(--muted);line-height:1.6;">Every title in Mythra opens as a real physical hardcover book with corner drag-to-flip page curl, spine shadows, and ambient paper audio across desktop, tablet, and mobile.</p>
+          <div class="side-card">
+            <h3>Popular Tags</h3>
+            <div class="tag-cloud">
+              <button type="button" class="tag-chip" data-tag="Sci-Fi">#SciFi</button>
+              <button type="button" class="tag-chip" data-tag="Action">#Action</button>
+              <button type="button" class="tag-chip" data-tag="Originals">#MythraOriginals</button>
+              <button type="button" class="tag-chip" data-tag="Chrono">#ChronoKnight</button>
+              <button type="button" class="tag-chip" data-tag="Eclipse">#Eclipse</button>
+            </div>
           </div>
         </aside>
       </div>
     </section>
 
+    <!-- TRENDING VIEW -->
+    <section id="view-trending" class="view">
+      <div class="page-head">
+        <h1>Trending Global Spotlight</h1>
+        <p>The #1 most-read 3D hardcover graphic novel on Mythra this week.</p>
+      </div>
+      <div id="trendingSpotlight"></div>
+    </section>
+
+    <!-- ORIGINALS VIEW -->
+    <section id="view-originals" class="view">
+      <div class="page-head">
+        <h1>Mythra Originals</h1>
+        <p>Exclusive full-story graphic novels crafted for Mythra's 3D hardcover book reader.</p>
+      </div>
+      <div id="originalsShowcase"></div>
+    </section>
+
+    <!-- MY LIBRARY VIEW -->
+    <section id="view-library" class="view">
+      <div class="page-head">
+        <h1>My Library</h1>
+        <p>Continue reading where you left off, access bookmarked titles, and customize your 3D reader.</p>
+      </div>
+      <div class="lib-section">
+        <h2 class="sub-sec-title">Continue Reading</h2>
+        <div id="continueReadingWrap"></div>
+      </div>
+      <div class="lib-section">
+        <h2 class="sub-sec-title">Saved &amp; Bookmarked Comics</h2>
+        <div class="comic-grid" id="libGrid"></div>
+      </div>
+      <div class="lib-section">
+        <h2 class="sub-sec-title">3D Reader Preferences</h2>
+        <div class="prefs-card">
+          <div class="pref-row">
+            <div>
+              <strong>Ambient Paper-Turn Sound</strong>
+              <span>Synthesized page-flip sound when turning hardcover spreads</span>
+            </div>
+            <button type="button" class="btn-ghost" id="prefSoundToggle">Sound: On</button>
+          </div>
+          <div class="pref-row">
+            <div>
+              <strong>Default Desktop Layout</strong>
+              <span>Switch between 2-Page Hardcover Spread and Single-Page Focus</span>
+            </div>
+            <button type="button" class="btn-ghost" id="prefSpreadToggle">2-Page Spread</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUBLISHERS VIEW -->
+    <section id="view-publishers" class="view">
+      <div class="page-head">
+        <h1>Publishers &amp; Creators</h1>
+        <p>Official studios publishing 3D hardcover comics on Mythra.</p>
+      </div>
+      <div class="publisher-card">
+        <div class="pub-header">
+          <div class="pub-badge-icon">M</div>
+          <div>
+            <span class="badge cyan">VERIFIED FLAGSHIP STUDIO</span>
+            <h2>Mythra Originals Studio <span class="pub-by">by Anmol Gupta</span></h2>
+            <p>Creating global, English-language sci-fi and action graphic novels built from the ground up for realistic 3D page-flip reading across Desktop, Tablet, and Mobile.</p>
+          </div>
+        </div>
+        <div class="pub-stats">
+          <div class="stat-box"><b>1</b><span>Complete Issue Live</span></div>
+          <div class="stat-box"><b>14</b><span>Hardcover Pages</span></div>
+          <div class="stat-box"><b>4.9 ★</b><span>Reader Rating</span></div>
+          <div class="stat-box"><b>PDF → 3D</b><span>Auto-Book Pipeline</span></div>
+        </div>
+        <div class="pub-actions">
+          <button type="button" class="btn-primary" id="pubReadFlagship">Read Chrono Knight: Eclipse #1</button>
+          <a href="admin/" class="btn-ghost">Open Admin Studio (Upload New PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMIC DETAIL VIEW -->
     <section id="view-detail" class="view">
+      <button type="button" class="back-btn" id="detailBackBtn">&larr; Back</button>
       <div id="detailContent"></div>
     </section>
 
-    <section id="view-library" class="view">
-      <div class="sec-head">
-        <div>
-          <h2 class="sec-title">My Library</h2>
-          <p class="sec-sub">Your bookmarked comics, manga, and active 3D hardcover reads</p>
-        </div>
-      </div>
-      <div id="libGrid" class="comic-grid-6"></div>
-    </section>
-
+    <!-- PROFILE VIEW -->
     <section id="view-profile" class="view">
-      <div class="sec-head">
-        <div>
-          <h2 class="sec-title">Reader Profile</h2>
-          <p class="sec-sub">Account details, reading stats, and studio controls</p>
-        </div>
-      </div>
-      <div class="profile-grid">
-        <div class="profile-card">
-          <div class="profile-avatar-lg" id="profAvatar">AG</div>
-          <h3 id="profName" style="font-size:20px;font-weight:800;">Reader</h3>
-          <p id="profEmail" style="font-size:13px;color:var(--muted);margin-top:4px;"></p>
-          <p id="profJoined" style="font-size:11.5px;color:var(--dim);margin-top:6px;"></p>
-          <div style="display:flex;flex-direction:column;gap:10px;margin-top:20px;">
-            <a class="btn-ghost" href="admin/">Open Admin Studio</a>
-            <button type="button" class="btn-danger" id="profSignOutBtn">Sign Out</button>
+      <div class="profile-card">
+        <div class="prof-top">
+          <div class="prof-avatar" id="profAvatar">AG</div>
+          <div>
+            <h1 id="profName">Reader</h1>
+            <p id="profEmail">reader@mythra.app</p>
+            <span class="prof-joined" id="profJoined">Member since 2026</span>
           </div>
         </div>
-        <div>
-          <div class="stat-row">
-            <div class="stat-box"><div class="num" id="statSaved">0</div><div class="lbl">Saved in Library</div></div>
-            <div class="stat-box"><div class="num" id="statOpened">0</div><div class="lbl">Books Opened</div></div>
-            <div class="stat-box"><div class="num" id="statPages">0</div><div class="lbl">3D Pages Flipped</div></div>
-          </div>
-          <div class="profile-card">
-            <h3 style="font-size:15px;font-weight:800;margin-bottom:8px;">About Mythra</h3>
-            <p style="font-size:13.5px;color:var(--muted);line-height:1.65;">Mythra is a global comics, manga, and graphic novel platform crafted by Anmol Gupta. Every edition renders as a tactile 3D hardcover book so reading digitally feels just like turning real printed pages.</p>
-          </div>
+        <div class="prof-stats">
+          <div class="stat-box"><b id="statSaved">0</b><span>Saved Comics</span></div>
+          <div class="stat-box"><b id="statOpened">0</b><span>Books Started</span></div>
+          <div class="stat-box"><b id="statPages">0</b><span>Pages Flipped</span></div>
+        </div>
+        <div class="prof-actions">
+          <button type="button" class="btn-primary" data-view="library">Open My Library</button>
+          <a href="admin/" class="btn-ghost">Admin Studio</a>
+          <button type="button" class="btn-ghost danger-text" id="profSignOutBtn">Sign Out</button>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- MULTI-COLUMN FOOTER -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-inner">
+      <div class="footer-col footer-brand">
+        <div class="brand">
+          <div class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 19V5l8 6 8-6v14" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 19l8-5 8 5" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="brand-text">
+            <span class="brand-name">MYTHRA</span>
+            <span class="brand-sub">by Anmol Gupta</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Global digital comics &amp; realistic 3D hardcover book reader. Experience complete original graphic novels with tactile page-curl physics across every device.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <button type="button" class="footer-link" data-view="home">Home</button>
+        <button type="button" class="footer-link" data-view="explore">Browse</button>
+        <button type="button" class="footer-link" data-view="trending">Trending</button>
+        <button type="button" class="footer-link" data-view="originals">Originals</button>
+        <button type="button" class="footer-link" data-view="library">My Library</button>
+        <button type="button" class="footer-link" data-view="publishers">Publishers</button>
+      </div>
+      <div class="footer-col">
+        <h4>Story Universe</h4>
+        <button type="button" class="footer-link" id="ftOpenBook">Chrono Knight: Eclipse #1</button>
+        <button type="button" class="footer-link" id="ftCastGuide">Character Guide (Page 1)</button>
+        <button type="button" class="footer-link" id="ftReader">3D Book Reader</button>
+        <button type="button" class="footer-link" data-view="originals">Upcoming Issue #2</button>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a class="footer-link" href="admin/">Admin Studio</a>
+        <a class="footer-link" href="https://iamanmolgupta.com/" target="_blank" rel="noopener">Anmol Gupta Portfolio</a>
+        <a class="footer-link" href="https://iamanmolgupta.com/tools/" target="_blank" rel="noopener">AG Toolkit</a>
+        <button type="button" class="footer-link" id="ftTerms">Terms &amp; Privacy</button>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Mythra by Anmol Gupta &middot; Global Digital Comics &amp; 3D Book Platform</span>
+      <span>Built for Desktop, Tablet &amp; Mobile</span>
+    </div>
+  </footer>
+
+  <!-- MOBILE BOTTOM NAV -->
   <nav class="mobile-bottom-nav" aria-label="Mobile Navigation">
-    <button type="button" class="mob-nav-btn active" data-view="home">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    <button type="button" class="mbn-btn active" data-view="home">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
       <span>Home</span>
     </button>
-    <button type="button" class="mob-nav-btn" data-view="explore">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
-      <span>Explore</span>
+    <button type="button" class="mbn-btn" data-view="explore">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <span>Browse</span>
     </button>
-    <button type="button" class="mob-nav-btn" data-view="library">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+    <button type="button" class="mbn-btn" data-view="originals">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <span>Originals</span>
+    </button>
+    <button type="button" class="mbn-btn" data-view="library">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
       <span>Library</span>
     </button>
-    <button type="button" class="mob-nav-btn" data-view="profile">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    <button type="button" class="mbn-btn" data-view="profile">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
       <span>Profile</span>
     </button>
   </nav>
 </div>
 
+<!-- 3D HARDCOVER BOOK READER -->
 <section id="readerView" aria-label="3D Book Reader">
   <div class="reader-vignette"></div>
   <div class="reader-hud">
@@ -255,8 +453,8 @@
       </div>
     </div>
     <div class="hud-center">
-      <div class="hud-page-label" id="readerPageLabel">CLOSED HARDCOVER · 0%</div>
-      <input type="range" id="readerSlider" class="hud-slider" min="0" max="7" value="0" aria-label="Page Slider" />
+      <div class="hud-page-label" id="readerPageLabel">CLOSED HARDCOVER &middot; 0%</div>
+      <input type="range" id="readerSlider" class="hud-slider" min="0" max="13" value="0" aria-label="Page Slider" />
     </div>
     <div class="hud-right">
       <button type="button" class="hud-btn" id="btnAutoFlip">Auto-Flip (Off)</button>
