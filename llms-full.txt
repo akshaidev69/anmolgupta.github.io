@@ -147,6 +147,7 @@ Clients worldwide (remote). Meetings run over WhatsApp, calls and video.
 
 ## Blog guides
 
+- [How to Do an SEO Audit, Step by Step | Anmol Gupta](https://iamanmolgupta.com/blog/how-to-do-an-seo-audit/): How to do an SEO audit step by step: 8 checks covering crawlability, indexing, Core Web Vitals, on-page SEO, internal links, schema and AI search.
 - [How to Build an AI Agent for Business | Anmol Gupta](https://iamanmolgupta.com/blog/how-to-build-an-ai-agent/): How to build an AI agent for your business: the 8 steps from picking one workflow to tools, guardrails, testing, deployment and monitoring.
 - [Website Development Process, Step by Step | Anmol Gupta](https://iamanmolgupta.com/blog/website-development-process/): What is the website development process? The 10 steps from brief to launch: sitemap, wireframes, design, build, SEO, testing, launch and care.
 - [App Development Process, Step by Step | Anmol Gupta](https://iamanmolgupta.com/blog/app-development-process/): What is the app development process? The 8 steps from idea to App Store and Google Play launch, what happens in each and what to prepare first.
