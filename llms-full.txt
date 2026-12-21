@@ -147,6 +147,7 @@ Clients worldwide (remote). Meetings run over WhatsApp, calls and video.
 
 ## Blog guides
 
+- [Full Stack vs Backend Developer: Which to Hire? | Anmol Gupta](https://iamanmolgupta.com/blog/full-stack-developer-vs-backend-developer/): Full stack developer vs backend developer explained: responsibilities, architecture scope, cost trade-offs, and how to decide which role fits your project.
 - [How to Build a Custom CRM, Step by Step | Anmol Gupta](https://iamanmolgupta.com/blog/how-to-build-a-custom-crm/): How to build a custom CRM step by step: map your sales process, design the data model and pipeline, plan roles, follow-ups and reports, then launch.
 - [How to Do an SEO Audit, Step by Step | Anmol Gupta](https://iamanmolgupta.com/blog/how-to-do-an-seo-audit/): How to do an SEO audit step by step: 8 checks covering crawlability, indexing, Core Web Vitals, on-page SEO, internal links, schema and AI search.
 - [How to Build an AI Agent for Business | Anmol Gupta](https://iamanmolgupta.com/blog/how-to-build-an-ai-agent/): How to build an AI agent for your business: the 8 steps from picking one workflow to tools, guardrails, testing, deployment and monitoring.
