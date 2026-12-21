@@ -249,6 +249,412 @@
       ]
     },
     {
+      "id": "slipsecond-part1",
+      "title": "SLIPSECOND — Part 1: The Stolen Beat",
+      "issue": "Issue #01",
+      "subtitle": "Everyone lives inside the second. He lives between them.",
+      "format": "Graphic Novel",
+      "origin": "Mythra Originals · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Originals",
+      "genres": [
+        "Sci-Fi"
+      ],
+      "sections": [
+        "trending"
+      ],
+      "tags": [
+        "Sci-Fi",
+        "Trending",
+        "Slipsecond",
+        "Dev Kapoor",
+        "Naina Sen",
+        "The Metronome",
+        "Speedster",
+        "Time",
+        "Mythra Originals",
+        "3D Hardcover"
+      ],
+      "characters": [
+        "Dev Kapoor",
+        "SLIPSECOND",
+        "Slipsecond",
+        "Naina Sen",
+        "The Metronome"
+      ],
+      "cover": "assets/comics/slipsecond-part1/00_front_cover.webp",
+      "thumbCover": "assets/comics/slipsecond-part1/thumb_00_front_cover.webp",
+      "backCover": "assets/comics/slipsecond-part1/31_back_cover.webp",
+      "thumbBackCover": "assets/comics/slipsecond-part1/thumb_31_back_cover.webp",
+      "featured": false,
+      "synopsis": "After a solar-clock surge shatters Delhi's underground hyper-maglev tunnel, 24-year-old engineer Dev Kapoor discovers he can steal the 0.8 seconds between two heartbeats—moving in electric violet and neon-mint shutter-streaks while monsoon rain freezes like glass. But every stolen second adds to his lethal Pulse Debt wrist clock, and a chilling assassin called The Metronome is already deleting seconds straight out of Cyber City's skyline.",
+      "cast": [
+        {
+          "name": "Dev Kapoor",
+          "alias": "SLIPSECOND",
+          "role": "Protagonist · Hyper-Maglev Test Engineer",
+          "accent": "violet",
+          "bio": "A 24-year-old Delhi Metro hyper-maglev test engineer who borrows the 0.8 seconds between two heartbeats—but every stolen second adds to the Pulse Debt on his wrist chronometer."
+        },
+        {
+          "name": "Naina Sen",
+          "alias": "Delhi Control Telemetry",
+          "role": "Ally · Hyper-Maglev Telemetry Specialist",
+          "accent": "cyan",
+          "bio": "A 25-year-old hyper-maglev telemetry specialist at Delhi Control who tracks Dev's cardiac telemetry on her holographic cyan tablet."
+        },
+        {
+          "name": "The Metronome",
+          "alias": "Tempo-Blade Assassin",
+          "role": "Antagonist · Assassin",
+          "accent": "sky",
+          "bio": "A tall, poised assassin in a tailored charcoal trenchcoat who wields a thin glowing crimson-gold tempo-blade and deletes seconds directly from victims' hearts."
+        }
+      ],
+      "pages": [
+        "assets/comics/slipsecond-part1/01_page.webp",
+        "assets/comics/slipsecond-part1/02_page.webp",
+        "assets/comics/slipsecond-part1/03_page.webp",
+        "assets/comics/slipsecond-part1/04_page.webp",
+        "assets/comics/slipsecond-part1/05_page.webp",
+        "assets/comics/slipsecond-part1/06_page.webp",
+        "assets/comics/slipsecond-part1/07_page.webp",
+        "assets/comics/slipsecond-part1/08_page.webp",
+        "assets/comics/slipsecond-part1/09_page.webp",
+        "assets/comics/slipsecond-part1/10_page.webp",
+        "assets/comics/slipsecond-part1/11_page.webp",
+        "assets/comics/slipsecond-part1/12_page.webp",
+        "assets/comics/slipsecond-part1/13_page.webp",
+        "assets/comics/slipsecond-part1/14_page.webp",
+        "assets/comics/slipsecond-part1/15_page.webp",
+        "assets/comics/slipsecond-part1/16_page.webp",
+        "assets/comics/slipsecond-part1/17_page.webp",
+        "assets/comics/slipsecond-part1/18_page.webp",
+        "assets/comics/slipsecond-part1/19_page.webp",
+        "assets/comics/slipsecond-part1/20_page.webp",
+        "assets/comics/slipsecond-part1/21_page.webp",
+        "assets/comics/slipsecond-part1/22_page.webp",
+        "assets/comics/slipsecond-part1/23_page.webp",
+        "assets/comics/slipsecond-part1/24_page.webp",
+        "assets/comics/slipsecond-part1/25_page.webp",
+        "assets/comics/slipsecond-part1/26_page.webp",
+        "assets/comics/slipsecond-part1/27_page.webp",
+        "assets/comics/slipsecond-part1/28_page.webp",
+        "assets/comics/slipsecond-part1/29_page.webp",
+        "assets/comics/slipsecond-part1/30_page.webp"
+      ],
+      "thumbs": [
+        "assets/comics/slipsecond-part1/thumb_01_page.webp",
+        "assets/comics/slipsecond-part1/thumb_02_page.webp",
+        "assets/comics/slipsecond-part1/thumb_03_page.webp",
+        "assets/comics/slipsecond-part1/thumb_04_page.webp",
+        "assets/comics/slipsecond-part1/thumb_05_page.webp",
+        "assets/comics/slipsecond-part1/thumb_06_page.webp",
+        "assets/comics/slipsecond-part1/thumb_07_page.webp",
+        "assets/comics/slipsecond-part1/thumb_08_page.webp",
+        "assets/comics/slipsecond-part1/thumb_09_page.webp",
+        "assets/comics/slipsecond-part1/thumb_10_page.webp",
+        "assets/comics/slipsecond-part1/thumb_11_page.webp",
+        "assets/comics/slipsecond-part1/thumb_12_page.webp",
+        "assets/comics/slipsecond-part1/thumb_13_page.webp",
+        "assets/comics/slipsecond-part1/thumb_14_page.webp",
+        "assets/comics/slipsecond-part1/thumb_15_page.webp",
+        "assets/comics/slipsecond-part1/thumb_16_page.webp",
+        "assets/comics/slipsecond-part1/thumb_17_page.webp",
+        "assets/comics/slipsecond-part1/thumb_18_page.webp",
+        "assets/comics/slipsecond-part1/thumb_19_page.webp",
+        "assets/comics/slipsecond-part1/thumb_20_page.webp",
+        "assets/comics/slipsecond-part1/thumb_21_page.webp",
+        "assets/comics/slipsecond-part1/thumb_22_page.webp",
+        "assets/comics/slipsecond-part1/thumb_23_page.webp",
+        "assets/comics/slipsecond-part1/thumb_24_page.webp",
+        "assets/comics/slipsecond-part1/thumb_25_page.webp",
+        "assets/comics/slipsecond-part1/thumb_26_page.webp",
+        "assets/comics/slipsecond-part1/thumb_27_page.webp",
+        "assets/comics/slipsecond-part1/thumb_28_page.webp",
+        "assets/comics/slipsecond-part1/thumb_29_page.webp",
+        "assets/comics/slipsecond-part1/thumb_30_page.webp"
+      ],
+      "pageCount": 32,
+      "chapters": [
+        {
+          "num": 1,
+          "title": "Underground Sector 9",
+          "date": "Issue #01",
+          "pages": "Page 1",
+          "startPage": 1,
+          "summary": "SECTOR 9 HYPER-MAGLEV TUNNEL — BENEATH DELHI–GURUGRAM. 00:14 IST.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "The Unscheduled Spike",
+          "date": "Issue #01",
+          "pages": "Page 2",
+          "startPage": 2,
+          "summary": "THE SOLAR-CLOCK ARRAY WAS BUILT TO KEEP MAGLEV TIMING PERFECT TO THE NANOSECOND.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Fracture Between Beats",
+          "date": "Issue #01",
+          "pages": "Page 3",
+          "startPage": 3,
+          "summary": "FOR ONE FRACTION OF A SECOND, TIME ITSELF SLIPPED ITS TRACKS.",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "The Silver Silence",
+          "date": "Issue #01",
+          "pages": "Page 4",
+          "startPage": 4,
+          "summary": "THE ROAR VANISHED. THE FIRE STOPPED FALLING.",
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "The Pulse Debt Clock",
+          "date": "Issue #01",
+          "pages": "Page 5",
+          "startPage": 5,
+          "summary": "HIS HEART HAMMERED AT THREE HUNDRED BEATS A MINUTE.",
+          "free": true
+        },
+        {
+          "num": 6,
+          "title": "First Slip Over the Expressway",
+          "date": "Issue #01",
+          "pages": "Page 6",
+          "startPage": 6,
+          "summary": "TWO NIGHTS LATER. ABOVE THE CYBER EXPRESSWAY.",
+          "free": true
+        },
+        {
+          "num": 7,
+          "title": "The Price of Speed",
+          "date": "Issue #01",
+          "pages": "Page 7",
+          "startPage": 7,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 8,
+          "title": "Ten Missing Seconds",
+          "date": "Issue #01",
+          "pages": "Page 8",
+          "startPage": 8,
+          "summary": "UNTIL THE NIGHT TIME STARTED DYING IN DELHI.",
+          "free": true
+        },
+        {
+          "num": 9,
+          "title": "Skidding Steel on NH-48",
+          "date": "Issue #01",
+          "pages": "Page 9",
+          "startPage": 9,
+          "summary": "NH-48 FLYOVER — 23:41 IST.",
+          "free": true
+        },
+        {
+          "num": 10,
+          "title": "Violet-Mint Rescue",
+          "date": "Issue #01",
+          "pages": "Page 10",
+          "startPage": 10,
+          "summary": "ZERO POINT EIGHT SECONDS. FOUR STREAKS. THREE LIVES.",
+          "free": true
+        },
+        {
+          "num": 11,
+          "title": "Collecting the Debt",
+          "date": "Issue #01",
+          "pages": "Page 11",
+          "startPage": 11,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 12,
+          "title": "Ghost in the Footage",
+          "date": "Issue #01",
+          "pages": "Page 12",
+          "startPage": 12,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 13,
+          "title": "Enter The Metronome",
+          "date": "Issue #01",
+          "pages": "Page 13",
+          "startPage": 13,
+          "summary": "THEY CALL HIM THE METRONOME.",
+          "free": true
+        },
+        {
+          "num": 14,
+          "title": "Monsoon Night Market",
+          "date": "Issue #01",
+          "pages": "Page 14",
+          "startPage": 14,
+          "summary": "OLD GURUGRAM BAZAAR — 00:05 IST.",
+          "free": true
+        },
+        {
+          "num": 15,
+          "title": "Unfrozen Predator",
+          "date": "Issue #01",
+          "pages": "Page 15",
+          "startPage": 15,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 16,
+          "title": "Shutter Against Blade",
+          "date": "Issue #01",
+          "pages": "Page 16",
+          "startPage": 16,
+          "summary": "VIOLET SHUTTER AGAINST CRIMSON TEMPO.",
+          "free": true
+        },
+        {
+          "num": 17,
+          "title": "Severed Afterimage",
+          "date": "Issue #01",
+          "pages": "Page 17",
+          "startPage": 17,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 18,
+          "title": "Ticket to Midnight",
+          "date": "Issue #01",
+          "pages": "Page 18",
+          "startPage": 18,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 19,
+          "title": "The Midnight Viaduct",
+          "date": "Issue #01",
+          "pages": "Page 19",
+          "startPage": 19,
+          "summary": "CYBER CITY ELEVATED MAGLEV — 00:30 IST. THREE HUNDRED SOULS ABOARD.",
+          "free": true
+        },
+        {
+          "num": 20,
+          "title": "Redline Telemetry",
+          "date": "Issue #01",
+          "pages": "Page 20",
+          "startPage": 20,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 21,
+          "title": "Leap of the Slipsecond",
+          "date": "Issue #01",
+          "pages": "Page 21",
+          "startPage": 21,
+          "summary": "SIXTY METERS ABOVE THE EXPRESSWAY.",
+          "free": true
+        },
+        {
+          "num": 22,
+          "title": "Duel on the Speeding Roof",
+          "date": "Issue #01",
+          "pages": "Page 22",
+          "startPage": 22,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 23,
+          "title": "Five-Frame Blitz",
+          "date": "Issue #01",
+          "pages": "Page 23",
+          "startPage": 23,
+          "summary": "FIVE CONSECUTIVE SLIPS. HEARTBEAT: 310 BPM.",
+          "free": true
+        },
+        {
+          "num": 24,
+          "title": "The Shattered Edge",
+          "date": "Issue #01",
+          "pages": "Page 24",
+          "startPage": 24,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 25,
+          "title": "Breaking the Redline",
+          "date": "Issue #01",
+          "pages": "Page 25",
+          "startPage": 25,
+          "summary": "PULSE DEBT: TWELVE FULL SECONDS. LETHAL THRESHOLD EXCEEDED.",
+          "free": true
+        },
+        {
+          "num": 26,
+          "title": "The Violet-Mint Miracle",
+          "date": "Issue #01",
+          "pages": "Page 26",
+          "startPage": 26,
+          "summary": "TWELVE SECONDS STOLEN FROM THE STORM. THREE HUNDRED HEARTBEATS SAVED.",
+          "free": true
+        },
+        {
+          "num": 27,
+          "title": "Inches From the Abyss",
+          "date": "Issue #01",
+          "pages": "Page 27",
+          "startPage": 27,
+          "summary": "THE STEEL SCREAMED. THE CLAMPS HELD.",
+          "free": true
+        },
+        {
+          "num": 28,
+          "title": "Safe on the Platform",
+          "date": "Issue #01",
+          "pages": "Page 28",
+          "startPage": 28,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 29,
+          "title": "Zero Zero Zero",
+          "date": "Issue #01",
+          "pages": "Page 29",
+          "startPage": 29,
+          "summary": "THE DEBT SHOULD HAVE ENDED. THE RAIN SHOULD HAVE FALLEN.",
+          "free": true
+        },
+        {
+          "num": 30,
+          "title": "Tomorrow Is Already Empty (Cliffhanger)",
+          "date": "Issue #01",
+          "pages": "Page 30",
+          "startPage": 30,
+          "summary": "",
+          "free": true
+        }
+      ]
+    },
+    {
       "id": "bholu-crown-of-kindness",
       "title": "Bholu & The Crown of Kindness",
       "issue": "KIDS BOOK #01",
