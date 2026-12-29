@@ -1572,6 +1572,201 @@
       ]
     },
     {
+      "id": "volkov-paradox-part2",
+      "title": "THE VOLKOV PARADOX — Part 2: The Other Father",
+      "issue": "Issue #02",
+      "subtitle": "Sequel to The Volkov Paradox Part 1 · “She remembers a father. Just not the one who bled for her.”",
+      "format": "Graphic Novel",
+      "origin": "Mythra Originals · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Originals",
+      "genres": [
+        "Sci-Fi",
+        "Suspense",
+        "Mystery",
+        "Originals"
+      ],
+      "sections": [
+        "trending",
+        "originals"
+      ],
+      "tags": [
+        "Sci-Fi",
+        "Suspense",
+        "Mystery",
+        "Trending",
+        "Originals",
+        "Mythra Originals",
+        "3D Hardcover"
+      ],
+      "characters": [
+        "Dr. Alexei Volkov",
+        "Katya Volkov",
+        "Director Viktor Morozov",
+        "The Dead Volkov",
+        "Dr. Pavel Orlov",
+        "Misha Morozov"
+      ],
+      "cover": "assets/comics/volkov-paradox-part2/00_front_cover.webp",
+      "thumbCover": "assets/comics/volkov-paradox-part2/thumb_00_front_cover.webp",
+      "backCover": "assets/comics/volkov-paradox-part2/31_back_cover.webp",
+      "thumbBackCover": "assets/comics/volkov-paradox-part2/thumb_31_back_cover.webp",
+      "featured": false,
+      "synopsis": "Picking up in the exact second Part 1 ended, Dr. Alexei Volkov watches his own dead twin walk into Katya's hospital room and be welcomed as Papa. With his memories slipping away and Director Morozov's Otdel-0 closing in around Novosibirsk, a shielded black-box tape from Cryo-Lab 4 uncovers a 20-year-old secret and a shattering truth about 03:17:03: the three stolen seconds never landed on Alexei.",
+      "cast": [
+        {
+          "name": "Dr. Alexei Volkov",
+          "alias": "Alexei",
+          "role": "Protagonist",
+          "accent": "cyan",
+          "bio": "A Russian physicist determined to save his daughter."
+        },
+        {
+          "name": "Katya Volkov",
+          "alias": "",
+          "role": "Supporting character",
+          "accent": "sky",
+          "bio": "Alexei's daughter."
+        },
+        {
+          "name": "Director Viktor Morozov",
+          "alias": "",
+          "role": "Antagonist",
+          "accent": "violet",
+          "bio": "Director of the secret agency OTDEL-0."
+        },
+        {
+          "name": "The Dead Volkov",
+          "alias": "",
+          "role": "Antagonist",
+          "accent": "cyan",
+          "bio": "An alternate version of Alexei."
+        },
+        {
+          "name": "Dr. Pavel Orlov",
+          "alias": "Pavel",
+          "role": "Supporting character",
+          "accent": "sky",
+          "bio": "A scientist who kept evidence from the night of the accident, including Cryo-Lab 4's black-box tape."
+        },
+        {
+          "name": "Misha Morozov",
+          "alias": "",
+          "role": "Supporting character",
+          "accent": "violet",
+          "bio": "Director Morozov's son, who disappeared as a child twenty years ago."
+        }
+      ],
+      "pages": [
+        "assets/comics/volkov-paradox-part2/01_page.webp",
+        "assets/comics/volkov-paradox-part2/02_page.webp",
+        "assets/comics/volkov-paradox-part2/03_page.webp",
+        "assets/comics/volkov-paradox-part2/04_page.webp",
+        "assets/comics/volkov-paradox-part2/05_page.webp",
+        "assets/comics/volkov-paradox-part2/06_page.webp",
+        "assets/comics/volkov-paradox-part2/07_page.webp",
+        "assets/comics/volkov-paradox-part2/08_page.webp",
+        "assets/comics/volkov-paradox-part2/09_page.webp",
+        "assets/comics/volkov-paradox-part2/10_page.webp",
+        "assets/comics/volkov-paradox-part2/11_page.webp",
+        "assets/comics/volkov-paradox-part2/12_page.webp",
+        "assets/comics/volkov-paradox-part2/13_page.webp",
+        "assets/comics/volkov-paradox-part2/14_page.webp",
+        "assets/comics/volkov-paradox-part2/15_page.webp",
+        "assets/comics/volkov-paradox-part2/16_page.webp",
+        "assets/comics/volkov-paradox-part2/17_page.webp",
+        "assets/comics/volkov-paradox-part2/18_page.webp",
+        "assets/comics/volkov-paradox-part2/19_page.webp",
+        "assets/comics/volkov-paradox-part2/20_page.webp",
+        "assets/comics/volkov-paradox-part2/21_page.webp",
+        "assets/comics/volkov-paradox-part2/22_page.webp",
+        "assets/comics/volkov-paradox-part2/23_page.webp",
+        "assets/comics/volkov-paradox-part2/24_page.webp",
+        "assets/comics/volkov-paradox-part2/25_page.webp",
+        "assets/comics/volkov-paradox-part2/26_page.webp",
+        "assets/comics/volkov-paradox-part2/27_page.webp",
+        "assets/comics/volkov-paradox-part2/28_page.webp",
+        "assets/comics/volkov-paradox-part2/29_page.webp",
+        "assets/comics/volkov-paradox-part2/30_page.webp"
+      ],
+      "thumbs": [
+        "assets/comics/volkov-paradox-part2/thumb_01_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_02_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_03_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_04_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_05_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_06_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_07_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_08_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_09_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_10_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_11_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_12_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_13_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_14_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_15_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_16_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_17_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_18_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_19_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_20_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_21_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_22_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_23_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_24_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_25_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_26_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_27_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_28_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_29_page.webp",
+        "assets/comics/volkov-paradox-part2/thumb_30_page.webp"
+      ],
+      "pageCount": 32,
+      "chapters": [
+        {
+          "num": 1,
+          "title": "Act I: Room 304 & the Man Beneath the Lamp",
+          "date": "Issue #02",
+          "pages": "Pages 1–7",
+          "startPage": 1,
+          "summary": "Alexei discovers Katya has welcomed another man as her father, then follows a clue to a hidden record of the accident.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Act II: The Dead Man's Logic & Otdel-0's Secret",
+          "date": "Issue #02",
+          "pages": "Pages 8–15",
+          "startPage": 8,
+          "summary": "While Morozov's agency closes in around Novosibirsk, Alexei and his double confront what each of them gave up.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Act III: The Cost of a Good Man",
+          "date": "Issue #02",
+          "pages": "Pages 16–23",
+          "startPage": 16,
+          "summary": "Trapped in Otdel-0's field at the Old Siberian Observatory, Alexei pays a steep price to protect an ally.",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Act IV: The Twist & the Inverted Sky",
+          "date": "Issue #02",
+          "pages": "Pages 24–30",
+          "startPage": 24,
+          "summary": "The final pages reveal more about the three stolen seconds and set up Part 3.",
+          "free": true
+        }
+      ]
+    },
+    {
       "id": "zero-meridian-part1",
       "title": "ZERO MERIDIAN — Part 1: The Still Point",
       "issue": "Issue #01",
