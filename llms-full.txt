@@ -149,6 +149,7 @@ Clients worldwide (remote). Meetings run over WhatsApp, calls and video.
 
 ## Blog guides
 
+- [CRM Integration: How to Connect Your CRM to Your Tools | Anmol Gupta](https://iamanmolgupta.com/blog/crm-integration/): CRM integration guide: how to connect your CRM to your website forms, email, WhatsApp, calendar, billing and support tools, with six steps, sync rules and common mistakes.
 - [OpenAI API Integration: How to Add ChatGPT to Your App | Anmol Gupta](https://iamanmolgupta.com/blog/openai-api-integration/): OpenAI API integration guide: how to add ChatGPT features to a website or app, from use cases and architecture to security, cost control and launch steps.
 - [How Much Does a Website Redesign Cost? | Anmol Gupta](https://iamanmolgupta.com/blog/website-redesign-cost/): Website redesign cost breakdown: what drives pricing across 4 scope tiers, refresh vs rebuild, hidden line items, and 6 steps to protect SEO.
 - [How to Build a RAG Chatbot for Your Business | Anmol Gupta](https://iamanmolgupta.com/blog/how-to-build-a-rag-chatbot/): Learn how to build a RAG chatbot: architecture, document chunking, vector search, guardrails, RAG vs fine-tuning, and a 6-step production workflow.
