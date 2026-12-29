@@ -1075,7 +1075,304 @@
           "summary": "TO BE CONTINUED...",
           "free": true
         }
-      ]
+      ],
+      "editions": {
+        "languages": [
+          {
+            "code": "en",
+            "label": "English"
+          },
+          {
+            "code": "zh",
+            "label": "中文"
+          }
+        ],
+        "zh": {
+          "title": "《墨声》 INKROAR — 第一部：山城无声",
+          "subtitle": "「整座城都是她的笔墨。」",
+          "synopsis": "在雾气弥漫的山城重庆，17岁的火锅外卖少女许乐乐戴着一只亮橙色的助听器。一块被诅咒的古砚在她手中裂开后，她获得了“声书”之力：每一声喇叭、每一首歌、每一阵笑声，都化作悬在空中的活体笔墨，任她抓取、编织，借它飞荡穿行。当一位身穿白袍、彬彬有礼的反派“静默”开始把全城的声音封进玻璃罐，墨声号召整座重庆，一起救下一列失控的李子坝轻轨——却在奶奶的声音消失之后，迎来了一个彻底无声的夜晚。",
+          "cover": "assets/comics/inkroar-part1-zh/00_front_cover.webp",
+          "thumbCover": "assets/comics/inkroar-part1-zh/thumb_00_front_cover.webp",
+          "backCover": "assets/comics/inkroar-part1-zh/31_back_cover.webp",
+          "thumbBackCover": "assets/comics/inkroar-part1-zh/thumb_31_back_cover.webp",
+          "pages": [
+            "assets/comics/inkroar-part1-zh/01_page.webp",
+            "assets/comics/inkroar-part1-zh/02_page.webp",
+            "assets/comics/inkroar-part1-zh/03_page.webp",
+            "assets/comics/inkroar-part1-zh/04_page.webp",
+            "assets/comics/inkroar-part1-zh/05_page.webp",
+            "assets/comics/inkroar-part1-zh/06_page.webp",
+            "assets/comics/inkroar-part1-zh/07_page.webp",
+            "assets/comics/inkroar-part1-zh/08_page.webp",
+            "assets/comics/inkroar-part1-zh/09_page.webp",
+            "assets/comics/inkroar-part1-zh/10_page.webp",
+            "assets/comics/inkroar-part1-zh/11_page.webp",
+            "assets/comics/inkroar-part1-zh/12_page.webp",
+            "assets/comics/inkroar-part1-zh/13_page.webp",
+            "assets/comics/inkroar-part1-zh/14_page.webp",
+            "assets/comics/inkroar-part1-zh/15_page.webp",
+            "assets/comics/inkroar-part1-zh/16_page.webp",
+            "assets/comics/inkroar-part1-zh/17_page.webp",
+            "assets/comics/inkroar-part1-zh/18_page.webp",
+            "assets/comics/inkroar-part1-zh/19_page.webp",
+            "assets/comics/inkroar-part1-zh/20_page.webp",
+            "assets/comics/inkroar-part1-zh/21_page.webp",
+            "assets/comics/inkroar-part1-zh/22_page.webp",
+            "assets/comics/inkroar-part1-zh/23_page.webp",
+            "assets/comics/inkroar-part1-zh/24_page.webp",
+            "assets/comics/inkroar-part1-zh/25_page.webp",
+            "assets/comics/inkroar-part1-zh/26_page.webp",
+            "assets/comics/inkroar-part1-zh/27_page.webp",
+            "assets/comics/inkroar-part1-zh/28_page.webp",
+            "assets/comics/inkroar-part1-zh/29_page.webp",
+            "assets/comics/inkroar-part1-zh/30_page.webp"
+          ],
+          "thumbs": [
+            "assets/comics/inkroar-part1-zh/thumb_01_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_02_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_03_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_04_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_05_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_06_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_07_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_08_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_09_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_10_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_11_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_12_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_13_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_14_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_15_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_16_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_17_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_18_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_19_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_20_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_21_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_22_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_23_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_24_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_25_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_26_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_27_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_28_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_29_page.webp",
+            "assets/comics/inkroar-part1-zh/thumb_30_page.webp"
+          ],
+          "chapters": [
+            {
+              "num": 1,
+              "title": "山城的早高峰",
+              "summary": "重庆，早上八点。整座山城都在抢着说话。",
+              "date": "第01话",
+              "pages": "第1页"
+            },
+            {
+              "num": 2,
+              "title": "小虎的修机摊与暴风雨前",
+              "summary": "话音没落，山城的雨说下就下。",
+              "date": "第01话",
+              "pages": "第2页"
+            },
+            {
+              "num": 3,
+              "title": "老先生与古砚",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第3页"
+            },
+            {
+              "num": 4,
+              "title": "声书觉醒",
+              "summary": "那一秒，雷声没有灌进我的耳朵……",
+              "date": "第01话",
+              "pages": "第4页"
+            },
+            {
+              "num": 5,
+              "title": "满城都是笔墨",
+              "summary": "第二天早上，世界彻底变了样。喇叭是浓墨，音乐是青蓝，笑声是流金。",
+              "date": "第01话",
+              "pages": "第5页"
+            },
+            {
+              "num": 6,
+              "title": "第一次荡秋千（翻车版）",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第6页"
+            },
+            {
+              "num": 7,
+              "title": "小虎撞破秘密",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第7页"
+            },
+            {
+              "num": 8,
+              "title": "江上索道警报",
+              "summary": "下午四点，长江索道。",
+              "date": "第01话",
+              "pages": "第8页"
+            },
+            {
+              "num": 9,
+              "title": "声线飞跃长江",
+              "summary": "抓紧它，轮渡就静了。世界只剩风和我自己的心跳。",
+              "date": "第01话",
+              "pages": "第9页"
+            },
+            {
+              "num": 10,
+              "title": "千钧一发",
+              "summary": "那天下午，我第一次尝到整座山城一起欢呼是什么颜色。",
+              "date": "第01话",
+              "pages": "第10页"
+            },
+            {
+              "num": 11,
+              "title": "墨声诞生！",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第11页"
+            },
+            {
+              "num": 12,
+              "title": "消失的街声",
+              "summary": "三天后，怪事开始在老城区蔓延。",
+              "date": "第01话",
+              "pages": "第12页"
+            },
+            {
+              "num": 13,
+              "title": "白袍访客",
+              "summary": "十八梯夜市。雾气里，连油锅的滋啦声都停了。",
+              "date": "第01话",
+              "pages": "第13页"
+            },
+            {
+              "num": 14,
+              "title": "静默吞墨",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第14页"
+            },
+            {
+              "num": 15,
+              "title": "无声的压迫",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第15页"
+            },
+            {
+              "num": 16,
+              "title": "热锅旁的暖红",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第16页"
+            },
+            {
+              "num": 17,
+              "title": "声图作战计划",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第17页"
+            },
+            {
+              "num": 18,
+              "title": "奔赴李子坝",
+              "summary": "小虎的声图在耳边亮成银河。每一条街都在帮我搭桥。",
+              "date": "第01话",
+              "pages": "第18页"
+            },
+            {
+              "num": 19,
+              "title": "轻轨站对峙",
+              "summary": "不对——二号线进站了！而且刹车系统被他静默失灵了！",
+              "date": "第01话",
+              "pages": "第19页"
+            },
+            {
+              "num": 20,
+              "title": "无声交锋",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第20页"
+            },
+            {
+              "num": 21,
+              "title": "全城摇人！",
+              "summary": "三百张嗓子一起喊响——漫天流金，直冲云霄。",
+              "date": "第01话",
+              "pages": "第21页"
+            },
+            {
+              "num": 22,
+              "title": "破除静默",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第22页"
+            },
+            {
+              "num": 23,
+              "title": "失控的二号线",
+              "summary": "",
+              "date": "第01话",
+              "pages": "第23页"
+            },
+            {
+              "num": 24,
+              "title": "千声织网",
+              "summary": "汽笛是经线，欢呼是纬线。",
+              "date": "第01话",
+              "pages": "第24页"
+            },
+            {
+              "num": 25,
+              "title": "稳稳接住",
+              "summary": "那一刻，我什么都听不见了。全城的呐喊都在我掌心里绷得滚烫。",
+              "date": "第01话",
+              "pages": "第25页"
+            },
+            {
+              "num": 26,
+              "title": "山城的英雄",
+              "summary": "松手的一瞬，声音像潮水一样涌回耳朵——好吵，好爽！",
+              "date": "第01话",
+              "pages": "第26页"
+            },
+            {
+              "num": 27,
+              "title": "洪崖洞的灯火",
+              "summary": "洪崖洞的夜晚从不打烊。灯光、笑声、江风，全都在呼吸。",
+              "date": "第01话",
+              "pages": "第27页"
+            },
+            {
+              "num": 28,
+              "title": "全城骤静（悬念）",
+              "summary": "就在那一秒，整座重庆……彻底哑了。",
+              "date": "第01话",
+              "pages": "第28页"
+            },
+            {
+              "num": 29,
+              "title": "坠落灯海（悬念）",
+              "summary": "我拼命拍手，拼命大喊——可连我自己的声音都化成了灰。",
+              "date": "第01话",
+              "pages": "第29页"
+            },
+            {
+              "num": 30,
+              "title": "罐中的朱砂红（悬念）",
+              "summary": "下集待续……",
+              "date": "第01话",
+              "pages": "第30页"
+            }
+          ]
+        }
+      }
     },
     {
       "id": "volkov-paradox-part1",
