@@ -655,6 +655,823 @@
       ]
     },
     {
+      "id": "inkroar-part1",
+      "title": "INKROAR — Part 1: The Day the Mountain City Went Quiet",
+      "issue": "Issue #01",
+      "subtitle": "The whole city is her ink.",
+      "format": "Graphic Novel",
+      "origin": "Mythra Originals · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Originals",
+      "genres": [
+        "Fantasy",
+        "Superhero",
+        "Action"
+      ],
+      "sections": [
+        "trending",
+        "new"
+      ],
+      "tags": [
+        "Fantasy",
+        "Superhero",
+        "Action",
+        "Trending",
+        "New Releases",
+        "INKROAR",
+        "墨声",
+        "Xu Lele",
+        "Chen Xiaohu",
+        "Nainai Xu",
+        "The Hush",
+        "Sound-Calligraphy",
+        "Chongqing",
+        "Mythra Originals",
+        "3D Hardcover"
+      ],
+      "characters": [
+        "Xu Lele",
+        "INKROAR",
+        "Inkroar",
+        "墨声",
+        "Chen Xiaohu",
+        "Nainai Xu",
+        "The Hush"
+      ],
+      "cover": "assets/comics/inkroar-part1/00_front_cover.webp",
+      "thumbCover": "assets/comics/inkroar-part1/thumb_00_front_cover.webp",
+      "backCover": "assets/comics/inkroar-part1/31_back_cover.webp",
+      "thumbBackCover": "assets/comics/inkroar-part1/thumb_31_back_cover.webp",
+      "featured": false,
+      "synopsis": "In the misty mountain city of Chongqing, 17-year-old hotpot delivery girl Xu Lele, who wears a bright orange hearing aid, gains Sound-Calligraphy after a cursed inkstone cracks in her hands: every horn, song and laugh hangs in the air as living ink she can grab, weave and swing on. When a polite villain in white robes called THE HUSH starts sealing the city's voices in glass jars, INKROAR rallies Chongqing to save a runaway Liziba monorail, only to face a night of total silence when her grandmother's voice disappears.",
+      "cast": [
+        {
+          "name": "Xu Lele",
+          "alias": "INKROAR",
+          "role": "Protagonist · Hotpot Delivery Girl",
+          "accent": "violet",
+          "bio": "A 17-year-old Chongqing hotpot delivery girl with a bright orange hearing aid who gains Sound-Calligraphy when a cursed inkstone cracks in her hands: every horn, song and laugh becomes living ink she can grab, weave and swing on."
+        },
+        {
+          "name": "Chen Xiaohu",
+          "alias": "Sound Map Builder",
+          "role": "Ally · Best Friend",
+          "accent": "cyan",
+          "bio": "Lele's best friend, who runs a tiny phone-repair stall, discovers her secret and builds the Chongqing Sound Map that rallies the city at Liziba."
+        },
+        {
+          "name": "Nainai Xu",
+          "alias": "Lele's Grandmother",
+          "role": "Heart · Lao Xu Hotpot",
+          "accent": "sky",
+          "bio": "Lele's grandmother, whose warm vermilion-red voice is the one THE HUSH seals away at the end of Part 1."
+        },
+        {
+          "name": "The Hush",
+          "alias": "静默",
+          "role": "Antagonist · Voice Thief",
+          "accent": "violet",
+          "bio": "A calm, polite figure in flowing white robes who eats sound into grey dust and seals the mountain city's voices inside glass jars."
+        }
+      ],
+      "pages": [
+        "assets/comics/inkroar-part1/01_page.webp",
+        "assets/comics/inkroar-part1/02_page.webp",
+        "assets/comics/inkroar-part1/03_page.webp",
+        "assets/comics/inkroar-part1/04_page.webp",
+        "assets/comics/inkroar-part1/05_page.webp",
+        "assets/comics/inkroar-part1/06_page.webp",
+        "assets/comics/inkroar-part1/07_page.webp",
+        "assets/comics/inkroar-part1/08_page.webp",
+        "assets/comics/inkroar-part1/09_page.webp",
+        "assets/comics/inkroar-part1/10_page.webp",
+        "assets/comics/inkroar-part1/11_page.webp",
+        "assets/comics/inkroar-part1/12_page.webp",
+        "assets/comics/inkroar-part1/13_page.webp",
+        "assets/comics/inkroar-part1/14_page.webp",
+        "assets/comics/inkroar-part1/15_page.webp",
+        "assets/comics/inkroar-part1/16_page.webp",
+        "assets/comics/inkroar-part1/17_page.webp",
+        "assets/comics/inkroar-part1/18_page.webp",
+        "assets/comics/inkroar-part1/19_page.webp",
+        "assets/comics/inkroar-part1/20_page.webp",
+        "assets/comics/inkroar-part1/21_page.webp",
+        "assets/comics/inkroar-part1/22_page.webp",
+        "assets/comics/inkroar-part1/23_page.webp",
+        "assets/comics/inkroar-part1/24_page.webp",
+        "assets/comics/inkroar-part1/25_page.webp",
+        "assets/comics/inkroar-part1/26_page.webp",
+        "assets/comics/inkroar-part1/27_page.webp",
+        "assets/comics/inkroar-part1/28_page.webp",
+        "assets/comics/inkroar-part1/29_page.webp",
+        "assets/comics/inkroar-part1/30_page.webp"
+      ],
+      "thumbs": [
+        "assets/comics/inkroar-part1/thumb_01_page.webp",
+        "assets/comics/inkroar-part1/thumb_02_page.webp",
+        "assets/comics/inkroar-part1/thumb_03_page.webp",
+        "assets/comics/inkroar-part1/thumb_04_page.webp",
+        "assets/comics/inkroar-part1/thumb_05_page.webp",
+        "assets/comics/inkroar-part1/thumb_06_page.webp",
+        "assets/comics/inkroar-part1/thumb_07_page.webp",
+        "assets/comics/inkroar-part1/thumb_08_page.webp",
+        "assets/comics/inkroar-part1/thumb_09_page.webp",
+        "assets/comics/inkroar-part1/thumb_10_page.webp",
+        "assets/comics/inkroar-part1/thumb_11_page.webp",
+        "assets/comics/inkroar-part1/thumb_12_page.webp",
+        "assets/comics/inkroar-part1/thumb_13_page.webp",
+        "assets/comics/inkroar-part1/thumb_14_page.webp",
+        "assets/comics/inkroar-part1/thumb_15_page.webp",
+        "assets/comics/inkroar-part1/thumb_16_page.webp",
+        "assets/comics/inkroar-part1/thumb_17_page.webp",
+        "assets/comics/inkroar-part1/thumb_18_page.webp",
+        "assets/comics/inkroar-part1/thumb_19_page.webp",
+        "assets/comics/inkroar-part1/thumb_20_page.webp",
+        "assets/comics/inkroar-part1/thumb_21_page.webp",
+        "assets/comics/inkroar-part1/thumb_22_page.webp",
+        "assets/comics/inkroar-part1/thumb_23_page.webp",
+        "assets/comics/inkroar-part1/thumb_24_page.webp",
+        "assets/comics/inkroar-part1/thumb_25_page.webp",
+        "assets/comics/inkroar-part1/thumb_26_page.webp",
+        "assets/comics/inkroar-part1/thumb_27_page.webp",
+        "assets/comics/inkroar-part1/thumb_28_page.webp",
+        "assets/comics/inkroar-part1/thumb_29_page.webp",
+        "assets/comics/inkroar-part1/thumb_30_page.webp"
+      ],
+      "pageCount": 32,
+      "chapters": [
+        {
+          "num": 1,
+          "title": "Morning Rush in the Mountain City",
+          "date": "Issue #01",
+          "pages": "Page 1",
+          "startPage": 1,
+          "summary": "CHONGQING, 8:00 AM. THE WHOLE MOUNTAIN CITY TALKS AT ONCE.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Xiaohu's Repair Stall & Gathering Storm",
+          "date": "Issue #01",
+          "pages": "Page 2",
+          "startPage": 2,
+          "summary": "TOO LATE. MOUNTAIN RAIN NEVER KNOCKS.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "The Old Master and the Ancient Inkstone",
+          "date": "Issue #01",
+          "pages": "Page 3",
+          "startPage": 3,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Awakening of Sound-Calligraphy",
+          "date": "Issue #01",
+          "pages": "Page 4",
+          "startPage": 4,
+          "summary": "IN THAT SECOND, THE THUNDER DIDN'T HIT MY EARS...",
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "A City Made of Ink",
+          "date": "Issue #01",
+          "pages": "Page 5",
+          "startPage": 5,
+          "summary": "THE NEXT MORNING, THE WORLD CHANGED. HORNS WERE JET BLACK, MUSIC COBALT BLUE, LAUGHTER PURE GOLD.",
+          "free": true
+        },
+        {
+          "num": 6,
+          "title": "First Swing (Crash Edition)",
+          "date": "Issue #01",
+          "pages": "Page 6",
+          "startPage": 6,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 7,
+          "title": "Xiaohu Discovers the Secret",
+          "date": "Issue #01",
+          "pages": "Page 7",
+          "startPage": 7,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 8,
+          "title": "Trouble Over the Yangtze",
+          "date": "Issue #01",
+          "pages": "Page 8",
+          "startPage": 8,
+          "summary": "4:00 PM. THE YANGTZE RIVER CABLEWAY.",
+          "free": true
+        },
+        {
+          "num": 9,
+          "title": "Swinging Across the Yangtze",
+          "date": "Issue #01",
+          "pages": "Page 9",
+          "startPage": 9,
+          "summary": "HOLD IT TIGHT, AND THE FERRY GOES MUTE. JUST WIND AND MY OWN HEARTBEAT.",
+          "free": true
+        },
+        {
+          "num": 10,
+          "title": "Hanging by a Screech",
+          "date": "Issue #01",
+          "pages": "Page 10",
+          "startPage": 10,
+          "summary": "THAT AFTERNOON, I LEARNED WHAT A WHOLE CITY CHEERING LOOKS LIKE: PURE GOLD.",
+          "free": true
+        },
+        {
+          "num": 11,
+          "title": "Enter INKROAR!",
+          "date": "Issue #01",
+          "pages": "Page 11",
+          "startPage": 11,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 12,
+          "title": "The Streets Go Quiet",
+          "date": "Issue #01",
+          "pages": "Page 12",
+          "startPage": 12,
+          "summary": "THREE DAYS LATER, SOMETHING STRANGE SPREAD THROUGH OLD TOWN.",
+          "free": true
+        },
+        {
+          "num": 13,
+          "title": "The Visitor in White",
+          "date": "Issue #01",
+          "pages": "Page 13",
+          "startPage": 13,
+          "summary": "SHIBATI NIGHT MARKET. EVEN THE SIZZLING WOKS STOPPED.",
+          "free": true
+        },
+        {
+          "num": 14,
+          "title": "Silence Eats the Ink",
+          "date": "Issue #01",
+          "pages": "Page 14",
+          "startPage": 14,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 15,
+          "title": "Cornered in Silence",
+          "date": "Issue #01",
+          "pages": "Page 15",
+          "startPage": 15,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 16,
+          "title": "Warm Red Over Hotpot",
+          "date": "Issue #01",
+          "pages": "Page 16",
+          "startPage": 16,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 17,
+          "title": "The Sound Map Plan",
+          "date": "Issue #01",
+          "pages": "Page 17",
+          "startPage": 17,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 18,
+          "title": "Racing to Liziba",
+          "date": "Issue #01",
+          "pages": "Page 18",
+          "startPage": 18,
+          "summary": "XIAOHU'S SOUND MAP LIGHTS UP LIKE A GALAXY. EVERY STREET BUILDS MY BRIDGE.",
+          "free": true
+        },
+        {
+          "num": 19,
+          "title": "Standoff at Liziba Station",
+          "date": "Issue #01",
+          "pages": "Page 19",
+          "startPage": 19,
+          "summary": "NO—LINE 2 IS COMING IN HOT! AND HIS SILENCE KILLED ITS BRAKES!",
+          "free": true
+        },
+        {
+          "num": 20,
+          "title": "Duel on the Platform",
+          "date": "Issue #01",
+          "pages": "Page 20",
+          "startPage": 20,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 21,
+          "title": "Xiaohu's Call to the City",
+          "date": "Issue #01",
+          "pages": "Page 21",
+          "startPage": 21,
+          "summary": "THREE HUNDRED VOICES AS ONE—A RISING SKY OF PURE LIQUID GOLD.",
+          "free": true
+        },
+        {
+          "num": 22,
+          "title": "Breaking the Hush",
+          "date": "Issue #01",
+          "pages": "Page 22",
+          "startPage": 22,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 23,
+          "title": "Runaway Line 2",
+          "date": "Issue #01",
+          "pages": "Page 23",
+          "startPage": 23,
+          "summary": "",
+          "free": true
+        },
+        {
+          "num": 24,
+          "title": "Weaving the Voice-Net",
+          "date": "Issue #01",
+          "pages": "Page 24",
+          "startPage": 24,
+          "summary": "HORNS FOR THE WARP. CHEERS FOR THE WEFT.",
+          "free": true
+        },
+        {
+          "num": 25,
+          "title": "The Catch",
+          "date": "Issue #01",
+          "pages": "Page 25",
+          "startPage": 25,
+          "summary": "IN THAT MOMENT, I COULDN'T HEAR A THING. THE WHOLE CITY'S VOICE BURNED HOT IN MY PALMS.",
+          "free": true
+        },
+        {
+          "num": 26,
+          "title": "Hero of the Mountain City",
+          "date": "Issue #01",
+          "pages": "Page 26",
+          "startPage": 26,
+          "summary": "THE SECOND I LET GO, SOUND RUSHED BACK IN LIKE A TIDE—SO LOUD, SO GOOD!",
+          "free": true
+        },
+        {
+          "num": 27,
+          "title": "Lanterns of Hongyadong",
+          "date": "Issue #01",
+          "pages": "Page 27",
+          "startPage": 27,
+          "summary": "HONGYADONG NEVER SLEEPS. LANTERNS, LAUGHTER, RIVER WIND—ALL BREATHING TOGETHER.",
+          "free": true
+        },
+        {
+          "num": 28,
+          "title": "The City Goes Dead Silent (Cliffhanger)",
+          "date": "Issue #01",
+          "pages": "Page 28",
+          "startPage": 28,
+          "summary": "IN THAT SINGLE SECOND, ALL OF CHONGQING... WENT COMPLETELY MUTE.",
+          "free": true
+        },
+        {
+          "num": 29,
+          "title": "Falling Past the Lanterns (Cliffhanger)",
+          "date": "Issue #01",
+          "pages": "Page 29",
+          "startPage": 29,
+          "summary": "I CLAPPED. I SCREAMED. EVEN MY OWN VOICE CRUMBLED TO GREY.",
+          "free": true
+        },
+        {
+          "num": 30,
+          "title": "The Vermilion Jar (Cliffhanger)",
+          "date": "Issue #01",
+          "pages": "Page 30",
+          "startPage": 30,
+          "summary": "TO BE CONTINUED...",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "volkov-paradox-part1",
+      "title": "THE VOLKOV PARADOX — Part 1: The Man Who Never Happened",
+      "issue": "Issue #01",
+      "subtitle": "Part 1: The Man Who Never Happened",
+      "format": "Graphic Novel",
+      "origin": "Mythra Originals · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Originals",
+      "genres": [
+        "Sci-Fi",
+        "Suspense",
+        "Mystery",
+        "Originals"
+      ],
+      "sections": [
+        "trending",
+        "originals"
+      ],
+      "tags": [
+        "Sci-Fi",
+        "Suspense",
+        "Mystery",
+        "Trending",
+        "Originals",
+        "Mythra Originals",
+        "3D Hardcover"
+      ],
+      "characters": [
+        "Dr. Alexei Volkov",
+        "Katya Volkov",
+        "Director Viktor Morozov",
+        "The Dead Volkov"
+      ],
+      "cover": "assets/comics/volkov-paradox-part1/00_front_cover.webp",
+      "thumbCover": "assets/comics/volkov-paradox-part1/thumb_00_front_cover.webp",
+      "backCover": "assets/comics/volkov-paradox-part1/31_back_cover.webp",
+      "thumbBackCover": "assets/comics/volkov-paradox-part1/thumb_31_back_cover.webp",
+      "featured": false,
+      "synopsis": "In Akademgorodok, Siberia, Dr. Alexei Volkov experiments with time and entropy to save his terminally ill daughter, Katya. When the cryo-reactor collapses, Alexei gains the power of Causal Split and becomes the target of a secret agency, only to discover that another version of himself is erasing his existence.",
+      "cast": [
+        {
+          "name": "Dr. Alexei Volkov",
+          "alias": "Alexei",
+          "role": "Protagonist",
+          "accent": "cyan",
+          "bio": "A Russian physicist determined to save his daughter."
+        },
+        {
+          "name": "Katya Volkov",
+          "alias": "",
+          "role": "Supporting character",
+          "accent": "sky",
+          "bio": "Alexei's daughter."
+        },
+        {
+          "name": "Director Viktor Morozov",
+          "alias": "",
+          "role": "Antagonist",
+          "accent": "violet",
+          "bio": "Director of the secret agency OTDEL-0."
+        },
+        {
+          "name": "The Dead Volkov",
+          "alias": "",
+          "role": "Antagonist",
+          "accent": "cyan",
+          "bio": "An alternate version of Alexei."
+        }
+      ],
+      "pages": [
+        "assets/comics/volkov-paradox-part1/01_page.webp",
+        "assets/comics/volkov-paradox-part1/02_page.webp",
+        "assets/comics/volkov-paradox-part1/03_page.webp",
+        "assets/comics/volkov-paradox-part1/04_page.webp",
+        "assets/comics/volkov-paradox-part1/05_page.webp",
+        "assets/comics/volkov-paradox-part1/06_page.webp",
+        "assets/comics/volkov-paradox-part1/07_page.webp",
+        "assets/comics/volkov-paradox-part1/08_page.webp",
+        "assets/comics/volkov-paradox-part1/09_page.webp",
+        "assets/comics/volkov-paradox-part1/10_page.webp",
+        "assets/comics/volkov-paradox-part1/11_page.webp",
+        "assets/comics/volkov-paradox-part1/12_page.webp",
+        "assets/comics/volkov-paradox-part1/13_page.webp",
+        "assets/comics/volkov-paradox-part1/14_page.webp",
+        "assets/comics/volkov-paradox-part1/15_page.webp",
+        "assets/comics/volkov-paradox-part1/16_page.webp",
+        "assets/comics/volkov-paradox-part1/17_page.webp",
+        "assets/comics/volkov-paradox-part1/18_page.webp",
+        "assets/comics/volkov-paradox-part1/19_page.webp",
+        "assets/comics/volkov-paradox-part1/20_page.webp",
+        "assets/comics/volkov-paradox-part1/21_page.webp",
+        "assets/comics/volkov-paradox-part1/22_page.webp",
+        "assets/comics/volkov-paradox-part1/23_page.webp",
+        "assets/comics/volkov-paradox-part1/24_page.webp",
+        "assets/comics/volkov-paradox-part1/25_page.webp",
+        "assets/comics/volkov-paradox-part1/26_page.webp",
+        "assets/comics/volkov-paradox-part1/27_page.webp",
+        "assets/comics/volkov-paradox-part1/28_page.webp",
+        "assets/comics/volkov-paradox-part1/29_page.webp",
+        "assets/comics/volkov-paradox-part1/30_page.webp"
+      ],
+      "thumbs": [
+        "assets/comics/volkov-paradox-part1/thumb_01_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_02_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_03_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_04_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_05_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_06_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_07_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_08_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_09_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_10_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_11_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_12_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_13_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_14_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_15_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_16_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_17_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_18_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_19_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_20_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_21_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_22_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_23_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_24_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_25_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_26_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_27_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_28_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_29_page.webp",
+        "assets/comics/volkov-paradox-part1/thumb_30_page.webp"
+      ],
+      "pageCount": 32,
+      "chapters": [
+        {
+          "num": 1,
+          "title": "Act I: Opening Pages",
+          "date": "Issue #01",
+          "pages": "Pages 1–5",
+          "startPage": 1,
+          "summary": "Pages 1–5.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Act II: Rising Action",
+          "date": "Issue #01",
+          "pages": "Pages 6–10",
+          "startPage": 6,
+          "summary": "Pages 6–10.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Act III: The Turning Point",
+          "date": "Issue #01",
+          "pages": "Pages 11–15",
+          "startPage": 11,
+          "summary": "Pages 11–15.",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Act IV: Escalation",
+          "date": "Issue #01",
+          "pages": "Pages 16–20",
+          "startPage": 16,
+          "summary": "Pages 16–20.",
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "Act V: Climax",
+          "date": "Issue #01",
+          "pages": "Pages 21–25",
+          "startPage": 21,
+          "summary": "Pages 21–25.",
+          "free": true
+        },
+        {
+          "num": 6,
+          "title": "Act VI: Finale & Cliffhanger",
+          "date": "Issue #01",
+          "pages": "Pages 26–30",
+          "startPage": 26,
+          "summary": "Pages 26–30.",
+          "free": true
+        }
+      ]
+    },
+    {
+      "id": "zero-meridian-part1",
+      "title": "ZERO MERIDIAN — Part 1: The Still Point",
+      "issue": "Issue #01",
+      "subtitle": "Part 1: The Still Point",
+      "format": "Graphic Novel",
+      "origin": "Mythra Originals · 3D Hardcover",
+      "status": "Complete",
+      "year": 2026,
+      "rating": 4.9,
+      "reviews": "New",
+      "creator": "Mythra Originals Studio",
+      "artist": "Presented by Anmol Gupta",
+      "publisher": "Mythra Originals",
+      "genres": [
+        "Sci-Fi",
+        "Action",
+        "Originals"
+      ],
+      "sections": [
+        "trending",
+        "originals"
+      ],
+      "tags": [
+        "Sci-Fi",
+        "Action",
+        "Trending",
+        "Originals",
+        "Mythra Originals",
+        "3D Hardcover"
+      ],
+      "characters": [
+        "Kabir Rao",
+        "MERIDIAN",
+        "Darius Kroll",
+        "BALLAST",
+        "The Cartographer",
+        "Ananya Rao"
+      ],
+      "cover": "assets/comics/zero-meridian-part1/00_front_cover.webp",
+      "thumbCover": "assets/comics/zero-meridian-part1/thumb_00_front_cover.webp",
+      "backCover": "assets/comics/zero-meridian-part1/31_back_cover.webp",
+      "thumbBackCover": "assets/comics/zero-meridian-part1/thumb_31_back_cover.webp",
+      "featured": false,
+      "synopsis": "After a strange discovery deep beneath the Western Ghats, geophysical surveyor Kabir Rao gains the power to alter his motion relative to the spinning Earth. As MERIDIAN, he must stop the Heliostat Corp from exploiting a force that could put the entire planet in danger.",
+      "cast": [
+        {
+          "name": "Kabir Rao",
+          "alias": "MERIDIAN",
+          "role": "Protagonist",
+          "accent": "cyan",
+          "bio": "A 26-year-old geophysical surveyor."
+        },
+        {
+          "name": "Darius Kroll",
+          "alias": "BALLAST",
+          "role": "Antagonist",
+          "accent": "sky",
+          "bio": "Heliostat Corp commander."
+        },
+        {
+          "name": "The Cartographer",
+          "alias": "",
+          "role": "Antagonist",
+          "accent": "violet",
+          "bio": "A shadowy figure operating from Geneva."
+        },
+        {
+          "name": "Ananya Rao",
+          "alias": "",
+          "role": "Supporting character",
+          "accent": "cyan",
+          "bio": "Kabir's sister."
+        }
+      ],
+      "pages": [
+        "assets/comics/zero-meridian-part1/01_page.webp",
+        "assets/comics/zero-meridian-part1/02_page.webp",
+        "assets/comics/zero-meridian-part1/03_page.webp",
+        "assets/comics/zero-meridian-part1/04_page.webp",
+        "assets/comics/zero-meridian-part1/05_page.webp",
+        "assets/comics/zero-meridian-part1/06_page.webp",
+        "assets/comics/zero-meridian-part1/07_page.webp",
+        "assets/comics/zero-meridian-part1/08_page.webp",
+        "assets/comics/zero-meridian-part1/09_page.webp",
+        "assets/comics/zero-meridian-part1/10_page.webp",
+        "assets/comics/zero-meridian-part1/11_page.webp",
+        "assets/comics/zero-meridian-part1/12_page.webp",
+        "assets/comics/zero-meridian-part1/13_page.webp",
+        "assets/comics/zero-meridian-part1/14_page.webp",
+        "assets/comics/zero-meridian-part1/15_page.webp",
+        "assets/comics/zero-meridian-part1/16_page.webp",
+        "assets/comics/zero-meridian-part1/17_page.webp",
+        "assets/comics/zero-meridian-part1/18_page.webp",
+        "assets/comics/zero-meridian-part1/19_page.webp",
+        "assets/comics/zero-meridian-part1/20_page.webp",
+        "assets/comics/zero-meridian-part1/21_page.webp",
+        "assets/comics/zero-meridian-part1/22_page.webp",
+        "assets/comics/zero-meridian-part1/23_page.webp",
+        "assets/comics/zero-meridian-part1/24_page.webp",
+        "assets/comics/zero-meridian-part1/25_page.webp",
+        "assets/comics/zero-meridian-part1/26_page.webp",
+        "assets/comics/zero-meridian-part1/27_page.webp",
+        "assets/comics/zero-meridian-part1/28_page.webp",
+        "assets/comics/zero-meridian-part1/29_page.webp",
+        "assets/comics/zero-meridian-part1/30_page.webp"
+      ],
+      "thumbs": [
+        "assets/comics/zero-meridian-part1/thumb_01_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_02_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_03_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_04_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_05_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_06_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_07_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_08_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_09_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_10_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_11_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_12_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_13_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_14_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_15_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_16_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_17_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_18_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_19_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_20_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_21_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_22_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_23_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_24_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_25_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_26_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_27_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_28_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_29_page.webp",
+        "assets/comics/zero-meridian-part1/thumb_30_page.webp"
+      ],
+      "pageCount": 32,
+      "chapters": [
+        {
+          "num": 1,
+          "title": "Act I: Opening Pages",
+          "date": "Issue #01",
+          "pages": "Pages 1–5",
+          "startPage": 1,
+          "summary": "Pages 1–5.",
+          "free": true
+        },
+        {
+          "num": 2,
+          "title": "Act II: Rising Action",
+          "date": "Issue #01",
+          "pages": "Pages 6–10",
+          "startPage": 6,
+          "summary": "Pages 6–10.",
+          "free": true
+        },
+        {
+          "num": 3,
+          "title": "Act III: The Turning Point",
+          "date": "Issue #01",
+          "pages": "Pages 11–15",
+          "startPage": 11,
+          "summary": "Pages 11–15.",
+          "free": true
+        },
+        {
+          "num": 4,
+          "title": "Act IV: Escalation",
+          "date": "Issue #01",
+          "pages": "Pages 16–20",
+          "startPage": 16,
+          "summary": "Pages 16–20.",
+          "free": true
+        },
+        {
+          "num": 5,
+          "title": "Act V: Climax",
+          "date": "Issue #01",
+          "pages": "Pages 21–25",
+          "startPage": 21,
+          "summary": "Pages 21–25.",
+          "free": true
+        },
+        {
+          "num": 6,
+          "title": "Act VI: Finale & Cliffhanger",
+          "date": "Issue #01",
+          "pages": "Pages 26–30",
+          "startPage": 26,
+          "summary": "Pages 26–30.",
+          "free": true
+        }
+      ]
+    },
+    {
       "id": "bholu-crown-of-kindness",
       "title": "Bholu & The Crown of Kindness",
       "issue": "KIDS BOOK #01",
