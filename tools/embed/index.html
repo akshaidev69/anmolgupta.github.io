@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-lDmCf7d34Eb3+SIDOMktIZzeCdRldvyobzxNMDGk4Og=' 'sha256-BH9+yjxiCzwoME7nyE4yJKl4yzbP1iLs8WTnLWDsK1o=' 'sha256-vD5X5f0UZl1tnwDFoiIRLh1+IS0XDrY5LTVKpkLfhmk=' https://*.googletagmanager.com https://www.clarity.ms https://*.clarity.ms; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://*.clarity.ms https://script.google.com https://script.googleusercontent.com https://api.web3forms.com https://formspree.io https://*.supabase.co https://api.iamanmolgupta.com; frame-src https://lookerstudio.google.com https://datastudio.google.com; media-src 'self' https:; object-src 'none'; base-uri 'self'; form-action 'self' https:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<title>Fit a PDF or image under 200 KB | AG Toolkit by Anmol Gupta</title>
+<link rel="canonical" href="https://iamanmolgupta.com/tools/embed/">
+<link rel="icon" href="/images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/tools/embed/embed.css">
+</head>
+<body>
+<main class="w">
+  <div class="hd"><img src="/images/logo.svg" alt="" width="30" height="30"><span><b>AG <i>Toolkit</i></b><small>by Anmol Gupta</small></span></div>
+  <h1><span id="title">Fit a PDF or image under </span><span id="limitText">200 KB</span></h1>
+  <p class="sub">Choose a <span id="types">PDF, JPG, PNG or WebP</span> file. It is compressed on your device and never uploaded.</p>
+
+  <div class="lim" role="group" aria-label="Size limit">
+    <span class="lbl">Limit</span>
+    <button type="button" class="chip" data-bytes="50000" aria-pressed="false">50 KB</button>
+    <button type="button" class="chip" data-bytes="100000" aria-pressed="false">100 KB</button>
+    <button type="button" class="chip" data-bytes="200000" aria-pressed="true">200 KB</button>
+    <button type="button" class="chip" data-bytes="500000" aria-pressed="false">500 KB</button>
+    <button type="button" class="chip" data-bytes="1000000" aria-pressed="false">1 MB</button>
+    <button type="button" class="chip" data-bytes="2000000" aria-pressed="false">2 MB</button>
+    <input type="number" id="custom" min="1" step="any" placeholder="Custom" aria-label="Custom size limit">
+    <select id="unit" aria-label="Unit"><option value="kb">KB</option><option value="mb">MB</option></select>
+  </div>
+
+  <label class="drop" id="drop">
+    <input type="file" id="file" accept="application/pdf,.pdf,image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+    <strong>Choose a file or drop it here</strong>
+    <span>Stays in your browser</span>
+  </label>
+  <p class="file" id="fileInfo"></p>
+  <div class="row"><button type="button" class="btn btn-primary" id="run" disabled>Make it fit</button></div>
+  <div class="prog" id="prog" aria-hidden="true"><i id="progBar"></i></div>
+  <p class="msg" id="msg" role="alert"></p>
+
+  <section class="res" id="res" aria-live="polite">
+    <h2 id="resTitle"></h2>
+    <div class="sizes"><span>Before: <b id="szBefore"></b></span><span>After: <b id="szAfter"></b></span><span>Limit: <b id="szLimit"></b></span></div>
+    <div class="row"><a class="btn btn-primary" id="dl" href="#" download>Download</a></div>
+    <p class="note" id="resNote"></p>
+  </section>
+
+  <footer class="ft">
+    <span>Runs in your browser. No sign-up.</span>
+    <span id="credit">Free tool by <a href="https://iamanmolgupta.com/tools/" target="_blank" rel="nofollow noopener">AG Toolkit by Anmol Gupta</a></span>
+  </footer>
+  <noscript><p class="msg">This free tool runs in your browser and needs JavaScript turned on.</p></noscript>
+</main>
+<script src="/js/ag-embed.js" defer></script>
+</body>
+</html>
