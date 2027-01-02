@@ -150,6 +150,7 @@ Clients worldwide (remote). Meetings run over WhatsApp, calls and video.
 
 ## Blog guides
 
+- [AI Automation for Businesses: Where to Start | Anmol Gupta](https://iamanmolgupta.com/blog/ai-automation-for-businesses/): AI automation for businesses: which tasks to automate, how to run a safe pilot, and how to measure time saved and costs with your own data.
 - [ERP Software Development Cost: Budget Guide | Anmol Gupta](https://iamanmolgupta.com/blog/erp-software-development-cost/): ERP software development cost explained: what modules, integrations and data migration add, how to control scope and how to compare quotes.
 - [Real Estate CRM: Features and Development Cost | Anmol Gupta](https://iamanmolgupta.com/blog/real-estate-crm-development-cost/): Real estate CRM guide: key features, pipeline stages, what drives custom development cost, ongoing costs and how to plan a CRM for your property team.
 - [Web App Development Cost: Budget Guide | Anmol Gupta](https://iamanmolgupta.com/blog/web-app-development-cost/): Web app development cost explained: which features drive the budget, how long a build takes, what to budget after launch and how to compare quotes.
